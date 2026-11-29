@@ -6,6 +6,19 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>AI Commit Message Generator - GPT, Claude, Gemini, DeepSeek - Tue Nov 17 21:58:01 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36224-ai-commit-message-generator--gpt-claude-gemini-deepseek</link>
+      <description>Write commit messages with any AI model, from the commit window: OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Mistral, xAI Grok, Groq, OpenRouter, Qwen, Kimi...
+
+vendor: PuzariCloud
+downloads: 2
+pricingModel: FREEMIUM
+xmlId: in.puzaricloud.aicommitmessage</description>
+      <pubDate>Tue, 17 Nov 2026 21:58:01 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36224-ai-commit-message-generator--gpt-claude-gemini-deepseek</guid>
+      <dc:date>2026-11-17T21:58:01Z</dc:date>
+    </item>
+    <item>
       <title>Encrypted Topic Viewer - Sat Nov 28 09:25:42 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36528-encrypted-topic-viewer</link>
       <description>Browse Kafka topics and read messages whose value is encrypted with AES-GCM and contains an Avro record. The expected value layout is IV followed by ciphertext and...
@@ -251,19 +264,6 @@ xmlId: com.mrmao14.btdeploy</description>
       <pubDate>Fri, 27 Nov 2026 01:13:48 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36425-bt-deploy</guid>
       <dc:date>2026-11-27T01:13:48Z</dc:date>
-    </item>
-    <item>
-      <title>LogLens Exception Magnifier - Thu Nov 26 03:02:42 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36482-loglens-exception-magnifier</link>
-      <description>LogLens Exception Magnifier turns exceptions buried in your Run/Debug console into clickable cards — one click jumps straight to the offending source line. Stop...
-
-vendor: LogLens Exception Magnifier
-downloads: 8
-pricingModel: FREE
-xmlId: com.loglens.exceptionmagnifier</description>
-      <pubDate>Thu, 26 Nov 2026 03:02:42 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36482-loglens-exception-magnifier</guid>
-      <dc:date>2026-11-26T03:02:42Z</dc:date>
     </item>
   </channel>
 </rss>
