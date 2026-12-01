@@ -6,264 +6,264 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
-      <title>ORM Log Pro - Mon Nov 30 14:38:34 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36626-orm-log-pro</link>
-      <description>Turn ORM log output into SQL you can read and run. Paste a console log from Hibernate, JPA or MyBatis and get every statement back with its real parameter values...
+      <title>Typstwriter - Tue Dec 01 11:57:34 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36603-typstwriter</link>
+      <description>Unofficial community plugin that brings Typst support to IntelliJ-based IDEs such as IntelliJ IDEA and PyCharm, built on the Tinymist language server. Syntax...
 
-vendor: Jules Imbert
-downloads: 0
-pricingModel: PAID
-xmlId: studio.ormlog.pro</description>
-      <pubDate>Mon, 30 Nov 2026 14:38:34 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36626-orm-log-pro</guid>
-      <dc:date>2026-11-30T14:38:34Z</dc:date>
+vendor: Markus Portugall
+downloads: 1
+pricingModel: FREE
+xmlId: net.exinho.typstwriter</description>
+      <pubDate>Tue, 01 Dec 2026 11:57:34 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36603-typstwriter</guid>
+      <dc:date>2026-12-01T11:57:34Z</dc:date>
     </item>
     <item>
-      <title>Playbook Pro: IaC Playbook Checker - Mon Nov 30 14:37:49 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36625-playbook-pro-iac-playbook-checker</link>
-      <description>Playbook Pro checks automation playbooks for the mistakes that break a run: removed and deprecated modules, short module names, Jinja braces inside conditions, legacy...
+      <title>SafeStack - Tue Dec 01 09:12:03 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/29767-safestack</link>
+      <description>Safe AI Coder – Truly Safe &amp;amp; Private AI Coding Assistant Safe AI Coder is a secure, local AI coding assistant designed for professional development teams and...
 
-vendor: Jules Imbert
-downloads: 0
-pricingModel: PAID
-xmlId: studio.playbookpro.checker</description>
-      <pubDate>Mon, 30 Nov 2026 14:37:49 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36625-playbook-pro-iac-playbook-checker</guid>
-      <dc:date>2026-11-30T14:37:49Z</dc:date>
+vendor: SafeStack
+downloads: 93
+pricingModel: FREE
+xmlId: safestack.coder</description>
+      <pubDate>Tue, 01 Dec 2026 09:12:03 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/29767-safestack</guid>
+      <dc:date>2026-12-01T09:12:03Z</dc:date>
     </item>
     <item>
-      <title>Data Table Pro - Mon Nov 30 14:34:56 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36624-data-table-pro</link>
-      <description>A typed editor for CSV and TSV files. Every column is analysed as you open the file: integers, decimals, dates, timestamps, booleans or text — so you see what the data...
+      <title>RabbitMQ Pro - Fri Nov 27 00:52:04 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36516-rabbitmq-pro</link>
+      <description>RabbitMQ management right inside the IDE – like the Database tool window, but for RabbitMQ. Tool window with any number of broker connections (global or per project...
 
-vendor: Jules Imbert
-downloads: 0
-pricingModel: PAID
-xmlId: studio.datatable.pro</description>
-      <pubDate>Mon, 30 Nov 2026 14:34:56 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36624-data-table-pro</guid>
-      <dc:date>2026-11-30T14:34:56Z</dc:date>
-    </item>
-    <item>
-      <title>Caddyfile Atlas - Mon Nov 30 14:33:14 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36623-caddyfile-atlas</link>
-      <description>Complete editing support for the Caddyfile, the configuration format of the Caddy web server: syntax highlighting, error-tolerant parsing, completion of directives and...
-
-vendor: Jules Imbert
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: studio.caddyfile.atlas</description>
-      <pubDate>Mon, 30 Nov 2026 14:33:14 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36623-caddyfile-atlas</guid>
-      <dc:date>2026-11-30T14:33:14Z</dc:date>
-    </item>
-    <item>
-      <title>EnvBridge - Mon Nov 23 11:00:02 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36341-envbridge</link>
-      <description>Unofficial integration, not affiliated with, endorsed by or sponsored by Infisical Inc., HashiCorp (an IBM company), the OpenBao project, AgileBits Inc. (1Password...
-
-vendor: xprees - Václav Bílý
+vendor: Mesour plugins
 downloads: 3
-pricingModel: FREE
-xmlId: cz.xprees.secrets</description>
-      <pubDate>Mon, 23 Nov 2026 11:00:02 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36341-envbridge</guid>
-      <dc:date>2026-11-23T11:00:02Z</dc:date>
-    </item>
-    <item>
-      <title>NASM Assembly Pro - Sat Nov 28 23:38:21 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36562-nasm-assembly-pro</link>
-      <description>NASM x86 / x86-64 assembly language support for CLion, IntelliJ IDEA, Rider, PyCharm, GoLand and every other JetBrains IDE: Intel-syntax highlighting, code completion...
-
-vendor: Superior Actors
-downloads: 1
 pricingModel: PAID
-xmlId: com.superioractors.nasm</description>
-      <pubDate>Sat, 28 Nov 2026 23:38:21 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36562-nasm-assembly-pro</guid>
-      <dc:date>2026-11-28T23:38:21Z</dc:date>
+xmlId: com.mesour.rabbitmq</description>
+      <pubDate>Fri, 27 Nov 2026 00:52:04 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36516-rabbitmq-pro</guid>
+      <dc:date>2026-11-27T00:52:04Z</dc:date>
     </item>
     <item>
-      <title>Mermaid Preview Plus - Wed Nov 25 13:57:18 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36467-mermaid-preview-plus</link>
-      <description>Preview Mermaid diagrams beside your source, entirely offline. Split text and live preview for .mmd and .mermaid files. Mermaid tool window follows the Markdown fence...
+      <title>Hailuo MCP - Mon Nov 30 13:40:57 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/31101-hailuo-mcp</link>
+      <description>AI Video Generation with Hailuo (MiniMax) via Model Context Protocol (MCP). This plugin helps you set up the MCP Hailuo (MiniMax) server with JetBrains AI Assistant...
 
-vendor: BrightDesk Apps
-downloads: 1
-pricingModel: FREEMIUM
-xmlId: com.brightdeskapps.mermaidpreview</description>
-      <pubDate>Wed, 25 Nov 2026 13:57:18 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36467-mermaid-preview-plus</guid>
-      <dc:date>2026-11-25T13:57:18Z</dc:date>
-    </item>
-    <item>
-      <title>DualTran Translate - Mon Nov 30 03:46:31 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36608-dualtran-translate</link>
-      <description>Translate the selected text without leaving the editor. Google Translate works with no key; any OpenAI-compatible endpoint works with your own key (BYOK), including a...
-
-vendor: seigwen
-downloads: 0
+vendor: AceDataCloud
+downloads: 64
 pricingModel: FREE
-xmlId: dev.seigwen.dualtran</description>
-      <pubDate>Mon, 30 Nov 2026 03:46:31 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36608-dualtran-translate</guid>
-      <dc:date>2026-11-30T03:46:31Z</dc:date>
+xmlId: com.acedatacloud.mcp.hailuo</description>
+      <pubDate>Mon, 30 Nov 2026 13:40:57 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/31101-hailuo-mcp</guid>
+      <dc:date>2026-11-30T13:40:57Z</dc:date>
     </item>
     <item>
-      <title>Hands:Off - Sun Nov 29 12:39:54 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36587-hands-off</link>
-      <description>Approve or deny your coding agent's permission prompts from your Wear OS watch. The Hands:Off tool window sets it up: join with your invite code, pair your watch with...
+      <title>ASB Explorer - Sun Nov 29 09:41:49 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36538-asb-explorer</link>
+      <description>The Azure Service Bus Explorer – right inside your IDE. Browse queues, topics and subscriptions with message counts Peek, receive, delete and purge messages, resubmit...
 
-vendor: ShafyWorks
-downloads: 0
-pricingModel: FREE
-xmlId: com.shafyworks.handsoff</description>
-      <pubDate>Sun, 29 Nov 2026 12:39:54 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36587-hands-off</guid>
-      <dc:date>2026-11-29T12:39:54Z</dc:date>
-    </item>
-    <item>
-      <title>H-Code - Sun Nov 29 18:29:55 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36602-h-code</link>
-      <description>H-Code launches OpenAI Codex and Claude Code in the terminal of IntelliJ IDEA, PyCharm, WebStorm, Rider, PhpStorm, RustRover, CLion, GoLand, RubyMine, DataGrip, and...
-
-vendor: Sredoc Evitaerc
-downloads: 0
-pricingModel: FREE
-xmlId: com.sredocevitaerc.hcode</description>
-      <pubDate>Sun, 29 Nov 2026 18:29:55 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36602-h-code</guid>
-      <dc:date>2026-11-29T18:29:55Z</dc:date>
-    </item>
-    <item>
-      <title>ng-checkup - Mon Nov 30 15:31:32 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36627-ng-checkup</link>
-      <description>ng-checkup's findings in the editor, for Angular and AngularJS projects: upgrade blockers, deprecated APIs, zoneless and signals readiness, template speed, heavy...
-
-vendor: Stefan Kuburovic
-downloads: 0
-pricingModel: FREE
-xmlId: io.github.stefankuburovic.ng-checkup</description>
-      <pubDate>Mon, 30 Nov 2026 15:31:32 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36627-ng-checkup</guid>
-      <dc:date>2026-11-30T15:31:32Z</dc:date>
-    </item>
-    <item>
-      <title>Color Contrast Checker (WCAG) by Nexfield - Sun Nov 29 09:11:58 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36574-color-contrast-checker-wcag-by-nexfield</link>
-      <description>Check the WCAG 2.2 contrast ratio of any colour in your code, without leaving the editor. Put the caret on a colour literal (#0040ff, rgb(0 64 255 / 80%), hsl(225 100...
-
-vendor: Nexfield Academy
-downloads: 0
-pricingModel: FREE
-xmlId: academy.nexfield.contrast</description>
-      <pubDate>Sun, 29 Nov 2026 09:11:58 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36574-color-contrast-checker-wcag-by-nexfield</guid>
-      <dc:date>2026-11-29T09:11:58Z</dc:date>
-    </item>
-    <item>
-      <title>FlixelGDX - Sun Nov 29 04:59:42 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36566-flixelgdx</link>
-      <description>IntelliJ IDEA integration with the FlixelGDX game framework. Create or configure projects, linting, and much more.
-
-vendor: FlixelGDX Foundation
-downloads: 1
-pricingModel: FREE
-xmlId: org.flixelgdx.ide</description>
-      <pubDate>Sun, 29 Nov 2026 04:59:42 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36566-flixelgdx</guid>
-      <dc:date>2026-11-29T04:59:42Z</dc:date>
-    </item>
-    <item>
-      <title>NOVA: Notation for Objects, Values &amp; Agents - Mon Nov 30 13:59:53 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36620-nova-notation-for-objects-values--agents</link>
-      <description>Language support for NOVA, the Notation for Objects, Values &amp;amp; Agents: a typed, indentation-exact serialization format with schemas, conditional patches and total...
-
-vendor: novafile
-downloads: 0
-pricingModel: FREE
-xmlId: dev.novafile.nova</description>
-      <pubDate>Mon, 30 Nov 2026 13:59:53 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36620-nova-notation-for-objects-values--agents</guid>
-      <dc:date>2026-11-30T13:59:53Z</dc:date>
-    </item>
-    <item>
-      <title>Minecraft Dashboard - Sat Nov 28 09:07:59 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36552-minecraft-dashboard</link>
-      <description>A card-based dashboard for Gradle tasks, made for Minecraft mod development (Fabric Loom, ForgeGradle, NeoGradle) and working with any Gradle project. Highlighted...
-
-vendor: twiiiiiix
-downloads: 3
-pricingModel: FREE
-xmlId: dev.mcdashboard</description>
-      <pubDate>Sat, 28 Nov 2026 09:07:59 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36552-minecraft-dashboard</guid>
-      <dc:date>2026-11-28T09:07:59Z</dc:date>
-    </item>
-    <item>
-      <title>CommitMate - Fri Nov 27 17:06:39 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36537-commitmate</link>
-      <description>CommitMate generates meaningful, rule-based Conventional Commits messages and detailed change summaries directly from your local Git changes. 100% Local &amp;amp; Offline...
-
-vendor: Umut
-downloads: 3
-pricingModel: FREE
-xmlId: com.commitmate</description>
-      <pubDate>Fri, 27 Nov 2026 17:06:39 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36537-commitmate</guid>
-      <dc:date>2026-11-27T17:06:39Z</dc:date>
-    </item>
-    <item>
-      <title>PDF/UA Accessibility Inspector - Sun Nov 29 08:43:29 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36570-pdf-ua-accessibility-inspector</link>
-      <description>PDF/UA Accessibility Inspector performs deterministic, 100% offline structural preflight checks on .pdf documents directly inside your IDE against ISO 14289-1...
-
-vendor: Utilvo
-downloads: 0
-pricingModel: FREE
-xmlId: com.utilvo.pdfua.inspector</description>
-      <pubDate>Sun, 29 Nov 2026 08:43:29 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36570-pdf-ua-accessibility-inspector</guid>
-      <dc:date>2026-11-29T08:43:29Z</dc:date>
-    </item>
-    <item>
-      <title>TraceCloak - Secret Redaction - Sat Nov 28 05:49:18 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36549-tracecloak--secret-redaction</link>
-      <description>IDE-native secret redaction system that keeps API keys, passwords, OTPs, and tokens out of AI coding assistants' view with zero custody and zero production footprint...
-
-vendor: TraceCloak
-downloads: 1
-pricingModel: FREE
-xmlId: com.tracecloak.jetbrains</description>
-      <pubDate>Sat, 28 Nov 2026 05:49:18 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36549-tracecloak--secret-redaction</guid>
-      <dc:date>2026-11-28T05:49:18Z</dc:date>
-    </item>
-    <item>
-      <title>CertSmith - KeyStore &amp; X.509 - Mon Nov 30 12:22:06 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36619-certsmith--keystore--x-509</link>
-      <description>CertSmith — Offline KeyStore &amp;amp; X.509 Certificate Toolkit Inspect, edit, convert, generate, compare, and diagnose X.509 certificates and binary keystores directly...
-
-vendor: GaiCode Labs
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: com.gaicode.certsmith</description>
-      <pubDate>Mon, 30 Nov 2026 12:22:06 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36619-certsmith--keystore--x-509</guid>
-      <dc:date>2026-11-30T12:22:06Z</dc:date>
-    </item>
-    <item>
-      <title>Obra Svelte - Sun Nov 29 20:40:46 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/33118-obra-svelte</link>
-      <description>Svelte and mdsvex support for JetBrains IDEs: fast, accurate highlighting and editing for every part of a component, with type-aware code intelligence on top.License...
-
-vendor: Obra Studio
+vendor: Raphael Hirtenfelder
 downloads: 2
-pricingModel: PAID
-xmlId: com.obra.svelte</description>
-      <pubDate>Sun, 29 Nov 2026 20:40:46 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/33118-obra-svelte</guid>
-      <dc:date>2026-11-29T20:40:46Z</dc:date>
+pricingModel: FREE
+xmlId: com.github.hirtenfelder.jsbe</description>
+      <pubDate>Sun, 29 Nov 2026 09:41:49 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36538-asb-explorer</guid>
+      <dc:date>2026-11-29T09:41:49Z</dc:date>
+    </item>
+    <item>
+      <title>Agy Assistant - Mon Nov 30 03:09:27 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36554-agy-assistant</link>
+      <description>Run Antigravity CLI (agy) directly inside JetBrains IDEs via the built-in terminal. How to Open &amp;amp; Use Primary Shortcut (Attach Selection / Launch): Press...
+
+vendor: CodingMonkeyzh
+downloads: 3
+pricingModel: FREE
+xmlId: com.agy.assistant</description>
+      <pubDate>Mon, 30 Nov 2026 03:09:27 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36554-agy-assistant</guid>
+      <dc:date>2026-11-30T03:09:27Z</dc:date>
+    </item>
+    <item>
+      <title>Klipper Config Support - Sat Nov 28 12:28:14 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36556-klipper-config-support</link>
+      <description>Syntax highlighting, structure view, folding, include navigation and completion for Klipper 3D printer configuration files (printer.cfg). Features File recognition...
+
+vendor: Zer0ne
+downloads: 2
+pricingModel: FREE
+xmlId: de.zer0ne.klipper</description>
+      <pubDate>Sat, 28 Nov 2026 12:28:14 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36556-klipper-config-support</guid>
+      <dc:date>2026-11-28T12:28:14Z</dc:date>
+    </item>
+    <item>
+      <title>EMV TLV Inspector - Sat Nov 28 17:48:31 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36550-emv-tlv-inspector</link>
+      <description>EMV TLV Inspector is an Android Studio plugin for parsing and inspecting EMV TLV data. Parse hexadecimal data, explore EMV tags, inspect decoded values, and analyze...
+
+vendor: EMV TLV Inspector
+downloads: 4
+pricingModel: FREE
+xmlId: com.github.omar20alaa.emvtlvinspector</description>
+      <pubDate>Sat, 28 Nov 2026 17:48:31 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36550-emv-tlv-inspector</guid>
+      <dc:date>2026-11-28T17:48:31Z</dc:date>
+    </item>
+    <item>
+      <title>Codeweir - Sun Nov 29 21:30:51 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36604-codeweir</link>
+      <description>Codeweir's tasks in the IDE. The plugin is not a chat agent: it shows what to build and hands the writing to the assistant you already use. The Codeweir tool window...
+
+vendor: Codeweir
+downloads: 2
+pricingModel: FREE
+xmlId: com.codeweir.ide</description>
+      <pubDate>Sun, 29 Nov 2026 21:30:51 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36604-codeweir</guid>
+      <dc:date>2026-11-29T21:30:51Z</dc:date>
+    </item>
+    <item>
+      <title>MyDebug Static Values - Tue Dec 01 12:18:32 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36581-mydebug-static-values</link>
+      <description>Find the static strings that are alive in the Java application you run from the IDE — by name or by value — and change them while the application keeps running. No...
+
+vendor: Optona
+downloads: 1
+pricingModel: FREE
+xmlId: com.optona.staticvalues</description>
+      <pubDate>Tue, 01 Dec 2026 12:18:32 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36581-mydebug-static-values</guid>
+      <dc:date>2026-12-01T12:18:32Z</dc:date>
+    </item>
+    <item>
+      <title>MyDebug Config Management - Sun Nov 29 20:10:48 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36568-mydebug-config-management</link>
+      <description>Picks an environment and an instance from a config repository, collects the matching files, fills their placeholders from a PAM vault and writes the result to a target...
+
+vendor: Optona
+downloads: 3
+pricingModel: FREE
+xmlId: com.optona.configmanagement</description>
+      <pubDate>Sun, 29 Nov 2026 20:10:48 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36568-mydebug-config-management</guid>
+      <dc:date>2026-11-29T20:10:48Z</dc:date>
+    </item>
+    <item>
+      <title>MyDebug Service Stream - Tue Dec 01 12:17:58 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36543-mydebug-service-stream</link>
+      <description>See every web service call of the Java application you run from the IDE — the requests it receives and the calls it makes to other services — and send any of them...
+
+vendor: Optona
+downloads: 3
+pricingModel: FREE
+xmlId: com.optona.servicestream</description>
+      <pubDate>Tue, 01 Dec 2026 12:17:58 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36543-mydebug-service-stream</guid>
+      <dc:date>2026-12-01T12:17:58Z</dc:date>
+    </item>
+    <item>
+      <title>Aktar: S3, R2 and B2 Uploads - Fri Nov 27 18:37:26 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36542-aktar-s3-r2-and-b2-uploads</link>
+      <description>Paste a screenshot or drop a file into the editor and get a link from your own S3, Cloudflare R2, Backblaze B2, DigitalOcean Spaces or MinIO bucket. No image host in...
+
+vendor: Aktar
+downloads: 3
+pricingModel: FREE
+xmlId: com.getaktar.jetbrains</description>
+      <pubDate>Fri, 27 Nov 2026 18:37:26 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36542-aktar-s3-r2-and-b2-uploads</guid>
+      <dc:date>2026-11-27T18:37:26Z</dc:date>
+    </item>
+    <item>
+      <title>vfox Integrator - Tue Dec 01 11:18:20 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36486-vfox-integrator</link>
+      <description>Manage vfox SDKs from your JetBrains IDE. The vfox tool window shows which versions are active globally and in the current project. Set or clear either selection...
+
+vendor: dr5hx
+downloads: 4
+pricingModel: FREE
+xmlId: com.dr5hx.vfox.integrator</description>
+      <pubDate>Tue, 01 Dec 2026 11:18:20 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36486-vfox-integrator</guid>
+      <dc:date>2026-12-01T11:18:20Z</dc:date>
+    </item>
+    <item>
+      <title>Portuguese Brazilian Pack - Fri Nov 27 20:11:23 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36544-portuguese-brazilian-pack</link>
+      <description>Portuguese Brazilian Pack is a free, independent, open-source language pack that partially translates the IntelliJ IDEA 2026.3 interface into Brazilian Portuguese...
+
+vendor: Abraao Wendel
+downloads: 4
+pricingModel: FREE
+xmlId: org.ptbr.independent.languagepack</description>
+      <pubDate>Fri, 27 Nov 2026 20:11:23 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36544-portuguese-brazilian-pack</guid>
+      <dc:date>2026-11-27T20:11:23Z</dc:date>
+    </item>
+    <item>
+      <title>Crossly - Mon Nov 30 06:51:23 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36610-crossly</link>
+      <description>Write Crossly automation recipes and workflow files with the IDE checking them as you type. Crossly is the crosslisting platform for resellers: list once, then...
+
+vendor: Crossly
+downloads: 3
+pricingModel: FREE
+xmlId: net.crossly.jetbrains</description>
+      <pubDate>Mon, 30 Nov 2026 06:51:23 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36610-crossly</guid>
+      <dc:date>2026-11-30T06:51:23Z</dc:date>
+    </item>
+    <item>
+      <title>Inline Git Blame - Tue Dec 01 03:00:00 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36614-inline-git-blame</link>
+      <description>Inline git blame for the current line in JetBrains IDEs, including Remote Development. Shows author · yyyy-MM-dd HH:mm · commit subject at the end of the current line...
+
+vendor: zcteo
+downloads: 1
+pricingModel: FREE
+xmlId: io.github.zcteo.inlineblame</description>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36614-inline-git-blame</guid>
+      <dc:date>2026-12-01T03:00:00Z</dc:date>
+    </item>
+    <item>
+      <title>EnvMatrix Config Diff - Sun Nov 29 03:33:18 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36565-envmatrix-config-diff</link>
+      <description>Spring Multi-Environment Config Matrix &amp;amp; Missing-Key Checker Stop deploying with missing configuration keys. EnvMatrix scans all Spring Boot and Spring Cloud...
+
+vendor: EnHui Zhang
+downloads: 4
+pricingModel: FREE
+xmlId: com.envmatrix.plugin</description>
+      <pubDate>Sun, 29 Nov 2026 03:33:18 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36565-envmatrix-config-diff</guid>
+      <dc:date>2026-11-29T03:33:18Z</dc:date>
+    </item>
+    <item>
+      <title>All Build Sound Notifier - Sun Nov 29 15:06:46 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35918-all-build-sound-notifier</link>
+      <description>Plays a short audio tone when a project build finishes. Ascending two-note chime on success Descending two-note tone on failure Ascending three-note chime when the app...
+
+vendor: LanDen Labs
+downloads: 2
+pricingModel: FREE
+xmlId: com.landenlabs.build-sound</description>
+      <pubDate>Sun, 29 Nov 2026 15:06:46 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35918-all-build-sound-notifier</guid>
+      <dc:date>2026-11-29T15:06:46Z</dc:date>
+    </item>
+    <item>
+      <title>Visual SQL Builder - Fri Oct 30 16:59:38 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35663-visual-sql-builder</link>
+      <description>Visual MySQL SELECT query builder with draggable tables, foreign key and manual joins, filters, ordering and copyable SQL preview. Reads configured MySQL/MariaDB...
+
+vendor: Anderson Augusto
+downloads: 3
+pricingModel: FREE
+xmlId: dev.visualsqlbuilder</description>
+      <pubDate>Fri, 30 Oct 2026 16:59:38 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35663-visual-sql-builder</guid>
+      <dc:date>2026-10-30T16:59:38Z</dc:date>
     </item>
   </channel>
 </rss>
