@@ -6,12 +6,103 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Appwiir - Fri Dec 04 03:16:56 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/23160-appwiir</link>
+      <description>The Appwiir plugin provides an easy way to integrate the Appwiir Connector SDK into your Android project. The Connector SDK provides real-time collaboration via...
+
+vendor: Appwiir
+downloads: 56
+pricingModel: FREE
+xmlId: com.appwiir.android.plugin</description>
+      <pubDate>Fri, 04 Dec 2026 03:16:56 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/23160-appwiir</guid>
+      <dc:date>2026-12-04T03:16:56Z</dc:date>
+    </item>
+    <item>
+      <title>CFD Case Files - Thu Dec 03 13:06:04 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36747-cfd-case-files</link>
+      <description>CFD Case Files makes IntelliJ IDEA, PyCharm, CLion and the other JetBrains IDEs (2025.1 and newer) read the dictionary files of an OpenFOAM case: controlDict...
+
+vendor: Oskuvi
+downloads: 4
+pricingModel: PAID
+xmlId: com.npcoding.cfdcasefiles</description>
+      <pubDate>Thu, 03 Dec 2026 13:06:04 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36747-cfd-case-files</guid>
+      <dc:date>2026-12-03T13:06:04Z</dc:date>
+    </item>
+    <item>
+      <title>HPC Job Scripts - Thu Dec 03 13:05:09 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36746-hpc-job-scripts</link>
+      <description>HPC Job Scripts adds job-script support to the shell editor of IntelliJ IDEA, PyCharm, CLion and the other JetBrains IDEs (2025.1 and newer). It reads the #SBATCH...
+
+vendor: Oskuvi
+downloads: 4
+pricingModel: PAID
+xmlId: com.npcoding.hpcjobscripts</description>
+      <pubDate>Thu, 03 Dec 2026 13:05:09 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36746-hpc-job-scripts</guid>
+      <dc:date>2026-12-03T13:05:09Z</dc:date>
+    </item>
+    <item>
+      <title>GPX and KML Files - Thu Dec 03 13:04:13 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36745-gpx-and-kml-files</link>
+      <description>GPX and KML Files teaches IntelliJ IDEA, PyCharm, WebStorm and the other JetBrains IDEs (2025.1 and newer) to read GPS track files and map overlay files: GPX (.gpx...
+
+vendor: Oskuvi
+downloads: 4
+pricingModel: PAID
+xmlId: com.npcoding.gpxkmlfiles</description>
+      <pubDate>Thu, 03 Dec 2026 13:04:13 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36745-gpx-and-kml-files</guid>
+      <dc:date>2026-12-03T13:04:13Z</dc:date>
+    </item>
+    <item>
+      <title>URDF and Xacro Files - Thu Dec 03 13:03:17 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36744-urdf-and-xacro-files</link>
+      <description>URDF and Xacro Files teaches IntelliJ IDEA, PyCharm, CLion and the other JetBrains IDEs (2025.1 and newer) to read robot description files: URDF (.urdf), Xacro...
+
+vendor: Oskuvi
+downloads: 4
+pricingModel: PAID
+xmlId: com.npcoding.robotdescription</description>
+      <pubDate>Thu, 03 Dec 2026 13:03:17 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36744-urdf-and-xacro-files</guid>
+      <dc:date>2026-12-03T13:03:17Z</dc:date>
+    </item>
+    <item>
+      <title>A2L Calibration - Thu Dec 03 13:01:44 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36743-a2l-calibration</link>
+      <description>A2L Calibration makes IntelliJ IDEA, PyCharm and the other JetBrains IDEs (2025.1 and newer) read A2L files (.a2l), the ASAP2 description files that calibration and...
+
+vendor: Oskuvi
+downloads: 4
+pricingModel: PAID
+xmlId: com.npcoding.a2lcalibration</description>
+      <pubDate>Thu, 03 Dec 2026 13:01:44 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36743-a2l-calibration</guid>
+      <dc:date>2026-12-03T13:01:44Z</dc:date>
+    </item>
+    <item>
+      <title>Logstash Studio by Digiverse - Thu Dec 03 11:20:59 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36735-logstash-studio-by-digiverse</link>
+      <description>Logstash pipeline configuration support for every JetBrains IDE: inputs, filters, outputs, codecs, conditionals and grok patterns, with checks that catch mistakes...
+
+vendor: Digiverse
+downloads: 2
+pricingModel: FREEMIUM
+xmlId: com.digiverse.logstash</description>
+      <pubDate>Thu, 03 Dec 2026 11:20:59 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36735-logstash-studio-by-digiverse</guid>
+      <dc:date>2026-12-03T11:20:59Z</dc:date>
+    </item>
+    <item>
       <title>Psi Configuration - Thu Dec 03 14:48:10 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36555-psi-configuration</link>
       <description>Support for Psi, the configuration format of cfg, written Ψ: files .psi, .ψ and .Ψ. Syntax highlighting, configurable colours, substitutions and escapes inside values...
 
 vendor: H8IO
-downloads: 1
+downloads: 5
 pricingModel: FREE
 xmlId: io.h8.psi</description>
       <pubDate>Thu, 03 Dec 2026 14:48:10 GMT</pubDate>
@@ -24,7 +115,7 @@ xmlId: io.h8.psi</description>
       <description>XptPrism CDISC XPT Viewer is a deterministic, 100% offline / air-gapped biopharma clinical-trial data inspector, FDA Technical Conformance Guide &amp;amp; Define-XML...
 
 vendor: EdiPrism
-downloads: 0
+downloads: 5
 pricingModel: FREEMIUM
 xmlId: dev.ediprism.xpt</description>
       <pubDate>Thu, 03 Dec 2026 01:20:44 GMT</pubDate>
@@ -32,56 +123,56 @@ xmlId: dev.ediprism.xpt</description>
       <dc:date>2026-12-03T01:20:44Z</dc:date>
     </item>
     <item>
-      <title>Tablewright: SQLite Browser - Wed Dec 02 17:06:44 UTC 2026</title>
+      <title>Tablewright: SQLite Browser - Fri Dec 04 06:25:30 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36685-tablewright-sqlite-browser</link>
       <description>Tablewright opens SQLite database files (.sqlite, .db, .db3 and any file that starts with the SQLite header) in a table browser inside your JetBrains IDE. It opens...
 
 vendor: OpsToolkit
-downloads: 0
+downloads: 7
 pricingModel: FREEMIUM
 xmlId: com.opstoolkit.sqlite</description>
-      <pubDate>Wed, 02 Dec 2026 17:06:44 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 06:25:30 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36685-tablewright-sqlite-browser</guid>
-      <dc:date>2026-12-02T17:06:44Z</dc:date>
+      <dc:date>2026-12-04T06:25:30Z</dc:date>
     </item>
     <item>
-      <title>Specwright for OpenAPI - Wed Dec 02 17:06:14 UTC 2026</title>
+      <title>Specwright for OpenAPI - Fri Dec 04 06:29:28 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36684-specwright-for-openapi</link>
       <description>Specwright adds OpenAPI 2.0, 3.0, 3.1 and 3.2 support to your JetBrains IDE: schema completion and validation, $ref navigation and rename across files, and a list of...
 
 vendor: OpsToolkit
-downloads: 0
+downloads: 6
 pricingModel: FREEMIUM
 xmlId: com.opstoolkit.openapi</description>
-      <pubDate>Wed, 02 Dec 2026 17:06:14 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 06:29:28 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36684-specwright-for-openapi</guid>
-      <dc:date>2026-12-02T17:06:14Z</dc:date>
+      <dc:date>2026-12-04T06:29:28Z</dc:date>
     </item>
     <item>
-      <title>Lingowright: i18n Manager - Wed Dec 02 17:05:52 UTC 2026</title>
+      <title>Lingowright: i18n Manager - Fri Dec 04 06:29:50 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36683-lingowright-i18n-manager</link>
       <description>Lingowright shows the translated text in place of i18n keys, completes and checks keys in your code, and gives you one table to edit every locale. It works in every...
 
 vendor: OpsToolkit
-downloads: 0
+downloads: 7
 pricingModel: FREEMIUM
 xmlId: com.opstoolkit.i18n</description>
-      <pubDate>Wed, 02 Dec 2026 17:05:52 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 06:29:50 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36683-lingowright-i18n-manager</guid>
-      <dc:date>2026-12-02T17:05:52Z</dc:date>
+      <dc:date>2026-12-04T06:29:50Z</dc:date>
     </item>
     <item>
-      <title>Shaderwright for GLSL - Wed Dec 02 17:05:26 UTC 2026</title>
+      <title>Shaderwright for GLSL - Fri Dec 04 06:30:09 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36682-shaderwright-for-glsl</link>
       <description>Shaderwright adds GLSL support to your JetBrains IDE for OpenGL (GLSL 1.10 to 4.60), OpenGL ES and WebGL (GLSL ES 1.00 to 3.20) and Vulkan GLSL: highlighting...
 
 vendor: OpsToolkit
-downloads: 0
+downloads: 8
 pricingModel: FREEMIUM
 xmlId: com.opstoolkit.glsl</description>
-      <pubDate>Wed, 02 Dec 2026 17:05:26 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 06:30:09 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36682-shaderwright-for-glsl</guid>
-      <dc:date>2026-12-02T17:05:26Z</dc:date>
+      <dc:date>2026-12-04T06:30:09Z</dc:date>
     </item>
     <item>
       <title>Taskwright for Ansible - Wed Dec 02 17:04:31 UTC 2026</title>
@@ -89,7 +180,7 @@ xmlId: com.opstoolkit.glsl</description>
       <description>Taskwright adds Ansible support to JetBrains IDEs: completion and checks for modules and their options, taken from the ansible-doc you have installed, plus Jinja2 that...
 
 vendor: OpsToolkit
-downloads: 0
+downloads: 9
 pricingModel: PAID
 xmlId: com.opstoolkit.ansible</description>
       <pubDate>Wed, 02 Dec 2026 17:04:31 GMT</pubDate>
@@ -102,7 +193,7 @@ xmlId: com.opstoolkit.ansible</description>
       <description>Logwright opens log files of any size in a colour-coded viewer inside your JetBrains IDE, and keeps small logs editable in the normal editor. In my test a 1 GB log...
 
 vendor: OpsToolkit
-downloads: 4
+downloads: 10
 pricingModel: FREEMIUM
 xmlId: com.opstoolkit.logviewer</description>
       <pubDate>Sun, 22 Nov 2026 10:15:04 GMT</pubDate>
@@ -115,7 +206,7 @@ xmlId: com.opstoolkit.logviewer</description>
       <description>Shopify theme work in JetBrains IDEs: Liquid that parses the way Shopify parses it, {% schema %} checks and completion, offline Shopify docs, and jumps from render to...
 
 vendor: OpsToolkit
-downloads: 4
+downloads: 7
 pricingModel: PAID
 xmlId: com.opstoolkit.liquidpro</description>
       <pubDate>Sun, 22 Nov 2026 10:14:41 GMT</pubDate>
@@ -123,30 +214,30 @@ xmlId: com.opstoolkit.liquidpro</description>
       <dc:date>2026-11-22T10:14:41Z</dc:date>
     </item>
     <item>
-      <title>BatchPro for .bat and .cmd - Sun Nov 22 10:13:31 UTC 2026</title>
+      <title>BatchPro for .bat and .cmd - Fri Dec 04 06:30:40 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36372-batchpro-for-bat-and-cmd</link>
       <description>BatchPro reads Windows batch scripts (.bat and .cmd) the way cmd.exe does, and warns you about the mistakes that make them fail on a build server. What you get A...
 
 vendor: OpsToolkit
-downloads: 4
+downloads: 7
 pricingModel: PAID
 xmlId: com.opstoolkit.batchpro</description>
-      <pubDate>Sun, 22 Nov 2026 10:13:31 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 06:30:40 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36372-batchpro-for-bat-and-cmd</guid>
-      <dc:date>2026-11-22T10:13:31Z</dc:date>
+      <dc:date>2026-12-04T06:30:40Z</dc:date>
     </item>
     <item>
-      <title>Cellwise: XLSX Viewer &amp; Diff - Sun Nov 22 10:14:21 UTC 2026</title>
+      <title>Cellwise: XLSX Viewer &amp; Diff - Fri Dec 04 06:30:26 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36371-cellwise-xlsx-viewer--diff</link>
       <description>Cellwise opens Excel workbooks (.xlsx, .xlsm, .xltx, .xltm) in a read-only grid inside the IDE, and shows the changes between two workbooks cell by cell in Git, file...
 
 vendor: OpsToolkit
-downloads: 4
+downloads: 10
 pricingModel: FREEMIUM
 xmlId: com.opstoolkit.xlsxviewer</description>
-      <pubDate>Sun, 22 Nov 2026 10:14:21 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 06:30:26 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36371-cellwise-xlsx-viewer--diff</guid>
-      <dc:date>2026-11-22T10:14:21Z</dc:date>
+      <dc:date>2026-12-04T06:30:26Z</dc:date>
     </item>
     <item>
       <title>Caddyfile Studio - Sun Nov 22 10:13:55 UTC 2026</title>
@@ -154,7 +245,7 @@ xmlId: com.opstoolkit.xlsxviewer</description>
       <description>Caddyfile Studio is an editor for Caddy's config file: highlighting, completion with docs, a formatter that writes what caddy fmt writes, and checks that catch typos...
 
 vendor: OpsToolkit
-downloads: 4
+downloads: 7
 pricingModel: FREEMIUM
 xmlId: com.opstoolkit.caddyfile</description>
       <pubDate>Sun, 22 Nov 2026 10:13:55 GMT</pubDate>
@@ -167,103 +258,12 @@ xmlId: com.opstoolkit.caddyfile</description>
       <description>Zero-config translation key manager for i18next, react-i18next, next-intl, vue-i18n, Angular (ngx-translate), Laravel, Rails and Flutter ARB projects, in every...
 
 vendor: Digiverse
-downloads: 3
+downloads: 11
 pricingModel: FREEMIUM
 xmlId: com.digiverse.keyatlas</description>
       <pubDate>Wed, 02 Dec 2026 10:26:44 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36653-keyatlas-i18n-by-digiverse</guid>
       <dc:date>2026-12-02T10:26:44Z</dc:date>
-    </item>
-    <item>
-      <title>Jsonnet by Digiverse - Wed Dec 02 10:31:33 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36672-jsonnet-by-digiverse</link>
-      <description>Jsonnet language support for every JetBrains IDE: .jsonnet and .libsonnet files, Kubernetes / Tanka configs, Grafana dashboards and any other Jsonnet templates. The...
-
-vendor: Digiverse
-downloads: 1
-pricingModel: FREEMIUM
-xmlId: com.digiverse.jsonnet</description>
-      <pubDate>Wed, 02 Dec 2026 10:31:33 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36672-jsonnet-by-digiverse</guid>
-      <dc:date>2026-12-02T10:31:33Z</dc:date>
-    </item>
-    <item>
-      <title>Caddyfile Studio by Digiverse - Tue Dec 01 15:28:48 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36638-caddyfile-studio-by-digiverse</link>
-      <description>Full Caddyfile support for the Caddy web server in every JetBrains IDE. Free features Syntax highlighting for directives, site addresses, named matchers, snippets...
-
-vendor: Digiverse
-downloads: 4
-pricingModel: FREEMIUM
-xmlId: com.digiverse.caddyfilepro</description>
-      <pubDate>Tue, 01 Dec 2026 15:28:48 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36638-caddyfile-studio-by-digiverse</guid>
-      <dc:date>2026-12-01T15:28:48Z</dc:date>
-    </item>
-    <item>
-      <title>Lithe - Wed Dec 02 05:56:46 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36669-lithe</link>
-      <description>Support for .lithe single-file components: Kotlin, HTML and scoped CSS in one file, compiled to a small fine-grained runtime. Errors and warnings of the Lithe compiler...
-
-vendor: Ayfri
-downloads: 1
-pricingModel: FREE
-xmlId: io.github.ayfri.lithe</description>
-      <pubDate>Wed, 02 Dec 2026 05:56:46 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36669-lithe</guid>
-      <dc:date>2026-12-02T05:56:46Z</dc:date>
-    </item>
-    <item>
-      <title>StackSaga - Wed Dec 02 12:44:17 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36675-stacksaga</link>
-      <description>Developer experience plugin for the StackSaga distributed saga orchestration framework. Provides the StackSaga Explorer ToolWindow to browse and navigate...
-
-vendor: StackSaga
-downloads: 1
-pricingModel: FREE
-xmlId: org.stacksaga.ide</description>
-      <pubDate>Wed, 02 Dec 2026 12:44:17 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36675-stacksaga</guid>
-      <dc:date>2026-12-02T12:44:17Z</dc:date>
-    </item>
-    <item>
-      <title>Agent Chat Suite - Thu Dec 03 16:40:44 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36687-agent-chat-suite</link>
-      <description>One chat for your coding agents, inside your IDE. Work with Claude Code, Cursor, Antigravity, OpenAI Codex and GitHub Copilot in Android Studio, IntelliJ IDEA and...
-
-vendor: BleuPhoenix
-downloads: 3
-pricingModel: FREE
-xmlId: in.bleuphoenix.agentchat</description>
-      <pubDate>Thu, 03 Dec 2026 16:40:44 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36687-agent-chat-suite</guid>
-      <dc:date>2026-12-03T16:40:44Z</dc:date>
-    </item>
-    <item>
-      <title>Rptdesign Editor - Wed Dec 02 03:43:48 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36661-rptdesign-editor</link>
-      <description>Unofficial plugin: edit rptdesign report files (Eclipse BIRT 4.8 format) in IntelliJ IDEA with the original Eclipse BIRT designer — no Eclipse install needed. Editor...
-
-vendor: jinwovo
-downloads: 2
-pricingModel: FREE
-xmlId: io.github.jinwovo.rptdesign</description>
-      <pubDate>Wed, 02 Dec 2026 03:43:48 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36661-rptdesign-editor</guid>
-      <dc:date>2026-12-02T03:43:48Z</dc:date>
-    </item>
-    <item>
-      <title>GotoSource - Wed Dec 02 15:07:56 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36677-gotosource</link>
-      <description>Jumps to the real sources, not to decompiled jars. A class that would open another project's jar opens the matching source instead, whichever version the caller was...
-
-vendor: piper
-downloads: 1
-pricingModel: FREE
-xmlId: com.piper.gotosource</description>
-      <pubDate>Wed, 02 Dec 2026 15:07:56 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36677-gotosource</guid>
-      <dc:date>2026-12-02T15:07:56Z</dc:date>
     </item>
   </channel>
 </rss>
