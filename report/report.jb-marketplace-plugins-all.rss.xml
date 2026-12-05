@@ -6,6 +6,71 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Task Shelf - Fri Dec 04 21:31:00 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36691-task-shelf</link>
+      <description>Switch tasks and your half-done work goes with the task. When you switch from one task to another in the IDE's Task Management, Task Shelf shelves the uncommitted...
+
+vendor: Veryation
+downloads: 3
+pricingModel: FREE
+xmlId: com.veryation.taskshelf</description>
+      <pubDate>Fri, 04 Dec 2026 21:31:00 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36691-task-shelf</guid>
+      <dc:date>2026-12-04T21:31:00Z</dc:date>
+    </item>
+    <item>
+      <title>Pickaxe: Search Git History for Code - Fri Dec 04 21:30:05 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36689-pickaxe-search-git-history-for-code</link>
+      <description>Find the commit that added, removed or changed a piece of code. The IDE's Git log searches commit messages. Pickaxe searches commit contents: type a string or a...
+
+vendor: Veryation
+downloads: 3
+pricingModel: FREE
+xmlId: com.veryation.pickaxe</description>
+      <pubDate>Fri, 04 Dec 2026 21:30:05 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36689-pickaxe-search-git-history-for-code</guid>
+      <dc:date>2026-12-04T21:30:05Z</dc:date>
+    </item>
+    <item>
+      <title>Terragrunt Support - Sun Nov 29 16:20:58 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36588-terragrunt-support</link>
+      <description>Terragrunt support for any JetBrains IDE (CLion, WebStorm and others): HCL parser and highlighting for *.hcl, *.tf and *.tfvars; completion of local.*, include...
+
+vendor: LunarFlare
+downloads: 1
+pricingModel: FREE
+xmlId: dev.dd.terragrunt</description>
+      <pubDate>Sun, 29 Nov 2026 16:20:58 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36588-terragrunt-support</guid>
+      <dc:date>2026-11-29T16:20:58Z</dc:date>
+    </item>
+    <item>
+      <title>Caret Trail - Sun Nov 29 16:21:12 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36589-caret-trail</link>
+      <description>Animated editor caret in the spirit of Neovide: when the caret jumps, it stretches between the old and the new position and follows with a spring motion — the leading...
+
+vendor: LunarFlare
+downloads: 1
+pricingModel: FREE
+xmlId: dev.dd.caret-trail</description>
+      <pubDate>Sun, 29 Nov 2026 16:21:12 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36589-caret-trail</guid>
+      <dc:date>2026-11-29T16:21:12Z</dc:date>
+    </item>
+    <item>
+      <title>After Launch - Thu Dec 03 00:10:27 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36688-after-launch</link>
+      <description>Run configurations have "Before launch". This is "After launch". Attach actions to any run configuration that fire when it starts or when it finishes: start another...
+
+vendor: Veryation
+downloads: 4
+pricingModel: FREE
+xmlId: com.veryation.afterlaunch</description>
+      <pubDate>Thu, 03 Dec 2026 00:10:27 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36688-after-launch</guid>
+      <dc:date>2026-12-03T00:10:27Z</dc:date>
+    </item>
+    <item>
       <title>Appwiir - Fri Dec 04 03:16:56 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/23160-appwiir</link>
       <description>The Appwiir plugin provides an easy way to integrate the Appwiir Connector SDK into your Android project. The Connector SDK provides real-time collaboration via...
@@ -199,71 +264,6 @@ xmlId: com.opstoolkit.logviewer</description>
       <pubDate>Sun, 22 Nov 2026 10:15:04 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36374-logwright-log-viewer</guid>
       <dc:date>2026-11-22T10:15:04Z</dc:date>
-    </item>
-    <item>
-      <title>Liquid Pro for Shopify - Sun Nov 22 10:14:41 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36373-liquid-pro-for-shopify</link>
-      <description>Shopify theme work in JetBrains IDEs: Liquid that parses the way Shopify parses it, {% schema %} checks and completion, offline Shopify docs, and jumps from render to...
-
-vendor: OpsToolkit
-downloads: 7
-pricingModel: PAID
-xmlId: com.opstoolkit.liquidpro</description>
-      <pubDate>Sun, 22 Nov 2026 10:14:41 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36373-liquid-pro-for-shopify</guid>
-      <dc:date>2026-11-22T10:14:41Z</dc:date>
-    </item>
-    <item>
-      <title>BatchPro for .bat and .cmd - Fri Dec 04 06:30:40 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36372-batchpro-for-bat-and-cmd</link>
-      <description>BatchPro reads Windows batch scripts (.bat and .cmd) the way cmd.exe does, and warns you about the mistakes that make them fail on a build server. What you get A...
-
-vendor: OpsToolkit
-downloads: 7
-pricingModel: PAID
-xmlId: com.opstoolkit.batchpro</description>
-      <pubDate>Fri, 04 Dec 2026 06:30:40 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36372-batchpro-for-bat-and-cmd</guid>
-      <dc:date>2026-12-04T06:30:40Z</dc:date>
-    </item>
-    <item>
-      <title>Cellwise: XLSX Viewer &amp; Diff - Fri Dec 04 06:30:26 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36371-cellwise-xlsx-viewer--diff</link>
-      <description>Cellwise opens Excel workbooks (.xlsx, .xlsm, .xltx, .xltm) in a read-only grid inside the IDE, and shows the changes between two workbooks cell by cell in Git, file...
-
-vendor: OpsToolkit
-downloads: 10
-pricingModel: FREEMIUM
-xmlId: com.opstoolkit.xlsxviewer</description>
-      <pubDate>Fri, 04 Dec 2026 06:30:26 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36371-cellwise-xlsx-viewer--diff</guid>
-      <dc:date>2026-12-04T06:30:26Z</dc:date>
-    </item>
-    <item>
-      <title>Caddyfile Studio - Sun Nov 22 10:13:55 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36370-caddyfile-studio</link>
-      <description>Caddyfile Studio is an editor for Caddy's config file: highlighting, completion with docs, a formatter that writes what caddy fmt writes, and checks that catch typos...
-
-vendor: OpsToolkit
-downloads: 7
-pricingModel: FREEMIUM
-xmlId: com.opstoolkit.caddyfile</description>
-      <pubDate>Sun, 22 Nov 2026 10:13:55 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36370-caddyfile-studio</guid>
-      <dc:date>2026-11-22T10:13:55Z</dc:date>
-    </item>
-    <item>
-      <title>KeyAtlas i18n by Digiverse - Wed Dec 02 10:26:44 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36653-keyatlas-i18n-by-digiverse</link>
-      <description>Zero-config translation key manager for i18next, react-i18next, next-intl, vue-i18n, Angular (ngx-translate), Laravel, Rails and Flutter ARB projects, in every...
-
-vendor: Digiverse
-downloads: 11
-pricingModel: FREEMIUM
-xmlId: com.digiverse.keyatlas</description>
-      <pubDate>Wed, 02 Dec 2026 10:26:44 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36653-keyatlas-i18n-by-digiverse</guid>
-      <dc:date>2026-12-02T10:26:44Z</dc:date>
     </item>
   </channel>
 </rss>
