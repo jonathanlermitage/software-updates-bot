@@ -6,264 +6,264 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
-      <title>Task Shelf - Fri Dec 04 21:31:00 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36691-task-shelf</link>
-      <description>Switch tasks and your half-done work goes with the task. When you switch from one task to another in the IDE's Task Management, Task Shelf shelves the uncommitted...
+      <title>NetCDF, HDF5 &amp; NumPy Viewer - Sat Nov 07 10:16:50 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35879-netcdf-hdf5--numpy-viewer</link>
+      <description>Open NetCDF (.nc, .nc4, .cdf), HDF5 (.h5, .hdf5, .he5) and NumPy (.npy, .npz) files in a read-only viewer inside PyCharm, IntelliJ IDEA, DataSpell, CLion and the other...
 
-vendor: Veryation
-downloads: 14
+vendor: Zovo
+downloads: 1
 pricingModel: FREE
-xmlId: com.veryation.taskshelf</description>
-      <pubDate>Fri, 04 Dec 2026 21:31:00 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36691-task-shelf</guid>
-      <dc:date>2026-12-04T21:31:00Z</dc:date>
+xmlId: zovo.science-data-viewer</description>
+      <pubDate>Sat, 07 Nov 2026 10:16:50 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35879-netcdf-hdf5--numpy-viewer</guid>
+      <dc:date>2026-11-07T10:16:50Z</dc:date>
     </item>
     <item>
-      <title>Pickaxe: Search Git History for Code - Fri Dec 04 21:30:05 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36689-pickaxe-search-git-history-for-code</link>
-      <description>Find the commit that added, removed or changed a piece of code. The IDE's Git log searches commit messages. Pickaxe searches commit contents: type a string or a...
+      <title>AI Usage Meter: Claude Code, Codex &amp; Gemini CLI - Sat Nov 07 09:13:15 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35877-ai-usage-meter-claude-code-codex--gemini-cli</link>
+      <description>See your Claude Code, Codex and Gemini CLI usage in the IDE status bar: the Claude Code 5-hour and weekly limits, the Codex rate limits, and today's tokens and...
 
-vendor: Veryation
-downloads: 14
+vendor: Zovo
+downloads: 1
 pricingModel: FREE
-xmlId: com.veryation.pickaxe</description>
-      <pubDate>Fri, 04 Dec 2026 21:30:05 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36689-pickaxe-search-git-history-for-code</guid>
-      <dc:date>2026-12-04T21:30:05Z</dc:date>
+xmlId: zovo.ai-usage-meter</description>
+      <pubDate>Sat, 07 Nov 2026 09:13:15 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35877-ai-usage-meter-claude-code-codex--gemini-cli</guid>
+      <dc:date>2026-11-07T09:13:15Z</dc:date>
     </item>
     <item>
-      <title>Terragrunt Support - Sun Nov 29 16:20:58 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36588-terragrunt-support</link>
-      <description>Terragrunt support for any JetBrains IDE (CLion, WebStorm and others): HCL parser and highlighting for *.hcl, *.tf and *.tfvars; completion of local.*, include...
+      <title>Context Drift: AGENTS.md &amp; CLAUDE.md Linter - Sat Nov 07 07:46:06 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35875-context-drift-agents-md--claude-md-linter</link>
+      <description>Context Drift finds the commands, paths and versions in your AGENTS.md, CLAUDE.md, Cursor, Copilot and Windsurf rules that no longer match your repo. Coding agents...
 
-vendor: LunarFlare
-downloads: 8
+vendor: Zovo
+downloads: 1
 pricingModel: FREE
-xmlId: dev.dd.terragrunt</description>
-      <pubDate>Sun, 29 Nov 2026 16:20:58 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36588-terragrunt-support</guid>
-      <dc:date>2026-11-29T16:20:58Z</dc:date>
+xmlId: zovo.context-drift</description>
+      <pubDate>Sat, 07 Nov 2026 07:46:06 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35875-context-drift-agents-md--claude-md-linter</guid>
+      <dc:date>2026-11-07T07:46:06Z</dc:date>
     </item>
     <item>
-      <title>Caret Trail - Sun Nov 29 16:21:12 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36589-caret-trail</link>
-      <description>Animated editor caret in the spirit of Neovide: when the caret jumps, it stretches between the old and the new position and follows with a spring motion — the leading...
+      <title>Terminal Clean Copy - Thu Dec 03 09:46:18 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36733-terminal-clean-copy</link>
+      <description>Cleans text copied from the built-in terminal, made for Claude Code and other terminal UIs: removes the trailing whitespace that fills every line up to the window...
 
-vendor: LunarFlare
-downloads: 10
+vendor: MarcoSchweppe
+downloads: 1
 pricingModel: FREE
-xmlId: dev.dd.caret-trail</description>
-      <pubDate>Sun, 29 Nov 2026 16:21:12 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36589-caret-trail</guid>
-      <dc:date>2026-11-29T16:21:12Z</dc:date>
+xmlId: dev.schweppe.terminal-clean-copy</description>
+      <pubDate>Thu, 03 Dec 2026 09:46:18 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36733-terminal-clean-copy</guid>
+      <dc:date>2026-12-03T09:46:18Z</dc:date>
     </item>
     <item>
-      <title>After Launch - Thu Dec 03 00:10:27 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36688-after-launch</link>
-      <description>Run configurations have "Before launch". This is "After launch". Attach actions to any run configuration that fire when it starts or when it finishes: start another...
+      <title>Pathlink: Console Links - Fri Dec 04 08:25:37 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36814-pathlink-console-links</link>
+      <description>Clickable file paths in every console of every IDE on the IntelliJ Platform: run and debug output, test runners, build tools and the terminal. Click a path and the...
 
-vendor: Veryation
-downloads: 10
+vendor: KOT&amp;CO
+downloads: 1
+pricingModel: FREEMIUM
+xmlId: kotco.pathlink</description>
+      <pubDate>Fri, 04 Dec 2026 08:25:37 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36814-pathlink-console-links</guid>
+      <dc:date>2026-12-04T08:25:37Z</dc:date>
+    </item>
+    <item>
+      <title>Utilhue: Class Order &amp; Color - Fri Dec 04 08:25:41 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36815-utilhue-class-order--color</link>
+      <description>Tailwind CSS class sorting in the official order of the Prettier plugin, for every IDE on the IntelliJ Platform, with no Node.js or Prettier in your project. A...
+
+vendor: KOT&amp;CO
+downloads: 1
+pricingModel: FREEMIUM
+xmlId: kotco.utilhue</description>
+      <pubDate>Fri, 04 Dec 2026 08:25:41 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36815-utilhue-class-order--color</guid>
+      <dc:date>2026-12-04T08:25:41Z</dc:date>
+    </item>
+    <item>
+      <title>Project Todo List - Thu Dec 03 06:35:10 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36722-project-todo-list</link>
+      <description>Manage a local to-do list for each Android Studio project.
+
+vendor: TodoList
+downloads: 1
 pricingModel: FREE
-xmlId: com.veryation.afterlaunch</description>
-      <pubDate>Thu, 03 Dec 2026 00:10:27 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36688-after-launch</guid>
-      <dc:date>2026-12-03T00:10:27Z</dc:date>
+xmlId: com.lbh.studiotodo</description>
+      <pubDate>Thu, 03 Dec 2026 06:35:10 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36722-project-todo-list</guid>
+      <dc:date>2026-12-03T06:35:10Z</dc:date>
     </item>
     <item>
-      <title>Appwiir - Fri Dec 04 03:16:56 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/23160-appwiir</link>
-      <description>The Appwiir plugin provides an easy way to integrate the Appwiir Connector SDK into your Android project. The Connector SDK provides real-time collaboration via...
+      <title>Buildkite Build Status - Sun Nov 29 01:46:31 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36563-buildkite-build-status</link>
+      <description>See your Buildkite builds without leaving the editor. A Buildkite tool window lists the latest builds of your pipelines: state, branch, commit message, author and how...
 
-vendor: Appwiir
-downloads: 76
+vendor: Ledgerkite
+downloads: 1
 pricingModel: FREE
-xmlId: com.appwiir.android.plugin</description>
-      <pubDate>Fri, 04 Dec 2026 03:16:56 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/23160-appwiir</guid>
-      <dc:date>2026-12-04T03:16:56Z</dc:date>
+xmlId: com.ledgerkite.buildkite</description>
+      <pubDate>Sun, 29 Nov 2026 01:46:31 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36563-buildkite-build-status</guid>
+      <dc:date>2026-11-29T01:46:31Z</dc:date>
     </item>
     <item>
-      <title>CFD Case Files - Thu Dec 03 13:06:04 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36747-cfd-case-files</link>
-      <description>CFD Case Files makes IntelliJ IDEA, PyCharm, CLion and the other JetBrains IDEs (2025.1 and newer) read the dictionary files of an OpenFOAM case: controlDict...
+      <title>Grok-map - Sat Dec 05 11:39:09 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37046-grok-map</link>
+      <description>Find the AI-written code nobody on your team understands, and pay that comprehension debt down with quick quizzes from your coding agent. Gutter: AI-written lines are...
 
-vendor: Oskuvi
-downloads: 13
-pricingModel: PAID
-xmlId: com.npcoding.cfdcasefiles</description>
-      <pubDate>Thu, 03 Dec 2026 13:06:04 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36747-cfd-case-files</guid>
-      <dc:date>2026-12-03T13:06:04Z</dc:date>
-    </item>
-    <item>
-      <title>HPC Job Scripts - Thu Dec 03 13:05:09 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36746-hpc-job-scripts</link>
-      <description>HPC Job Scripts adds job-script support to the shell editor of IntelliJ IDEA, PyCharm, CLion and the other JetBrains IDEs (2025.1 and newer). It reads the #SBATCH...
-
-vendor: Oskuvi
-downloads: 13
-pricingModel: PAID
-xmlId: com.npcoding.hpcjobscripts</description>
-      <pubDate>Thu, 03 Dec 2026 13:05:09 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36746-hpc-job-scripts</guid>
-      <dc:date>2026-12-03T13:05:09Z</dc:date>
-    </item>
-    <item>
-      <title>GPX and KML Files - Thu Dec 03 13:04:13 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36745-gpx-and-kml-files</link>
-      <description>GPX and KML Files teaches IntelliJ IDEA, PyCharm, WebStorm and the other JetBrains IDEs (2025.1 and newer) to read GPS track files and map overlay files: GPX (.gpx...
-
-vendor: Oskuvi
-downloads: 14
-pricingModel: PAID
-xmlId: com.npcoding.gpxkmlfiles</description>
-      <pubDate>Thu, 03 Dec 2026 13:04:13 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36745-gpx-and-kml-files</guid>
-      <dc:date>2026-12-03T13:04:13Z</dc:date>
-    </item>
-    <item>
-      <title>URDF and Xacro Files - Thu Dec 03 13:03:17 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36744-urdf-and-xacro-files</link>
-      <description>URDF and Xacro Files teaches IntelliJ IDEA, PyCharm, CLion and the other JetBrains IDEs (2025.1 and newer) to read robot description files: URDF (.urdf), Xacro...
-
-vendor: Oskuvi
-downloads: 15
-pricingModel: PAID
-xmlId: com.npcoding.robotdescription</description>
-      <pubDate>Thu, 03 Dec 2026 13:03:17 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36744-urdf-and-xacro-files</guid>
-      <dc:date>2026-12-03T13:03:17Z</dc:date>
-    </item>
-    <item>
-      <title>A2L Calibration - Thu Dec 03 13:01:44 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36743-a2l-calibration</link>
-      <description>A2L Calibration makes IntelliJ IDEA, PyCharm and the other JetBrains IDEs (2025.1 and newer) read A2L files (.a2l), the ASAP2 description files that calibration and...
-
-vendor: Oskuvi
-downloads: 13
-pricingModel: PAID
-xmlId: com.npcoding.a2lcalibration</description>
-      <pubDate>Thu, 03 Dec 2026 13:01:44 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36743-a2l-calibration</guid>
-      <dc:date>2026-12-03T13:01:44Z</dc:date>
-    </item>
-    <item>
-      <title>Logstash Studio by Digiverse - Thu Dec 03 11:20:59 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36735-logstash-studio-by-digiverse</link>
-      <description>Logstash pipeline configuration support for every JetBrains IDE: inputs, filters, outputs, codecs, conditionals and grok patterns, with checks that catch mistakes...
-
-vendor: Digiverse
-downloads: 13
-pricingModel: FREEMIUM
-xmlId: com.digiverse.logstash</description>
-      <pubDate>Thu, 03 Dec 2026 11:20:59 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36735-logstash-studio-by-digiverse</guid>
-      <dc:date>2026-12-03T11:20:59Z</dc:date>
-    </item>
-    <item>
-      <title>Psi Configuration - Thu Dec 03 14:48:10 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36555-psi-configuration</link>
-      <description>Support for Psi, the configuration format of cfg, written Ψ: files .psi, .ψ and .Ψ. Syntax highlighting, configurable colours, substitutions and escapes inside values...
-
-vendor: H8IO
-downloads: 12
+vendor: K. L. Aadithya
+downloads: 0
 pricingModel: FREE
-xmlId: io.h8.psi</description>
-      <pubDate>Thu, 03 Dec 2026 14:48:10 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36555-psi-configuration</guid>
-      <dc:date>2026-12-03T14:48:10Z</dc:date>
+xmlId: io.github.aadithyakl.grokmap</description>
+      <pubDate>Sat, 05 Dec 2026 11:39:09 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37046-grok-map</guid>
+      <dc:date>2026-12-05T11:39:09Z</dc:date>
     </item>
     <item>
-      <title>XptPrism CDISC XPT Viewer - Thu Dec 03 01:20:44 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36702-xptprism-cdisc-xpt-viewer</link>
-      <description>XptPrism CDISC XPT Viewer is a deterministic, 100% offline / air-gapped biopharma clinical-trial data inspector, FDA Technical Conformance Guide &amp;amp; Define-XML...
+      <title>NGINX Config (GMM) - Sat Dec 05 12:26:21 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37051-nginx-config-gmm-</link>
+      <description>nginx configuration support that actually lints, free. Catch the mistakes nginx -t would refuse (a directive in the wrong block, the wrong number of arguments...
 
-vendor: EdiPrism
-downloads: 12
+vendor: GMM
+downloads: 0
+pricingModel: FREE
+xmlId: net.gmmhub.nginx</description>
+      <pubDate>Sat, 05 Dec 2026 12:26:21 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37051-nginx-config-gmm-</guid>
+      <dc:date>2026-12-05T12:26:21Z</dc:date>
+    </item>
+    <item>
+      <title>Caddyfile (GMM) - Sat Dec 05 13:15:31 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37054-caddyfile-gmm-</link>
+      <description>Caddyfile support with a real language server, free. Catch what caddy adapt would reject while you type: global options in sites, directives in the wrong block...
+
+vendor: GMM
+downloads: 0
+pricingModel: FREE
+xmlId: net.gmmhub.caddy</description>
+      <pubDate>Sat, 05 Dec 2026 13:15:31 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37054-caddyfile-gmm-</guid>
+      <dc:date>2026-12-05T13:15:31Z</dc:date>
+    </item>
+    <item>
+      <title>Traefik Config (GMM) - Sat Dec 05 20:39:11 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37070-traefik-config-gmm-</link>
+      <description>Traefik Proxy configuration support with a real language server, free. Completion, official-reference hover, diagnostics and structure for Traefik 2.11 and 3.8 static...
+
+vendor: GMM
+downloads: 0
+pricingModel: FREE
+xmlId: net.gmmhub.traefik</description>
+      <pubDate>Sat, 05 Dec 2026 20:39:11 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37070-traefik-config-gmm-</guid>
+      <dc:date>2026-12-05T20:39:11Z</dc:date>
+    </item>
+    <item>
+      <title>Prismatic - Fri Dec 04 10:13:13 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36817-prismatic</link>
+      <description>Set a Time-Zone for your Dark and Light Themes to be displayed at.
+
+vendor: qdbp
+downloads: 1
+pricingModel: FREE
+xmlId: codes.qdbp.Prismatic</description>
+      <pubDate>Fri, 04 Dec 2026 10:13:13 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36817-prismatic</guid>
+      <dc:date>2026-12-04T10:13:13Z</dc:date>
+    </item>
+    <item>
+      <title>Kestra - Fri Nov 20 15:59:21 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36339-kestra</link>
+      <description>Author and run Kestra flows from your JetBrains IDE, backed by the Kestra instance you connect to. Instance-aware schema: task and property completion and structural...
+
+vendor: Kestra
+downloads: 1
+pricingModel: FREE
+xmlId: io.kestra.jetbrains</description>
+      <pubDate>Fri, 20 Nov 2026 15:59:21 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36339-kestra</guid>
+      <dc:date>2026-11-20T15:59:21Z</dc:date>
+    </item>
+    <item>
+      <title>RageKit - Sun Dec 06 12:34:03 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37111-ragekit</link>
+      <description>Support for RageKit .rk templates (Rageblade: XML elements, {{ }} expressions, @if/@foreach/@style) in PhpStorm. Syntax highlighting, brace/tag matching, folding...
+
+vendor: RageKit
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.ragekitphp.ragekit</description>
+      <pubDate>Sun, 06 Dec 2026 12:34:03 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37111-ragekit</guid>
+      <dc:date>2026-12-06T12:34:03Z</dc:date>
+    </item>
+    <item>
+      <title>Kerf - Sat Dec 05 16:59:24 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37065-kerf</link>
+      <description>Kerf's checks as you type, in PhpStorm, WebStorm, IntelliJ IDEA and other JetBrains IDEs. Problems underlined where they are: values off your design system's scales...
+
+vendor: SourceCodeSpain
+downloads: 0
+pricingModel: FREE
+xmlId: dev.kerfcss.kerf</description>
+      <pubDate>Sat, 05 Dec 2026 16:59:24 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37065-kerf</guid>
+      <dc:date>2026-12-05T16:59:24Z</dc:date>
+    </item>
+    <item>
+      <title>ChipProbe Debugger - Sun Dec 06 16:30:43 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37112-chipprobe-debugger</link>
+      <description>Visual embedded Rust hardware debugger plugin for JetBrains IDEs (such as RustRover), interfacing with a locally installed probe-rs CLI &amp;amp; DAP server. Independent...
+
+vendor: griskzx
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.griskzx.chipprobe</description>
+      <pubDate>Sun, 06 Dec 2026 16:30:43 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37112-chipprobe-debugger</guid>
+      <dc:date>2026-12-06T16:30:43Z</dc:date>
+    </item>
+    <item>
+      <title>SpotBugs Runner - Sat Dec 05 16:58:46 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37064-spotbugs-runner</link>
+      <description>Run SpotBugs 4.10.5 on your Java code and read the results in a tool window, including class files compiled for Java 25. Run SpotBugs on the current module or on the...
+
+vendor: GRAMSHIFT
+downloads: 0
 pricingModel: FREEMIUM
-xmlId: dev.ediprism.xpt</description>
-      <pubDate>Thu, 03 Dec 2026 01:20:44 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36702-xptprism-cdisc-xpt-viewer</guid>
-      <dc:date>2026-12-03T01:20:44Z</dc:date>
+xmlId: com.gramshift.spotbugsrunner</description>
+      <pubDate>Sat, 05 Dec 2026 16:58:46 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37064-spotbugs-runner</guid>
+      <dc:date>2026-12-05T16:58:46Z</dc:date>
     </item>
     <item>
-      <title>Tablewright: SQLite Browser - Fri Dec 04 06:25:30 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36685-tablewright-sqlite-browser</link>
-      <description>Tablewright opens SQLite database files (.sqlite, .db, .db3 and any file that starts with the SQLite header) in a table browser inside your JetBrains IDE. It opens...
+      <title>Mojo Language Support - Sat Dec 05 19:18:00 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37067-mojo-language-support</link>
+      <description>Write Mojo in PyCharm, IntelliJ IDEA, CLion and other JetBrains IDEs: syntax highlighting for .mojo and .&#x1f525; files is free, and Pro adds code completion, errors as you...
 
-vendor: OpsToolkit
-downloads: 24
+vendor: GRAMSHIFT
+downloads: 0
 pricingModel: FREEMIUM
-xmlId: com.opstoolkit.sqlite</description>
-      <pubDate>Fri, 04 Dec 2026 06:25:30 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36685-tablewright-sqlite-browser</guid>
-      <dc:date>2026-12-04T06:25:30Z</dc:date>
+xmlId: com.gramshift.mojo</description>
+      <pubDate>Sat, 05 Dec 2026 19:18:00 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37067-mojo-language-support</guid>
+      <dc:date>2026-12-05T19:18:00Z</dc:date>
     </item>
     <item>
-      <title>Specwright for OpenAPI - Fri Dec 04 06:29:28 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36684-specwright-for-openapi</link>
-      <description>Specwright adds OpenAPI 2.0, 3.0, 3.1 and 3.2 support to your JetBrains IDE: schema completion and validation, $ref navigation and rename across files, and a list of...
+      <title>Git Config Done Right - Thu Dec 03 21:32:32 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36774-git-config-done-right</link>
+      <description>Use a different git identity per project: work email with a GPG key for GitLab, the same email with another signing key for GitHub, your private account for side...
 
-vendor: OpsToolkit
-downloads: 19
-pricingModel: FREEMIUM
-xmlId: com.opstoolkit.openapi</description>
-      <pubDate>Fri, 04 Dec 2026 06:29:28 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36684-specwright-for-openapi</guid>
-      <dc:date>2026-12-04T06:29:28Z</dc:date>
-    </item>
-    <item>
-      <title>Lingowright: i18n Manager - Fri Dec 04 06:29:50 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36683-lingowright-i18n-manager</link>
-      <description>Lingowright shows the translated text in place of i18n keys, completes and checks keys in your code, and gives you one table to edit every locale. It works in every...
-
-vendor: OpsToolkit
-downloads: 22
-pricingModel: FREEMIUM
-xmlId: com.opstoolkit.i18n</description>
-      <pubDate>Fri, 04 Dec 2026 06:29:50 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36683-lingowright-i18n-manager</guid>
-      <dc:date>2026-12-04T06:29:50Z</dc:date>
-    </item>
-    <item>
-      <title>Shaderwright for GLSL - Fri Dec 04 06:30:09 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36682-shaderwright-for-glsl</link>
-      <description>Shaderwright adds GLSL support to your JetBrains IDE for OpenGL (GLSL 1.10 to 4.60), OpenGL ES and WebGL (GLSL ES 1.00 to 3.20) and Vulkan GLSL: highlighting...
-
-vendor: OpsToolkit
-downloads: 21
-pricingModel: FREEMIUM
-xmlId: com.opstoolkit.glsl</description>
-      <pubDate>Fri, 04 Dec 2026 06:30:09 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36682-shaderwright-for-glsl</guid>
-      <dc:date>2026-12-04T06:30:09Z</dc:date>
-    </item>
-    <item>
-      <title>Taskwright for Ansible - Wed Dec 02 17:04:31 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36680-taskwright-for-ansible</link>
-      <description>Taskwright adds Ansible support to JetBrains IDEs: completion and checks for modules and their options, taken from the ansible-doc you have installed, plus Jinja2 that...
-
-vendor: OpsToolkit
-downloads: 13
-pricingModel: PAID
-xmlId: com.opstoolkit.ansible</description>
-      <pubDate>Wed, 02 Dec 2026 17:04:31 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36680-taskwright-for-ansible</guid>
-      <dc:date>2026-12-02T17:04:31Z</dc:date>
-    </item>
-    <item>
-      <title>Logwright Log Viewer - Sun Nov 22 10:15:04 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36374-logwright-log-viewer</link>
-      <description>Logwright opens log files of any size in a colour-coded viewer inside your JetBrains IDE, and keeps small logs editable in the normal editor. In my test a 1 GB log...
-
-vendor: OpsToolkit
-downloads: 13
-pricingModel: FREEMIUM
-xmlId: com.opstoolkit.logviewer</description>
-      <pubDate>Sun, 22 Nov 2026 10:15:04 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36374-logwright-log-viewer</guid>
-      <dc:date>2026-11-22T10:15:04Z</dc:date>
+vendor: Giorgi Grigalashvili
+downloads: 2
+pricingModel: FREE
+xmlId: io.github.grigala.git-config-done-right</description>
+      <pubDate>Thu, 03 Dec 2026 21:32:32 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36774-git-config-done-right</guid>
+      <dc:date>2026-12-03T21:32:32Z</dc:date>
     </item>
   </channel>
 </rss>
