@@ -6,6 +6,19 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Keil uVision &amp; MDK Support - Fri Dec 04 11:00:50 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36780-keil-uvision--mdk-support</link>
+      <description>Open Keil uVision projects (.uvprojx, .uvproj, .uvmpw) in CLion and work on Arm Cortex-M firmware with full C/C++ code insight — no red code, navigation into HAL, BSP...
+
+vendor: Superior Actors
+downloads: 3
+pricingModel: PAID
+xmlId: com.superioractors.keil</description>
+      <pubDate>Fri, 04 Dec 2026 11:00:50 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36780-keil-uvision--mdk-support</guid>
+      <dc:date>2026-12-04T11:00:50Z</dc:date>
+    </item>
+    <item>
       <title>CSV Inspector - Wed Nov 25 03:05:21 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36454-csv-inspector</link>
       <description>Open very large .csv and .tsv files as a table right inside the IDE, without loading them into memory. Rows are indexed in the background and read on demand. There is...
@@ -24,7 +37,7 @@ xmlId: dev.fumulabo.csv</description>
       <description>Axle: the build tool for monorepos. Fast, cached builds. One binary, zero config. The Axle plugin brings your monorepo's tasks into IntelliJ IDEA, WebStorm and the...
 
 vendor: Axle
-downloads: 0
+downloads: 3
 pricingModel: FREE
 xmlId: dev.axlers.axle</description>
       <pubDate>Sun, 06 Dec 2026 23:03:16 GMT</pubDate>
@@ -37,7 +50,7 @@ xmlId: dev.axlers.axle</description>
       <description>Copy files and folders as one document for a language model: a header, the directory tree and the files, as plain text, Markdown or XML. The work is done by cfc...
 
 vendor: src-dbgr
-downloads: 0
+downloads: 3
 pricingModel: FREE
 xmlId: io.github.srcdbgr.cfc</description>
       <pubDate>Sun, 06 Dec 2026 22:32:41 GMT</pubDate>
@@ -50,7 +63,7 @@ xmlId: io.github.srcdbgr.cfc</description>
       <description>Wrangler runs coding agents in parallel inside your JetBrains IDE, each in its own git worktree. One task, one worktree. Each task gets its own branch and worktree, so...
 
 vendor: Mark Lehmoine
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: io.github.mlehmoine.wrangler</description>
       <pubDate>Sun, 06 Dec 2026 22:35:30 GMT</pubDate>
@@ -63,7 +76,7 @@ xmlId: io.github.mlehmoine.wrangler</description>
       <description>Phone not showing up over wireless debugging? Press Run Doctor. It finds why your Android phone won't connect over Wi-Fi, fixes what it can, and tells you the one...
 
 vendor: Debayan G
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: com.redfox.adbdoctor</description>
       <pubDate>Sun, 06 Dec 2026 18:06:51 GMT</pubDate>
@@ -76,7 +89,7 @@ xmlId: com.redfox.adbdoctor</description>
       <description>Local architecture checks for Symfony in PhpStorm. Sillbeam uses the Sillbeam Core already installed in your application to detect architectural violations and explain...
 
 vendor: WebSign
-downloads: 2
+downloads: 3
 pricingModel: FREE
 xmlId: dev.websign.sillbeam</description>
       <pubDate>Thu, 03 Dec 2026 12:35:37 GMT</pubDate>
@@ -89,7 +102,7 @@ xmlId: dev.websign.sillbeam</description>
       <description>Syntax highlighting, layer structure view, folding and quick documentation for G-code files used by 3D printers and CNC machines. Features File recognition for .gcode...
 
 vendor: Cryptochrom
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: de.zer0ne.gcode</description>
       <pubDate>Sat, 05 Dec 2026 16:05:06 GMT</pubDate>
@@ -102,7 +115,7 @@ xmlId: de.zer0ne.gcode</description>
       <description>Syntax highlighting, scene outline, folding and character name completion for screenplays written in the Fountain format (.fountain). Features Highlighting of every...
 
 vendor: Cryptochrom
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: de.zer0ne.fountain</description>
       <pubDate>Sat, 05 Dec 2026 16:08:33 GMT</pubDate>
@@ -115,7 +128,7 @@ xmlId: de.zer0ne.fountain</description>
       <description>Write sheet music in LilyPond (.ly, .ily) with highlighting, bracket checks, navigation between variables and command completion. Features Highlighting of commands...
 
 vendor: Cryptochrom
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: de.zer0ne.lilypond</description>
       <pubDate>Sat, 05 Dec 2026 16:11:02 GMT</pubDate>
@@ -128,7 +141,7 @@ xmlId: de.zer0ne.lilypond</description>
       <description>Edit subtitle files (.srt and .vtt) with highlighting, timing checks and one-step shifting of all or selected subtitles. Features Highlighting of numbers, timestamps...
 
 vendor: Cryptochrom
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: de.zer0ne.subtitles</description>
       <pubDate>Sat, 05 Dec 2026 16:14:23 GMT</pubDate>
@@ -141,7 +154,7 @@ xmlId: de.zer0ne.subtitles</description>
       <description>Edit tunes in ABC music notation (.abc) with highlighting, an outline of all tunes, header checks and a bar length check that finds bars with too many or too few...
 
 vendor: Cryptochrom
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: de.zer0ne.abc</description>
       <pubDate>Sat, 05 Dec 2026 16:15:10 GMT</pubDate>
@@ -154,7 +167,7 @@ xmlId: de.zer0ne.abc</description>
       <description>Edit AutoLISP programs (.lsp, .mnl) with highlighting, parenthesis checks, an outline of all functions, navigation, completion and checks for variables that...
 
 vendor: Cryptochrom
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: de.zer0ne.autolisp</description>
       <pubDate>Sat, 05 Dec 2026 16:16:01 GMT</pubDate>
@@ -167,7 +180,7 @@ xmlId: de.zer0ne.autolisp</description>
       <description>Find the branch you worked on yesterday: a popup lists the Git branches of the project sorted by the date of their last commit, newest first, and checks out the one...
 
 vendor: Cryptochrom
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: de.zer0ne.branchesbydate</description>
       <pubDate>Sat, 05 Dec 2026 16:17:02 GMT</pubDate>
@@ -180,7 +193,7 @@ xmlId: de.zer0ne.branchesbydate</description>
       <description>Run something after a run configuration: start another run configuration or open a URL when the run has started or has ended, always or only on success or failure...
 
 vendor: Cryptochrom
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: de.zer0ne.afterlaunch</description>
       <pubDate>Sat, 05 Dec 2026 16:17:53 GMT</pubDate>
@@ -188,30 +201,30 @@ xmlId: de.zer0ne.afterlaunch</description>
       <dc:date>2026-12-05T16:17:53Z</dc:date>
     </item>
     <item>
-      <title>Custom Multi-Branch Push - Fri Dec 04 04:51:53 UTC 2026</title>
+      <title>Custom Multi-Branch Push - Mon Dec 07 15:33:15 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36802-custom-multi-branch-push</link>
       <description>A Git push dialog for PyCharm and IntelliJ IDEA that lists unpushed commits, lets you select individual commits and assign each commit (or group) to a different remote...
 
 vendor: razerdp
-downloads: 1
+downloads: 2
 pricingModel: FREE
 xmlId: com.custompush.multibranch</description>
-      <pubDate>Fri, 04 Dec 2026 04:51:53 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 15:33:15 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36802-custom-multi-branch-push</guid>
-      <dc:date>2026-12-04T04:51:53Z</dc:date>
+      <dc:date>2026-12-07T15:33:15Z</dc:date>
     </item>
     <item>
-      <title>God of Emacs - Thu Dec 03 15:16:49 UTC 2026</title>
+      <title>God of Emacs - Mon Dec 07 15:31:08 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36742-god-of-emacs</link>
       <description>Emacs key bindings, keyboard macros and command repeats for JetBrains IDEs. It does it properly in the plugin, allowing unbound commands to be transferred to the...
 
 vendor: Vigilans
-downloads: 2
+downloads: 3
 pricingModel: FREE
 xmlId: co.vigilans.godofemacs</description>
-      <pubDate>Thu, 03 Dec 2026 15:16:49 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 15:31:08 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36742-god-of-emacs</guid>
-      <dc:date>2026-12-03T15:16:49Z</dc:date>
+      <dc:date>2026-12-07T15:31:08Z</dc:date>
     </item>
     <item>
       <title>Rustroid - Sun Dec 06 17:48:10 UTC 2026</title>
@@ -219,7 +232,7 @@ xmlId: co.vigilans.godofemacs</description>
       <description>Build, run, and debug Rust on an Android device or emulator from RustRover. Build and run a Cargo binary over ADB without installing an APK. Connect RustRover's LLDB...
 
 vendor: Shehan Shalinda
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: com.github.shehans.rustandroid</description>
       <pubDate>Sun, 06 Dec 2026 17:48:10 GMT</pubDate>
@@ -227,17 +240,17 @@ xmlId: com.github.shehans.rustandroid</description>
       <dc:date>2026-12-06T17:48:10Z</dc:date>
     </item>
     <item>
-      <title>Service Visualizer - Fri Dec 04 22:10:56 UTC 2026</title>
+      <title>Service Visualizer - Mon Dec 07 16:50:12 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36843-service-visualizer</link>
       <description>A zoomable map of how a backend service works: where data comes in, how it is processed and where it goes. Zoom from the service and its neighbours (callers, queues...
 
 vendor: OsmoSoft
-downloads: 1
+downloads: 2
 pricingModel: FREE
 xmlId: app.osmosoft.service-visualizer</description>
-      <pubDate>Fri, 04 Dec 2026 22:10:56 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 16:50:12 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36843-service-visualizer</guid>
-      <dc:date>2026-12-04T22:10:56Z</dc:date>
+      <dc:date>2026-12-07T16:50:12Z</dc:date>
     </item>
     <item>
       <title>MyBatis Plus SQL Log - Sun Dec 06 10:50:39 UTC 2026</title>
@@ -245,25 +258,12 @@ xmlId: app.osmosoft.service-visualizer</description>
       <description>MyBatis Plus SQL Log for IntelliJ IDEA: see the real SQL that MyBatis / MyBatis-Plus actually executes, with parameters already substituted, statement ids, mapper...
 
 vendor: TwoKe
-downloads: 1
+downloads: 3
 pricingModel: FREE
 xmlId: cn.com.twoke.plugins.mybatis-plus-log</description>
       <pubDate>Sun, 06 Dec 2026 10:50:39 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37053-mybatis-plus-sql-log</guid>
       <dc:date>2026-12-06T10:50:39Z</dc:date>
-    </item>
-    <item>
-      <title>Slop Sensei - Sat Dec 05 21:36:32 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37072-slop-sensei</link>
-      <description>Slop Sensei replays the code your AI agent wrote as a spoken, typed tutorial, one class or method at a time, so you understand it before you ship it. Pick uncommitted...
-
-vendor: Slop Sensei
-downloads: 0
-pricingModel: FREE
-xmlId: com.slopsensei</description>
-      <pubDate>Sat, 05 Dec 2026 21:36:32 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37072-slop-sensei</guid>
-      <dc:date>2026-12-05T21:36:32Z</dc:date>
     </item>
   </channel>
 </rss>
