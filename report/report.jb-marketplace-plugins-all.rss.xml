@@ -6,264 +6,264 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
-      <title>NetCDF, HDF5 &amp; NumPy Viewer - Sat Nov 07 10:16:50 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/35879-netcdf-hdf5--numpy-viewer</link>
-      <description>Open NetCDF (.nc, .nc4, .cdf), HDF5 (.h5, .hdf5, .he5) and NumPy (.npy, .npz) files in a read-only viewer inside PyCharm, IntelliJ IDEA, DataSpell, CLion and the other...
+      <title>CSV Inspector - Wed Nov 25 03:05:21 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36454-csv-inspector</link>
+      <description>Open very large .csv and .tsv files as a table right inside the IDE, without loading them into memory. Rows are indexed in the background and read on demand. There is...
 
-vendor: Zovo
-downloads: 1
-pricingModel: FREE
-xmlId: zovo.science-data-viewer</description>
-      <pubDate>Sat, 07 Nov 2026 10:16:50 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/35879-netcdf-hdf5--numpy-viewer</guid>
-      <dc:date>2026-11-07T10:16:50Z</dc:date>
-    </item>
-    <item>
-      <title>AI Usage Meter: Claude Code, Codex &amp; Gemini CLI - Sat Nov 07 09:13:15 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/35877-ai-usage-meter-claude-code-codex--gemini-cli</link>
-      <description>See your Claude Code, Codex and Gemini CLI usage in the IDE status bar: the Claude Code 5-hour and weekly limits, the Codex rate limits, and today's tokens and...
-
-vendor: Zovo
-downloads: 1
-pricingModel: FREE
-xmlId: zovo.ai-usage-meter</description>
-      <pubDate>Sat, 07 Nov 2026 09:13:15 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/35877-ai-usage-meter-claude-code-codex--gemini-cli</guid>
-      <dc:date>2026-11-07T09:13:15Z</dc:date>
-    </item>
-    <item>
-      <title>Context Drift: AGENTS.md &amp; CLAUDE.md Linter - Sat Nov 07 07:46:06 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/35875-context-drift-agents-md--claude-md-linter</link>
-      <description>Context Drift finds the commands, paths and versions in your AGENTS.md, CLAUDE.md, Cursor, Copilot and Windsurf rules that no longer match your repo. Coding agents...
-
-vendor: Zovo
-downloads: 1
-pricingModel: FREE
-xmlId: zovo.context-drift</description>
-      <pubDate>Sat, 07 Nov 2026 07:46:06 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/35875-context-drift-agents-md--claude-md-linter</guid>
-      <dc:date>2026-11-07T07:46:06Z</dc:date>
-    </item>
-    <item>
-      <title>Terminal Clean Copy - Thu Dec 03 09:46:18 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36733-terminal-clean-copy</link>
-      <description>Cleans text copied from the built-in terminal, made for Claude Code and other terminal UIs: removes the trailing whitespace that fills every line up to the window...
-
-vendor: MarcoSchweppe
-downloads: 1
-pricingModel: FREE
-xmlId: dev.schweppe.terminal-clean-copy</description>
-      <pubDate>Thu, 03 Dec 2026 09:46:18 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36733-terminal-clean-copy</guid>
-      <dc:date>2026-12-03T09:46:18Z</dc:date>
-    </item>
-    <item>
-      <title>Pathlink: Console Links - Fri Dec 04 08:25:37 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36814-pathlink-console-links</link>
-      <description>Clickable file paths in every console of every IDE on the IntelliJ Platform: run and debug output, test runners, build tools and the terminal. Click a path and the...
-
-vendor: KOT&amp;CO
-downloads: 1
+vendor: hitsuji__works
+downloads: 3
 pricingModel: FREEMIUM
-xmlId: kotco.pathlink</description>
-      <pubDate>Fri, 04 Dec 2026 08:25:37 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36814-pathlink-console-links</guid>
-      <dc:date>2026-12-04T08:25:37Z</dc:date>
+xmlId: dev.fumulabo.csv</description>
+      <pubDate>Wed, 25 Nov 2026 03:05:21 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36454-csv-inspector</guid>
+      <dc:date>2026-11-25T03:05:21Z</dc:date>
     </item>
     <item>
-      <title>Utilhue: Class Order &amp; Color - Fri Dec 04 08:25:41 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36815-utilhue-class-order--color</link>
-      <description>Tailwind CSS class sorting in the official order of the Prettier plugin, for every IDE on the IntelliJ Platform, with no Node.js or Prettier in your project. A...
+      <title>Axle - Sun Dec 06 23:03:16 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37119-axle</link>
+      <description>Axle: the build tool for monorepos. Fast, cached builds. One binary, zero config. The Axle plugin brings your monorepo's tasks into IntelliJ IDEA, WebStorm and the...
 
-vendor: KOT&amp;CO
-downloads: 1
-pricingModel: FREEMIUM
-xmlId: kotco.utilhue</description>
-      <pubDate>Fri, 04 Dec 2026 08:25:41 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36815-utilhue-class-order--color</guid>
-      <dc:date>2026-12-04T08:25:41Z</dc:date>
-    </item>
-    <item>
-      <title>Project Todo List - Thu Dec 03 06:35:10 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36722-project-todo-list</link>
-      <description>Manage a local to-do list for each Android Studio project.
-
-vendor: TodoList
-downloads: 1
-pricingModel: FREE
-xmlId: com.lbh.studiotodo</description>
-      <pubDate>Thu, 03 Dec 2026 06:35:10 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36722-project-todo-list</guid>
-      <dc:date>2026-12-03T06:35:10Z</dc:date>
-    </item>
-    <item>
-      <title>Buildkite Build Status - Sun Nov 29 01:46:31 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36563-buildkite-build-status</link>
-      <description>See your Buildkite builds without leaving the editor. A Buildkite tool window lists the latest builds of your pipelines: state, branch, commit message, author and how...
-
-vendor: Ledgerkite
-downloads: 1
-pricingModel: FREE
-xmlId: com.ledgerkite.buildkite</description>
-      <pubDate>Sun, 29 Nov 2026 01:46:31 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36563-buildkite-build-status</guid>
-      <dc:date>2026-11-29T01:46:31Z</dc:date>
-    </item>
-    <item>
-      <title>Grok-map - Sat Dec 05 11:39:09 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37046-grok-map</link>
-      <description>Find the AI-written code nobody on your team understands, and pay that comprehension debt down with quick quizzes from your coding agent. Gutter: AI-written lines are...
-
-vendor: K. L. Aadithya
+vendor: Axle
 downloads: 0
 pricingModel: FREE
-xmlId: io.github.aadithyakl.grokmap</description>
-      <pubDate>Sat, 05 Dec 2026 11:39:09 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37046-grok-map</guid>
-      <dc:date>2026-12-05T11:39:09Z</dc:date>
+xmlId: dev.axlers.axle</description>
+      <pubDate>Sun, 06 Dec 2026 23:03:16 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37119-axle</guid>
+      <dc:date>2026-12-06T23:03:16Z</dc:date>
     </item>
     <item>
-      <title>NGINX Config (GMM) - Sat Dec 05 12:26:21 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37051-nginx-config-gmm-</link>
-      <description>nginx configuration support that actually lints, free. Catch the mistakes nginx -t would refuse (a directive in the wrong block, the wrong number of arguments...
+      <title>CFC LLM Context - Sun Dec 06 22:32:41 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37120-cfc-llm-context</link>
+      <description>Copy files and folders as one document for a language model: a header, the directory tree and the files, as plain text, Markdown or XML. The work is done by cfc...
 
-vendor: GMM
+vendor: src-dbgr
 downloads: 0
 pricingModel: FREE
-xmlId: net.gmmhub.nginx</description>
-      <pubDate>Sat, 05 Dec 2026 12:26:21 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37051-nginx-config-gmm-</guid>
-      <dc:date>2026-12-05T12:26:21Z</dc:date>
+xmlId: io.github.srcdbgr.cfc</description>
+      <pubDate>Sun, 06 Dec 2026 22:32:41 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37120-cfc-llm-context</guid>
+      <dc:date>2026-12-06T22:32:41Z</dc:date>
     </item>
     <item>
-      <title>Caddyfile (GMM) - Sat Dec 05 13:15:31 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37054-caddyfile-gmm-</link>
-      <description>Caddyfile support with a real language server, free. Catch what caddy adapt would reject while you type: global options in sites, directives in the wrong block...
+      <title>Wrangler - Sun Dec 06 22:35:30 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37121-wrangler</link>
+      <description>Wrangler runs coding agents in parallel inside your JetBrains IDE, each in its own git worktree. One task, one worktree. Each task gets its own branch and worktree, so...
 
-vendor: GMM
+vendor: Mark Lehmoine
 downloads: 0
 pricingModel: FREE
-xmlId: net.gmmhub.caddy</description>
-      <pubDate>Sat, 05 Dec 2026 13:15:31 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37054-caddyfile-gmm-</guid>
-      <dc:date>2026-12-05T13:15:31Z</dc:date>
+xmlId: io.github.mlehmoine.wrangler</description>
+      <pubDate>Sun, 06 Dec 2026 22:35:30 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37121-wrangler</guid>
+      <dc:date>2026-12-06T22:35:30Z</dc:date>
     </item>
     <item>
-      <title>Traefik Config (GMM) - Sat Dec 05 20:39:11 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37070-traefik-config-gmm-</link>
-      <description>Traefik Proxy configuration support with a real language server, free. Completion, official-reference hover, diagnostics and structure for Traefik 2.11 and 3.8 static...
+      <title>ADB Wi-Fi Doctor - Sun Dec 06 18:06:51 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37118-adb-wi-fi-doctor</link>
+      <description>Phone not showing up over wireless debugging? Press Run Doctor. It finds why your Android phone won't connect over Wi-Fi, fixes what it can, and tells you the one...
 
-vendor: GMM
+vendor: Debayan G
 downloads: 0
 pricingModel: FREE
-xmlId: net.gmmhub.traefik</description>
-      <pubDate>Sat, 05 Dec 2026 20:39:11 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37070-traefik-config-gmm-</guid>
-      <dc:date>2026-12-05T20:39:11Z</dc:date>
+xmlId: com.redfox.adbdoctor</description>
+      <pubDate>Sun, 06 Dec 2026 18:06:51 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37118-adb-wi-fi-doctor</guid>
+      <dc:date>2026-12-06T18:06:51Z</dc:date>
     </item>
     <item>
-      <title>Prismatic - Fri Dec 04 10:13:13 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36817-prismatic</link>
-      <description>Set a Time-Zone for your Dark and Light Themes to be displayed at.
+      <title>Sillbeam - Thu Dec 03 12:35:37 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36639-sillbeam</link>
+      <description>Local architecture checks for Symfony in PhpStorm. Sillbeam uses the Sillbeam Core already installed in your application to detect architectural violations and explain...
 
-vendor: qdbp
-downloads: 1
-pricingModel: FREE
-xmlId: codes.qdbp.Prismatic</description>
-      <pubDate>Fri, 04 Dec 2026 10:13:13 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36817-prismatic</guid>
-      <dc:date>2026-12-04T10:13:13Z</dc:date>
-    </item>
-    <item>
-      <title>Kestra - Fri Nov 20 15:59:21 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36339-kestra</link>
-      <description>Author and run Kestra flows from your JetBrains IDE, backed by the Kestra instance you connect to. Instance-aware schema: task and property completion and structural...
-
-vendor: Kestra
-downloads: 1
-pricingModel: FREE
-xmlId: io.kestra.jetbrains</description>
-      <pubDate>Fri, 20 Nov 2026 15:59:21 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36339-kestra</guid>
-      <dc:date>2026-11-20T15:59:21Z</dc:date>
-    </item>
-    <item>
-      <title>RageKit - Sun Dec 06 12:34:03 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37111-ragekit</link>
-      <description>Support for RageKit .rk templates (Rageblade: XML elements, {{ }} expressions, @if/@foreach/@style) in PhpStorm. Syntax highlighting, brace/tag matching, folding...
-
-vendor: RageKit
-downloads: 0
-pricingModel: FREE
-xmlId: io.github.ragekitphp.ragekit</description>
-      <pubDate>Sun, 06 Dec 2026 12:34:03 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37111-ragekit</guid>
-      <dc:date>2026-12-06T12:34:03Z</dc:date>
-    </item>
-    <item>
-      <title>Kerf - Sat Dec 05 16:59:24 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37065-kerf</link>
-      <description>Kerf's checks as you type, in PhpStorm, WebStorm, IntelliJ IDEA and other JetBrains IDEs. Problems underlined where they are: values off your design system's scales...
-
-vendor: SourceCodeSpain
-downloads: 0
-pricingModel: FREE
-xmlId: dev.kerfcss.kerf</description>
-      <pubDate>Sat, 05 Dec 2026 16:59:24 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37065-kerf</guid>
-      <dc:date>2026-12-05T16:59:24Z</dc:date>
-    </item>
-    <item>
-      <title>ChipProbe Debugger - Sun Dec 06 16:30:43 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37112-chipprobe-debugger</link>
-      <description>Visual embedded Rust hardware debugger plugin for JetBrains IDEs (such as RustRover), interfacing with a locally installed probe-rs CLI &amp;amp; DAP server. Independent...
-
-vendor: griskzx
-downloads: 0
-pricingModel: FREE
-xmlId: io.github.griskzx.chipprobe</description>
-      <pubDate>Sun, 06 Dec 2026 16:30:43 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37112-chipprobe-debugger</guid>
-      <dc:date>2026-12-06T16:30:43Z</dc:date>
-    </item>
-    <item>
-      <title>SpotBugs Runner - Sat Dec 05 16:58:46 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37064-spotbugs-runner</link>
-      <description>Run SpotBugs 4.10.5 on your Java code and read the results in a tool window, including class files compiled for Java 25. Run SpotBugs on the current module or on the...
-
-vendor: GRAMSHIFT
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: com.gramshift.spotbugsrunner</description>
-      <pubDate>Sat, 05 Dec 2026 16:58:46 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37064-spotbugs-runner</guid>
-      <dc:date>2026-12-05T16:58:46Z</dc:date>
-    </item>
-    <item>
-      <title>Mojo Language Support - Sat Dec 05 19:18:00 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37067-mojo-language-support</link>
-      <description>Write Mojo in PyCharm, IntelliJ IDEA, CLion and other JetBrains IDEs: syntax highlighting for .mojo and .&#x1f525; files is free, and Pro adds code completion, errors as you...
-
-vendor: GRAMSHIFT
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: com.gramshift.mojo</description>
-      <pubDate>Sat, 05 Dec 2026 19:18:00 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37067-mojo-language-support</guid>
-      <dc:date>2026-12-05T19:18:00Z</dc:date>
-    </item>
-    <item>
-      <title>Git Config Done Right - Thu Dec 03 21:32:32 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36774-git-config-done-right</link>
-      <description>Use a different git identity per project: work email with a GPG key for GitLab, the same email with another signing key for GitHub, your private account for side...
-
-vendor: Giorgi Grigalashvili
+vendor: WebSign
 downloads: 2
 pricingModel: FREE
-xmlId: io.github.grigala.git-config-done-right</description>
-      <pubDate>Thu, 03 Dec 2026 21:32:32 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36774-git-config-done-right</guid>
-      <dc:date>2026-12-03T21:32:32Z</dc:date>
+xmlId: dev.websign.sillbeam</description>
+      <pubDate>Thu, 03 Dec 2026 12:35:37 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36639-sillbeam</guid>
+      <dc:date>2026-12-03T12:35:37Z</dc:date>
+    </item>
+    <item>
+      <title>G-Code Support - Sat Dec 05 16:05:06 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37056-g-code-support</link>
+      <description>Syntax highlighting, layer structure view, folding and quick documentation for G-code files used by 3D printers and CNC machines. Features File recognition for .gcode...
+
+vendor: Cryptochrom
+downloads: 0
+pricingModel: FREE
+xmlId: de.zer0ne.gcode</description>
+      <pubDate>Sat, 05 Dec 2026 16:05:06 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37056-g-code-support</guid>
+      <dc:date>2026-12-05T16:05:06Z</dc:date>
+    </item>
+    <item>
+      <title>Fountain Screenplay Support - Sat Dec 05 16:08:33 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37057-fountain-screenplay-support</link>
+      <description>Syntax highlighting, scene outline, folding and character name completion for screenplays written in the Fountain format (.fountain). Features Highlighting of every...
+
+vendor: Cryptochrom
+downloads: 0
+pricingModel: FREE
+xmlId: de.zer0ne.fountain</description>
+      <pubDate>Sat, 05 Dec 2026 16:08:33 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37057-fountain-screenplay-support</guid>
+      <dc:date>2026-12-05T16:08:33Z</dc:date>
+    </item>
+    <item>
+      <title>LilyPond Support - Sat Dec 05 16:11:02 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37058-lilypond-support</link>
+      <description>Write sheet music in LilyPond (.ly, .ily) with highlighting, bracket checks, navigation between variables and command completion. Features Highlighting of commands...
+
+vendor: Cryptochrom
+downloads: 0
+pricingModel: FREE
+xmlId: de.zer0ne.lilypond</description>
+      <pubDate>Sat, 05 Dec 2026 16:11:02 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37058-lilypond-support</guid>
+      <dc:date>2026-12-05T16:11:02Z</dc:date>
+    </item>
+    <item>
+      <title>SRT and WebVTT Subtitle Support - Sat Dec 05 16:14:23 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37059-srt-and-webvtt-subtitle-support</link>
+      <description>Edit subtitle files (.srt and .vtt) with highlighting, timing checks and one-step shifting of all or selected subtitles. Features Highlighting of numbers, timestamps...
+
+vendor: Cryptochrom
+downloads: 0
+pricingModel: FREE
+xmlId: de.zer0ne.subtitles</description>
+      <pubDate>Sat, 05 Dec 2026 16:14:23 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37059-srt-and-webvtt-subtitle-support</guid>
+      <dc:date>2026-12-05T16:14:23Z</dc:date>
+    </item>
+    <item>
+      <title>ABC Music Notation Support - Sat Dec 05 16:15:10 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37060-abc-music-notation-support</link>
+      <description>Edit tunes in ABC music notation (.abc) with highlighting, an outline of all tunes, header checks and a bar length check that finds bars with too many or too few...
+
+vendor: Cryptochrom
+downloads: 0
+pricingModel: FREE
+xmlId: de.zer0ne.abc</description>
+      <pubDate>Sat, 05 Dec 2026 16:15:10 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37060-abc-music-notation-support</guid>
+      <dc:date>2026-12-05T16:15:10Z</dc:date>
+    </item>
+    <item>
+      <title>AutoLISP Support - Sat Dec 05 16:16:01 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37061-autolisp-support</link>
+      <description>Edit AutoLISP programs (.lsp, .mnl) with highlighting, parenthesis checks, an outline of all functions, navigation, completion and checks for variables that...
+
+vendor: Cryptochrom
+downloads: 0
+pricingModel: FREE
+xmlId: de.zer0ne.autolisp</description>
+      <pubDate>Sat, 05 Dec 2026 16:16:01 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37061-autolisp-support</guid>
+      <dc:date>2026-12-05T16:16:01Z</dc:date>
+    </item>
+    <item>
+      <title>Git Branches by Date - Sat Dec 05 16:17:02 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37062-git-branches-by-date</link>
+      <description>Find the branch you worked on yesterday: a popup lists the Git branches of the project sorted by the date of their last commit, newest first, and checks out the one...
+
+vendor: Cryptochrom
+downloads: 0
+pricingModel: FREE
+xmlId: de.zer0ne.branchesbydate</description>
+      <pubDate>Sat, 05 Dec 2026 16:17:02 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37062-git-branches-by-date</guid>
+      <dc:date>2026-12-05T16:17:02Z</dc:date>
+    </item>
+    <item>
+      <title>After Launch Tasks - Sat Dec 05 16:17:53 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37063-after-launch-tasks</link>
+      <description>Run something after a run configuration: start another run configuration or open a URL when the run has started or has ended, always or only on success or failure...
+
+vendor: Cryptochrom
+downloads: 0
+pricingModel: FREE
+xmlId: de.zer0ne.afterlaunch</description>
+      <pubDate>Sat, 05 Dec 2026 16:17:53 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37063-after-launch-tasks</guid>
+      <dc:date>2026-12-05T16:17:53Z</dc:date>
+    </item>
+    <item>
+      <title>Custom Multi-Branch Push - Fri Dec 04 04:51:53 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36802-custom-multi-branch-push</link>
+      <description>A Git push dialog for PyCharm and IntelliJ IDEA that lists unpushed commits, lets you select individual commits and assign each commit (or group) to a different remote...
+
+vendor: razerdp
+downloads: 1
+pricingModel: FREE
+xmlId: com.custompush.multibranch</description>
+      <pubDate>Fri, 04 Dec 2026 04:51:53 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36802-custom-multi-branch-push</guid>
+      <dc:date>2026-12-04T04:51:53Z</dc:date>
+    </item>
+    <item>
+      <title>God of Emacs - Thu Dec 03 15:16:49 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36742-god-of-emacs</link>
+      <description>Emacs key bindings, keyboard macros and command repeats for JetBrains IDEs. It does it properly in the plugin, allowing unbound commands to be transferred to the...
+
+vendor: Vigilans
+downloads: 2
+pricingModel: FREE
+xmlId: co.vigilans.godofemacs</description>
+      <pubDate>Thu, 03 Dec 2026 15:16:49 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36742-god-of-emacs</guid>
+      <dc:date>2026-12-03T15:16:49Z</dc:date>
+    </item>
+    <item>
+      <title>Rustroid - Sun Dec 06 17:48:10 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37116-rustroid</link>
+      <description>Build, run, and debug Rust on an Android device or emulator from RustRover. Build and run a Cargo binary over ADB without installing an APK. Connect RustRover's LLDB...
+
+vendor: Shehan Shalinda
+downloads: 0
+pricingModel: FREE
+xmlId: com.github.shehans.rustandroid</description>
+      <pubDate>Sun, 06 Dec 2026 17:48:10 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37116-rustroid</guid>
+      <dc:date>2026-12-06T17:48:10Z</dc:date>
+    </item>
+    <item>
+      <title>Service Visualizer - Fri Dec 04 22:10:56 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36843-service-visualizer</link>
+      <description>A zoomable map of how a backend service works: where data comes in, how it is processed and where it goes. Zoom from the service and its neighbours (callers, queues...
+
+vendor: OsmoSoft
+downloads: 1
+pricingModel: FREE
+xmlId: app.osmosoft.service-visualizer</description>
+      <pubDate>Fri, 04 Dec 2026 22:10:56 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36843-service-visualizer</guid>
+      <dc:date>2026-12-04T22:10:56Z</dc:date>
+    </item>
+    <item>
+      <title>MyBatis Plus SQL Log - Sun Dec 06 10:50:39 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37053-mybatis-plus-sql-log</link>
+      <description>MyBatis Plus SQL Log for IntelliJ IDEA: see the real SQL that MyBatis / MyBatis-Plus actually executes, with parameters already substituted, statement ids, mapper...
+
+vendor: TwoKe
+downloads: 1
+pricingModel: FREE
+xmlId: cn.com.twoke.plugins.mybatis-plus-log</description>
+      <pubDate>Sun, 06 Dec 2026 10:50:39 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37053-mybatis-plus-sql-log</guid>
+      <dc:date>2026-12-06T10:50:39Z</dc:date>
+    </item>
+    <item>
+      <title>Slop Sensei - Sat Dec 05 21:36:32 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37072-slop-sensei</link>
+      <description>Slop Sensei replays the code your AI agent wrote as a spoken, typed tutorial, one class or method at a time, so you understand it before you ship it. Pick uncommitted...
+
+vendor: Slop Sensei
+downloads: 0
+pricingModel: FREE
+xmlId: com.slopsensei</description>
+      <pubDate>Sat, 05 Dec 2026 21:36:32 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37072-slop-sensei</guid>
+      <dc:date>2026-12-05T21:36:32Z</dc:date>
     </item>
   </channel>
 </rss>
