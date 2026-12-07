@@ -6,6 +6,58 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Stratum ECM Developer Pro - Mon Dec 07 19:57:13 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36515-stratum-ecm-developer-pro</link>
+      <description>Developer tools for ECM platforms (Enterprise Content Management) in IntelliJ IDEA and WebStorm. Supported platform: Nuxeo Platform; other ECM platforms may be...
+
+vendor: OdzalasApp Inc.
+downloads: 20
+pricingModel: FREEMIUM
+xmlId: fr.odzalasapp.stratum.ecm</description>
+      <pubDate>Mon, 07 Dec 2026 19:57:13 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36515-stratum-ecm-developer-pro</guid>
+      <dc:date>2026-12-07T19:57:13Z</dc:date>
+    </item>
+    <item>
+      <title>Xetren Artemis - Mon Dec 07 17:11:05 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37136-xetren-artemis</link>
+      <description>Work with exercises and shared projects on artemis.xetren.com. Работайте с заданиями и общими проектами на artemis.xetren.com. Arbeiten Sie mit Aufgaben und...
+
+vendor: Xetren
+downloads: 0
+pricingModel: FREE
+xmlId: com.xetren.artclass</description>
+      <pubDate>Mon, 07 Dec 2026 17:11:05 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37136-xetren-artemis</guid>
+      <dc:date>2026-12-07T17:11:05Z</dc:date>
+    </item>
+    <item>
+      <title>Oqelune Image Diff - Mon Dec 07 03:50:26 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37123-oqelune-image-diff</link>
+      <description>Compare two PNG images pixel by pixel with an image diff for screenshot comparison. Select two saved images in Project and choose Compare Images. Inspect both...
+
+vendor: Zydeno Studio
+downloads: 0
+pricingModel: FREE
+xmlId: com.zydeno.imagediff</description>
+      <pubDate>Mon, 07 Dec 2026 03:50:26 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37123-oqelune-image-diff</guid>
+      <dc:date>2026-12-07T03:50:26Z</dc:date>
+    </item>
+    <item>
+      <title>Visual PDF Diff - Mon Dec 07 09:59:34 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37127-visual-pdf-diff</link>
+      <description>Stop seeing "Binary files differ" in Git Log and Pull Requests—and stop uploading sensitive invoices, statements, or contracts to cloud diff tools or...
+
+vendor: Junchen Chen
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: com.visualpdfdiff.plugin</description>
+      <pubDate>Mon, 07 Dec 2026 09:59:34 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37127-visual-pdf-diff</guid>
+      <dc:date>2026-12-07T09:59:34Z</dc:date>
+    </item>
+    <item>
       <title>Keil uVision &amp; MDK Support - Fri Dec 04 11:00:50 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36780-keil-uvision--mdk-support</link>
       <description>Open Keil uVision projects (.uvprojx, .uvproj, .uvmpw) in CLion and work on Arm Cortex-M firmware with full C/C++ code insight — no red code, navigation into HAL, BSP...
@@ -212,58 +264,6 @@ xmlId: com.custompush.multibranch</description>
       <pubDate>Mon, 07 Dec 2026 15:33:15 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/36802-custom-multi-branch-push</guid>
       <dc:date>2026-12-07T15:33:15Z</dc:date>
-    </item>
-    <item>
-      <title>God of Emacs - Mon Dec 07 15:31:08 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36742-god-of-emacs</link>
-      <description>Emacs key bindings, keyboard macros and command repeats for JetBrains IDEs. It does it properly in the plugin, allowing unbound commands to be transferred to the...
-
-vendor: Vigilans
-downloads: 3
-pricingModel: FREE
-xmlId: co.vigilans.godofemacs</description>
-      <pubDate>Mon, 07 Dec 2026 15:31:08 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36742-god-of-emacs</guid>
-      <dc:date>2026-12-07T15:31:08Z</dc:date>
-    </item>
-    <item>
-      <title>Rustroid - Sun Dec 06 17:48:10 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37116-rustroid</link>
-      <description>Build, run, and debug Rust on an Android device or emulator from RustRover. Build and run a Cargo binary over ADB without installing an APK. Connect RustRover's LLDB...
-
-vendor: Shehan Shalinda
-downloads: 2
-pricingModel: FREE
-xmlId: com.github.shehans.rustandroid</description>
-      <pubDate>Sun, 06 Dec 2026 17:48:10 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37116-rustroid</guid>
-      <dc:date>2026-12-06T17:48:10Z</dc:date>
-    </item>
-    <item>
-      <title>Service Visualizer - Mon Dec 07 16:50:12 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36843-service-visualizer</link>
-      <description>A zoomable map of how a backend service works: where data comes in, how it is processed and where it goes. Zoom from the service and its neighbours (callers, queues...
-
-vendor: OsmoSoft
-downloads: 2
-pricingModel: FREE
-xmlId: app.osmosoft.service-visualizer</description>
-      <pubDate>Mon, 07 Dec 2026 16:50:12 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36843-service-visualizer</guid>
-      <dc:date>2026-12-07T16:50:12Z</dc:date>
-    </item>
-    <item>
-      <title>MyBatis Plus SQL Log - Sun Dec 06 10:50:39 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37053-mybatis-plus-sql-log</link>
-      <description>MyBatis Plus SQL Log for IntelliJ IDEA: see the real SQL that MyBatis / MyBatis-Plus actually executes, with parameters already substituted, statement ids, mapper...
-
-vendor: TwoKe
-downloads: 3
-pricingModel: FREE
-xmlId: cn.com.twoke.plugins.mybatis-plus-log</description>
-      <pubDate>Sun, 06 Dec 2026 10:50:39 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37053-mybatis-plus-sql-log</guid>
-      <dc:date>2026-12-06T10:50:39Z</dc:date>
     </item>
   </channel>
 </rss>
