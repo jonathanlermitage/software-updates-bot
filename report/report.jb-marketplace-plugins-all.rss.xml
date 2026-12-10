@@ -6,12 +6,64 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Loglight - Log File Viewer - Wed Dec 09 18:03:14 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36663-loglight--log-file-viewer</link>
+      <description>Log file viewer for .log files: readable the moment you open them, with no regex setup, no restart, and files that stay editable. Recognises common formats...
+
+vendor: javageeks
+downloads: 4
+pricingModel: FREE
+xmlId: com.javageeks.loglight</description>
+      <pubDate>Wed, 09 Dec 2026 18:03:14 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36663-loglight--log-file-viewer</guid>
+      <dc:date>2026-12-09T18:03:14Z</dc:date>
+    </item>
+    <item>
+      <title>Code Review for Bitbucket - Wed Dec 09 13:07:53 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37201-code-review-for-bitbucket</link>
+      <description>Review Bitbucket Cloud pull requests in the IDE: read and write comments, open the changes in the IDE diff viewer, approve and merge. Browse the pull requests of the...
+
+vendor: GRAMSHIFT
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: com.gramshift.bbreview</description>
+      <pubDate>Wed, 09 Dec 2026 13:07:53 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37201-code-review-for-bitbucket</guid>
+      <dc:date>2026-12-09T13:07:53Z</dc:date>
+    </item>
+    <item>
+      <title>SheetDiff: XLSX Editor &amp; Diff - Wed Dec 09 23:37:48 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37205-sheetdiff-xlsx-editor--diff</link>
+      <description>Review, edit, and Git-diff Excel workbooks like source code — directly inside your JetBrains IDE. Stop squinting at blind binary Git diffs or switching to external...
+
+vendor: PrinzFeuer
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: dev.sheetdiff.plugin</description>
+      <pubDate>Wed, 09 Dec 2026 23:37:48 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37205-sheetdiff-xlsx-editor--diff</guid>
+      <dc:date>2026-12-09T23:37:48Z</dc:date>
+    </item>
+    <item>
+      <title>RGAA Helper - Wed Dec 09 18:21:27 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35603-rgaa-helper</link>
+      <description>English — (Plugin in French) Helps you build accessible Angular and React projects, following the French accessibility standard RGAA 4.1.2 (based on WCAG 2.1). The...
+
+vendor: kllaue
+downloads: 18
+pricingModel: FREE
+xmlId: fr.accessibilite.rgaa-helper</description>
+      <pubDate>Wed, 09 Dec 2026 18:21:27 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35603-rgaa-helper</guid>
+      <dc:date>2026-12-09T18:21:27Z</dc:date>
+    </item>
+    <item>
       <title>Helper for Eleventy - Mon Dec 07 15:37:40 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37137-helper-for-eleventy</link>
       <description>Pay once, no subscription: deploy setup, image tools, and front matter forms for your Eleventy site. Also a media gallery, quality checks, live preview, and one-click...
 
 vendor: AIVory, Inc.
-downloads: 0
+downloads: 3
 pricingModel: PAID
 xmlId: net.aivory.helper.eleventy</description>
       <pubDate>Mon, 07 Dec 2026 15:37:40 GMT</pubDate>
@@ -37,7 +89,7 @@ xmlId: dev.dshstudio.jetbrains</description>
       <description>English Open DeepSeek Harness beside your code. Use a locally installed DSH command or connect to a running DSH server; the plugin does not bundle the service. Why I...
 
 vendor: CreatorMC
-downloads: 2
+downloads: 3
 pricingModel: FREE
 xmlId: com.creatormc.DSHJetbrainsPlugin</description>
       <pubDate>Tue, 08 Dec 2026 17:07:20 GMT</pubDate>
@@ -50,7 +102,7 @@ xmlId: com.creatormc.DSHJetbrainsPlugin</description>
       <description>KNet is an open-source network inspector and API Studio for Android Studio and IntelliJ IDEA. Open the KNet tool window to start a local proxy and inspect requests...
 
 vendor: Devuloopers
-downloads: 2
+downloads: 3
 pricingModel: FREE
 xmlId: com.devuloopers.knet.androidstudio</description>
       <pubDate>Wed, 09 Dec 2026 05:21:54 GMT</pubDate>
@@ -63,7 +115,7 @@ xmlId: com.devuloopers.knet.androidstudio</description>
       <description>Write D2 diagrams with a live preview and a full editor: completion, navigation, refactoring and error checking for the D2 diagram scripting language. Live preview...
 
 vendor: Hamdy Abdelwanes
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: com.hamdiwanis.d2</description>
       <pubDate>Tue, 08 Dec 2026 12:00:16 GMT</pubDate>
@@ -76,7 +128,7 @@ xmlId: com.hamdiwanis.d2</description>
       <description>Save, organize and run shell commands and multi-step flows from a .terminal folder. Uses the same file format as the Terminal Flow extension for VS Code, so a project...
 
 vendor: Alexey Korolev
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: dev.terminalflow</description>
       <pubDate>Wed, 09 Dec 2026 05:40:03 GMT</pubDate>
@@ -89,7 +141,7 @@ xmlId: dev.terminalflow</description>
       <description>Vue Lite offers practical Vue language support for IntelliJ IDEA users without an IDEA Ultimate subscription. Adapted from the official Vue.js plugin, it is driven by...
 
 vendor: CoolBreeze Arcanine
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: dev.coolbreeze.vuelite</description>
       <pubDate>Tue, 08 Dec 2026 11:17:23 GMT</pubDate>
@@ -102,7 +154,7 @@ xmlId: dev.coolbreeze.vuelite</description>
       <description>Liquid template support for Shopify theme development in WebStorm, powered by Shopify's official theme language server. Syntax highlighting for .liquid files, with...
 
 vendor: Cayluz
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: com.github.loopmanuel.liquideye</description>
       <pubDate>Mon, 07 Dec 2026 20:37:26 GMT</pubDate>
@@ -110,30 +162,30 @@ xmlId: com.github.loopmanuel.liquideye</description>
       <dc:date>2026-12-07T20:37:26Z</dc:date>
     </item>
     <item>
-      <title>QMD Editor - Tue Dec 08 15:55:51 UTC 2026</title>
+      <title>QMD Editor - Wed Dec 09 09:24:53 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37173-qmd-editor</link>
       <description>Interactive computational documents for PyCharm. Run the Python chunks of Quarto (.qmd) documents directly in the editor, RStudio style: persistent Jupyter or built-in...
 
 vendor: Marcin Mirończuk
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: io.github.mmarcinmichal.qmd</description>
-      <pubDate>Tue, 08 Dec 2026 15:55:51 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 09:24:53 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37173-qmd-editor</guid>
-      <dc:date>2026-12-08T15:55:51Z</dc:date>
+      <dc:date>2026-12-09T09:24:53Z</dc:date>
     </item>
     <item>
-      <title>Teal V - Tue Dec 08 10:24:14 UTC 2026</title>
+      <title>Teal V - Wed Dec 09 11:45:06 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37150-teal-v</link>
       <description>Teal (.tl) support for IntelliJ IDEA, CLion and the other IntelliJ-based IDEs, Community editions included. Type errors as you type, navigation and rename across the...
 
 vendor: VaderDev
-downloads: 0
+downloads: 3
 pricingModel: FREE
 xmlId: com.vaderdev.teal</description>
-      <pubDate>Tue, 08 Dec 2026 10:24:14 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 11:45:06 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37150-teal-v</guid>
-      <dc:date>2026-12-08T10:24:14Z</dc:date>
+      <dc:date>2026-12-09T11:45:06Z</dc:date>
     </item>
     <item>
       <title>MediaToURL Studio: Cloud Asset Manager - Tue Dec 08 16:40:32 UTC 2026</title>
@@ -141,7 +193,7 @@ xmlId: com.vaderdev.teal</description>
       <description>MediaToURL Studio lets you upload images, videos, PDFs, and media assets directly from your JetBrains IDE to global CDN links on mediatourl.com. One-Click Upload &amp;amp...
 
 vendor: MediaToURL
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: com.mediatourl.jetbrains</description>
       <pubDate>Tue, 08 Dec 2026 16:40:32 GMT</pubDate>
@@ -154,7 +206,7 @@ xmlId: com.mediatourl.jetbrains</description>
       <description>Story-driven local code review cockpit inside JetBrains IDEs — across single or multi-repository diffs, pull requests, and design specs. Created by Mohamed Samir...
 
 vendor: Hunkweave
-downloads: 1
+downloads: 5
 pricingModel: FREE
 xmlId: dev.hunkweave.jetbrains</description>
       <pubDate>Tue, 08 Dec 2026 18:20:44 GMT</pubDate>
@@ -167,7 +219,7 @@ xmlId: dev.hunkweave.jetbrains</description>
       <description>Bring Steam Wallpaper Engine wallpapers into your JetBrains IDE, filling the whole window background. Video wallpapers are decoded natively by the bundled FFmpeg and...
 
 vendor: Nierqiaodov
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: top.nierqiaodov.steamwallpaper</description>
       <pubDate>Tue, 08 Dec 2026 15:47:55 GMT</pubDate>
@@ -175,95 +227,43 @@ xmlId: top.nierqiaodov.steamwallpaper</description>
       <dc:date>2026-12-08T15:47:55Z</dc:date>
     </item>
     <item>
-      <title>CdaPrism HL7 C-CDA Viewer - Tue Dec 08 14:03:05 UTC 2026</title>
+      <title>CdaPrism HL7 C-CDA Viewer - Wed Dec 09 14:37:08 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37167-cdaprism-hl7-c-cda-viewer</link>
       <description>CdaPrism HL7 C-CDA Viewer is a deterministic, 100% offline / air-gapped clinical document inspector for HL7 CDA R2, C-CDA R2.1 (CCD, Discharge Summary, Progress Note...
 
 vendor: EdiPrism
-downloads: 0
+downloads: 1
 pricingModel: FREEMIUM
 xmlId: dev.ediprism.cda</description>
-      <pubDate>Tue, 08 Dec 2026 14:03:05 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 14:37:08 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37167-cdaprism-hl7-c-cda-viewer</guid>
-      <dc:date>2026-12-08T14:03:05Z</dc:date>
+      <dc:date>2026-12-09T14:37:08Z</dc:date>
     </item>
     <item>
-      <title>OdxPrism ODX UDS Viewer - Tue Dec 08 14:53:19 UTC 2026</title>
+      <title>OdxPrism ODX UDS Viewer - Wed Dec 09 14:38:43 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37168-odxprism-odx-uds-viewer</link>
       <description>OdxPrism ODX UDS Viewer is a deterministic, 100% offline / air-gapped automotive ECU diagnostics workbench for ASAM ODX 2.2.0 / ISO 22901-1 (.odx, .odx-d, .odx-c...
 
 vendor: EdiPrism
-downloads: 0
+downloads: 1
 pricingModel: FREEMIUM
 xmlId: dev.ediprism.odx</description>
-      <pubDate>Tue, 08 Dec 2026 14:53:19 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 14:38:43 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37168-odxprism-odx-uds-viewer</guid>
-      <dc:date>2026-12-08T14:53:19Z</dc:date>
+      <dc:date>2026-12-09T14:38:43Z</dc:date>
     </item>
     <item>
-      <title>SclPrism IEC 61850 Viewer - Tue Dec 08 15:25:00 UTC 2026</title>
+      <title>SclPrism IEC 61850 Viewer - Wed Dec 09 14:40:09 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37169-sclprism-iec-61850-viewer</link>
       <description>SclPrism IEC 61850 Viewer is a deterministic, 100% offline / air-gapped power-grid substation automation workbench for IEC 61850-6 SCL configuration files (.scd, .icd...
 
 vendor: EdiPrism
-downloads: 0
+downloads: 1
 pricingModel: FREEMIUM
 xmlId: dev.ediprism.scl</description>
-      <pubDate>Tue, 08 Dec 2026 15:25:00 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 14:40:09 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37169-sclprism-iec-61850-viewer</guid>
-      <dc:date>2026-12-08T15:25:00Z</dc:date>
-    </item>
-    <item>
-      <title>NodeSetPrism OPC UA Viewer - Tue Dec 08 15:55:46 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37172-nodesetprism-opc-ua-viewer</link>
-      <description>NodeSetPrism OPC UA Viewer is a deterministic, 100% offline / air-gapped industrial automation information-model workbench for OPC UA NodeSet2 (UANodeSet XML...
-
-vendor: EdiPrism
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: dev.ediprism.nodeset</description>
-      <pubDate>Tue, 08 Dec 2026 15:55:46 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37172-nodesetprism-opc-ua-viewer</guid>
-      <dc:date>2026-12-08T15:55:46Z</dc:date>
-    </item>
-    <item>
-      <title>MLIR Files - Tue Dec 08 07:28:21 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37156-mlir-files</link>
-      <description>MLIR Files teaches IntelliJ IDEA, CLion, PyCharm and the other JetBrains IDEs (2025.1 and newer) to read MLIR files in their text form (.mlir), the intermediate...
-
-vendor: Oskuvi
-downloads: 0
-pricingModel: PAID
-xmlId: com.npcoding.mlirfiles</description>
-      <pubDate>Tue, 08 Dec 2026 07:28:21 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37156-mlir-files</guid>
-      <dc:date>2026-12-08T07:28:21Z</dc:date>
-    </item>
-    <item>
-      <title>Pelican Panel Integration (unofficial) - Tue Dec 08 16:45:55 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37176-pelican-panel-integration-unofficial-</link>
-      <description>Work with game servers on a Pelican Panel via intellij-open plugin from the IDE: Start, restart, stop and kill servers Live server console with command input Browse...
-
-vendor: JuggleCoding
-downloads: 0
-pricingModel: FREE
-xmlId: com.jugglegaming.pelican-intellij</description>
-      <pubDate>Tue, 08 Dec 2026 16:45:55 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37176-pelican-panel-integration-unofficial-</guid>
-      <dc:date>2026-12-08T16:45:55Z</dc:date>
-    </item>
-    <item>
-      <title>File Exporter - Tue Dec 08 08:35:53 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37157-file-exporter</link>
-      <description>A specialized IntelliJ IDEA plugin developed by Silentboy for exporting files from Java and Kotlin projects with advanced features including version control...
-
-vendor: Silentboy
-downloads: 0
-pricingModel: FREE
-xmlId: org.silentboy.fileexporter</description>
-      <pubDate>Tue, 08 Dec 2026 08:35:53 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37157-file-exporter</guid>
-      <dc:date>2026-12-08T08:35:53Z</dc:date>
+      <dc:date>2026-12-09T14:40:09Z</dc:date>
     </item>
   </channel>
 </rss>
