@@ -19,7 +19,7 @@
 |![logo](../media/logo/java.png) Adoptium jdk8 windows x64|jdk8u514-b01|[adoptium.net](https://adoptium.net/temurin/releases/)|Sun Nov 29 22:20:18 UTC 2026|
 |![logo](../media/logo/gpg4win.png) GPG4Win|5.1.2 (2026-11-20)|[www.gpg4win.org](https://www.gpg4win.org/get-gpg4win.html)|Fri Nov 20 21:35:03 UTC 2026|
 |![logo](../media/logo/go.png) Go|go1.27.5|[golang.org](https://golang.org/dl/)|Tue Dec 08 22:44:33 UTC 2026|
-|![logo](../media/logo/gradle.png) Gradle|9.9.3|[gradle.org](https://gradle.org/releases)|Fri Nov 27 23:48:36 UTC 2026|
+|![logo](../media/logo/gradle.png) Gradle|9.9.4|[gradle.org](https://gradle.org/releases)|Fri Dec 11 09:54:25 UTC 2026|
 |![logo](../media/logo/inkscape.png) Inkscape|1.4.4|[inkscape.org](https://inkscape.org)|Wed May 06 20:28:40 UTC 2026|
 |![logo](../media/logo/ijeap.png) IntelliJ IDEA EAP|2026.3.2 (263.9005.22) ~ 2026-12-10|[www.jetbrains.com](https://www.jetbrains.com/idea/nextversion/)|Thu Dec 10 19:00:56 UTC 2026|
 |![logo](../media/logo/ij.png) IntelliJ IDEA|2026.3.1 (263.8311.190) ~ 2026-12-03|[www.jetbrains.com](https://www.jetbrains.com/idea/)|Fri Dec 04 10:01:27 UTC 2026|

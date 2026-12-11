@@ -1,5 +1,6 @@
 |Software|Version|Website|Check date|
 |---|---|---|---|
+|![logo](../media/logo/gradle.png) Gradle|9.9.4|[gradle.org](https://gradle.org/releases)|Fri Dec 11 09:54:25 UTC 2026|
 |![logo](../media/logo/ijeap.png) IntelliJ IDEA EAP|2026.3.2 (263.9005.22) ~ 2026-12-10|[www.jetbrains.com](https://www.jetbrains.com/idea/nextversion/)|Thu Dec 10 19:00:56 UTC 2026|
 |![logo](../media/logo/nodejs.png) NodeJS Current|27.0.0-alpha.0.3.0|[nodejs.org](https://nodejs.org)|Thu Dec 10 01:54:29 UTC 2026|
 |![logo](../media/logo/nodejs.png) NodeJS LTS|26.15.0|[nodejs.org](https://nodejs.org)|Thu Dec 10 01:54:29 UTC 2026|
@@ -9,7 +10,6 @@
 |![logo](../media/logo/ij.png) IntelliJ IDEA|2026.3.1 (263.8311.190) ~ 2026-12-03|[www.jetbrains.com](https://www.jetbrains.com/idea/)|Fri Dec 04 10:01:27 UTC 2026|
 |![logo](../media/logo/java.png) Adoptium jdk8 windows x64|jdk8u514-b01|[adoptium.net](https://adoptium.net/temurin/releases/)|Sun Nov 29 22:20:18 UTC 2026|
 |![logo](../media/logo/windhawk.png) Windhawk|2.0 beta 1|[github.com](https://github.com/ramensoftware/windhawk/releases)|Sun Nov 29 00:53:28 UTC 2026|
-|![logo](../media/logo/gradle.png) Gradle|9.9.3|[gradle.org](https://gradle.org/releases)|Fri Nov 27 23:48:36 UTC 2026|
 |![logo](../media/logo/java.png) Adoptium jdk11 windows x64|jdk-11.0.33.1+1|[adoptium.net](https://adoptium.net/temurin/releases/)|Fri Nov 27 23:48:24 UTC 2026|
 |![logo](../media/logo/java.png) Adoptium jdk8 mac x64|jdk8u514-b01|[adoptium.net](https://adoptium.net/temurin/releases/)|Wed Nov 25 23:51:53 UTC 2026|
 |![logo](../media/logo/postgresql.png) PostgreSQL 19|19.0|[www.postgresql.org](https://www.postgresql.org/download/)|Mon Nov 23 13:51:55 UTC 2026|
