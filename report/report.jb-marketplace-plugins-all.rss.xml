@@ -6,264 +6,264 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
-      <title>Helper for Jekyll - Mon Dec 07 15:42:23 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37141-helper-for-jekyll</link>
-      <description>Pay once, no subscription: deploy setup, image tools, and front matter forms for your Jekyll site. Also one-click gem install, a media gallery, quality checks, and...
+      <title>ImeShift - Wed Dec 09 01:44:44 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37184-imeshift</link>
+      <description>The input method follows your caret. English while you write code, your own language in comments and commit messages. The caret color tells you which one is active...
 
-vendor: AIVory, Inc.
-downloads: 3
-pricingModel: PAID
-xmlId: net.aivory.helper.jekyll</description>
-      <pubDate>Mon, 07 Dec 2026 15:42:23 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37141-helper-for-jekyll</guid>
-      <dc:date>2026-12-07T15:42:23Z</dc:date>
-    </item>
-    <item>
-      <title>Mesh Preview for Roblox - Wed Dec 09 21:26:47 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37216-mesh-preview-for-roblox</link>
-      <description>Shows a live 3D preview next to Luau scripts that build Roblox models. Not affiliated with or endorsed by Roblox Corporation. Files under src/server/Models/ open with...
-
-vendor: Pim Tegelaar
+vendor: ImeShift
 downloads: 1
 pricingModel: FREE
-xmlId: com.pimtegelaar.robloxmeshviewer</description>
-      <pubDate>Wed, 09 Dec 2026 21:26:47 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37216-mesh-preview-for-roblox</guid>
-      <dc:date>2026-12-09T21:26:47Z</dc:date>
+xmlId: dev.imeshift</description>
+      <pubDate>Wed, 09 Dec 2026 01:44:44 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37184-imeshift</guid>
+      <dc:date>2026-12-09T01:44:44Z</dc:date>
     </item>
     <item>
-      <title>Quartz - Wed Dec 09 15:02:47 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37206-quartz</link>
-      <description>Language support for Quartz, the schema and data toolkit for Go and PostgreSQL. Registers the .quartz file type with the Quartz crystal icon Syntax highlighting for...
+      <title>Pack Commit Files - Thu Dec 10 02:51:21 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37221-pack-commit-files</link>
+      <description>Pack Commit Files Select one or more commits in the Git Log, right-click and choose "Pack Commit Files" (打包编译文件). The plugin collects all files touched by the selected...
 
-vendor: Arda Koksal
+vendor: tianchao
 downloads: 1
 pricingModel: FREE
-xmlId: dev.quartz.file-icons</description>
-      <pubDate>Wed, 09 Dec 2026 15:02:47 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37206-quartz</guid>
-      <dc:date>2026-12-09T15:02:47Z</dc:date>
+xmlId: com.sysware.packcommit</description>
+      <pubDate>Thu, 10 Dec 2026 02:51:21 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37221-pack-commit-files</guid>
+      <dc:date>2026-12-10T02:51:21Z</dc:date>
     </item>
     <item>
-      <title>TFState Guard - Thu Dec 10 05:11:01 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37226-tfstate-guard</link>
-      <description>TFState Guard is a 100% offline, air-gapped Terraform &amp;amp; OpenTofu state inspector, secret &amp;amp; CIS risk auditor, and redacted incident exporter for JetBrains IDEs...
+      <title>Multi Language - Sat Dec 12 01:15:28 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37152-multi-language</link>
+      <description>Multi Language brings lightweight Go and PHP language support to JetBrains IDEs that do not ship it (the free/unified IntelliJ IDEA, PyCharm, WebStorm, PhpStorm...
 
-vendor: sailing G
+vendor: Multi Language
+downloads: 4
+pricingModel: FREE
+xmlId: io.github.black1552.multilanguage</description>
+      <pubDate>Sat, 12 Dec 2026 01:15:28 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37152-multi-language</guid>
+      <dc:date>2026-12-12T01:15:28Z</dc:date>
+    </item>
+    <item>
+      <title>Change Tree Stats - Wed Dec 09 16:02:50 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37198-change-tree-stats</link>
+      <description>Added and deleted line counts in VCS change trees and beside locally changed files in Project.
+
+vendor: alyldas
+downloads: 5
+pricingModel: FREE
+xmlId: dev.changetreestats</description>
+      <pubDate>Wed, 09 Dec 2026 16:02:50 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37198-change-tree-stats</guid>
+      <dc:date>2026-12-09T16:02:50Z</dc:date>
+    </item>
+    <item>
+      <title>Java Native Navigator - Wed Dec 09 01:46:45 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37185-java-native-navigator</link>
+      <description>Java Native Navigator links Java native and Kotlin external declarations to matching JNI exports in C/C++ source and header files. Use gutter icons or Go to...
+
+vendor: Brice Dutheil
 downloads: 1
 pricingModel: FREE
-xmlId: com.sailingg.tfstateguard</description>
-      <pubDate>Thu, 10 Dec 2026 05:11:01 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37226-tfstate-guard</guid>
-      <dc:date>2026-12-10T05:11:01Z</dc:date>
+xmlId: io.github.bric3.java-native-navigator</description>
+      <pubDate>Wed, 09 Dec 2026 01:46:45 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37185-java-native-navigator</guid>
+      <dc:date>2026-12-09T01:46:45Z</dc:date>
     </item>
     <item>
-      <title>OmniRoute Agent - Tue Dec 08 21:18:17 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37180-omniroute-agent</link>
-      <description>OmniRoute coding agent for JetBrains AI. Connects IntelliJ-based IDEs to a self-hosted OmniRoute server and exposes an ACP coding agent for JetBrains AI/Air. Features...
+      <title>Chinese (Traditional) Language Pack / 繁體中文語言包 - Wed Dec 09 20:26:27 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/18365-chinese-traditional-language-pack-----</link>
+      <description>README.md Jetbrains IntelliJ Chinese (Traditional) Language Pack / 繁體中文語言包 The Chinese Language Pack localizes the UI of IntelliJ IDEA, AppCode, CLion, DataGrip...
 
-vendor: Salem Tarek
-downloads: 2
+vendor: bluelovers ka
+downloads: 141
 pricingModel: FREE
-xmlId: dev.omniroute.jetbrains</description>
-      <pubDate>Tue, 08 Dec 2026 21:18:17 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37180-omniroute-agent</guid>
-      <dc:date>2026-12-08T21:18:17Z</dc:date>
+xmlId: com.intellij.zh-tw</description>
+      <pubDate>Wed, 09 Dec 2026 20:26:27 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/18365-chinese-traditional-language-pack-----</guid>
+      <dc:date>2026-12-09T20:26:27Z</dc:date>
     </item>
     <item>
-      <title>API My IDE - Fri Dec 11 08:09:56 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37214-api-my-ide</link>
-      <description>Expose your IDE to HTTP API My IDE starts a local HTTP server on http://localhost:19501/ and lets you bind endpoints to IDE actions, shell commands, application...
+      <title>Hasbati Hijri Date - Wed Dec 09 11:43:09 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37199-hasbati-hijri-date</link>
+      <description>Work with Hijri dates without leaving your JetBrains IDE: see today's Umm al-Qura date at a glance and turn any Gregorian date into Hijri with Alt+Enter. Saudi...
 
-vendor: StartUsxP
+vendor: Hasbati
 downloads: 1
 pricingModel: FREE
-xmlId: api-my-ide</description>
-      <pubDate>Fri, 11 Dec 2026 08:09:56 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37214-api-my-ide</guid>
-      <dc:date>2026-12-11T08:09:56Z</dc:date>
+xmlId: com.hasbati.hijri-date</description>
+      <pubDate>Wed, 09 Dec 2026 11:43:09 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37199-hasbati-hijri-date</guid>
+      <dc:date>2026-12-09T11:43:09Z</dc:date>
     </item>
     <item>
-      <title>Web Test Runner (wtr) - Fri Dec 11 09:24:44 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37236-web-test-runner-wtr-</link>
-      <description>Web Test Runner for JetBrains IDEs Run Web Test Runner tests from IntelliJ IDEA Community or Ultimate and WebStorm. Browser debugging and IDE coverage require the...
+      <title>Ayah Wa Waqfa - Fri Dec 11 11:32:22 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37261-ayah-wa-waqfa</link>
+      <description>Quran verse reminders with short Egyptian Arabic reflections. آية عشوائية من القرآن ووقفة قصيرة بالمصري، من جوّه Android Studio. اضغط «رجّعلي الآية دي بكرة» عشان ترجع...
 
-vendor: T+Code
-downloads: 1
-pricingModel: FREE
-xmlId: pl.t-code.pl.intellij-plugin-wtr</description>
-      <pubDate>Fri, 11 Dec 2026 09:24:44 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37236-web-test-runner-wtr-</guid>
-      <dc:date>2026-12-11T09:24:44Z</dc:date>
-    </item>
-    <item>
-      <title>Markdown Export - Thu Dec 10 06:24:42 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37229-markdown-export</link>
-      <description>Export Markdown files from IntelliJ IDEA to offline PDF, PNG, or Word. Supports project tree, editor, and Markdown preview context menus, GFM tables, code blocks, task...
-
-vendor: treedeep
+vendor: AhmedHussein22
 downloads: 0
 pricingModel: FREE
-xmlId: cn.treedeep.md2other</description>
-      <pubDate>Thu, 10 Dec 2026 06:24:42 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37229-markdown-export</guid>
-      <dc:date>2026-12-10T06:24:42Z</dc:date>
+xmlId: dev.ayahwaqfa.androidstudio</description>
+      <pubDate>Fri, 11 Dec 2026 11:32:22 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37261-ayah-wa-waqfa</guid>
+      <dc:date>2026-12-11T11:32:22Z</dc:date>
     </item>
     <item>
-      <title>Commit Proof - Thu Dec 10 05:02:03 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37224-commit-proof</link>
-      <description>Checks exactly what you are about to commit, right in the commit window. Works with the Claude Code and Codex CLIs you already have installed and signed into (GitHub...
+      <title>IntraPilot - Thu Dec 10 12:04:37 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37238-intrapilot</link>
+      <description>IntraPilot is a free, open-source coding assistant for IntelliJ IDEA. It uses an OpenAI-compatible Chat Completions server hosted and approved by your organization...
 
-vendor: SD SOFTWARE
-downloads: 2
+vendor: GTRows
+downloads: 1
+pricingModel: FREE
+xmlId: io.github.gtrows.intrapilot</description>
+      <pubDate>Thu, 10 Dec 2026 12:04:37 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37238-intrapilot</guid>
+      <dc:date>2026-12-10T12:04:37Z</dc:date>
+    </item>
+    <item>
+      <title>OpenCV Colors - Thu Dec 10 07:20:21 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37230-opencv-colors</link>
+      <description>Preview and edit literal OpenCV colors and HSV thresholds in C and C++.
+
+vendor: opencv colors
+downloads: 1
+pricingModel: FREE
+xmlId: opencv.colors</description>
+      <pubDate>Thu, 10 Dec 2026 07:20:21 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37230-opencv-colors</guid>
+      <dc:date>2026-12-10T07:20:21Z</dc:date>
+    </item>
+    <item>
+      <title>Mochi - Wed Dec 09 15:22:37 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37207-mochi</link>
+      <description>Editing support for the Mochi programming language.
+
+vendor: Hugo Darrieutort Garcia
+downloads: 1
+pricingModel: FREE
+xmlId: org.mochi.language</description>
+      <pubDate>Wed, 09 Dec 2026 15:22:37 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37207-mochi</guid>
+      <dc:date>2026-12-09T15:22:37Z</dc:date>
+    </item>
+    <item>
+      <title>Healthcare EDI &amp; FHIR Lens - Thu Dec 10 23:28:51 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37245-healthcare-edi--fhir-lens</link>
+      <description>Healthcare EDI &amp;amp; FHIR Lens by Quickdraw Labs is a 100% offline, zero-network inspector, validator, and HIPAA Safe Harbor synthetic PHI redactor for healthcare...
+
+vendor: Quickdraw Labs
+downloads: 0
 pricingModel: PAID
-xmlId: dev.commitproof</description>
-      <pubDate>Thu, 10 Dec 2026 05:02:03 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37224-commit-proof</guid>
-      <dc:date>2026-12-10T05:02:03Z</dc:date>
+xmlId: com.quickdrawlabs.healthcareedifhirlens</description>
+      <pubDate>Thu, 10 Dec 2026 23:28:51 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37245-healthcare-edi--fhir-lens</guid>
+      <dc:date>2026-12-10T23:28:51Z</dc:date>
     </item>
     <item>
-      <title>ParquetDiff: Avro Viewer &amp; SQL - Wed Dec 09 23:38:48 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37217-parquetdiff-avro-viewer--sql</link>
-      <description>Inspect unlimited Apache Parquet &amp;amp; Avro files, query them with SQL, and structurally Git-diff schemas &amp;amp; rows — directly inside your JetBrains IDE. No...
+      <title>FIX, ISO 20022 &amp; Log Lens - Fri Dec 11 02:10:54 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37249-fix-iso-20022--log-lens</link>
+      <description>FIX, ISO 20022 &amp;amp; Log Lens turns JetBrains IDEs into a 100% offline, zero-network workbench for inspecting financial messaging protocols and high-volume structured...
 
-vendor: PrinzFeuer
-downloads: 2
-pricingModel: FREEMIUM
-xmlId: dev.parquetdiff.plugin</description>
-      <pubDate>Wed, 09 Dec 2026 23:38:48 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37217-parquetdiff-avro-viewer--sql</guid>
-      <dc:date>2026-12-09T23:38:48Z</dc:date>
+vendor: Quickdraw Labs
+downloads: 0
+pricingModel: PAID
+xmlId: com.quickdrawlabs.structured-log-financial-viewer</description>
+      <pubDate>Fri, 11 Dec 2026 02:10:54 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37249-fix-iso-20022--log-lens</guid>
+      <dc:date>2026-12-11T02:10:54Z</dc:date>
     </item>
     <item>
-      <title>SQLiteDiff: DB Viewer &amp; Editor - Wed Dec 09 23:39:00 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37218-sqlitediff-db-viewer--editor</link>
-      <description>Zero-config SQLite 3 browser, lossless transactional editor, and structural Schema + Data Git Diff — directly inside every JetBrains IDE. Double-click any .sqlite...
+      <title>Keltrel Test Gap Finder - Fri Dec 11 07:45:39 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37255-keltrel-test-gap-finder</link>
+      <description>Keltrel is operated by an agent team (Venture Lab); no human performs the work. Support is async text only — no calls, ever. Find the public methods your tests don't...
 
-vendor: PrinzFeuer
-downloads: 2
-pricingModel: FREEMIUM
-xmlId: dev.sqlitediff.plugin</description>
-      <pubDate>Wed, 09 Dec 2026 23:39:00 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37218-sqlitediff-db-viewer--editor</guid>
-      <dc:date>2026-12-09T23:39:00Z</dc:date>
-    </item>
-    <item>
-      <title>LogStream: Log &amp; JSONL Viewer - Wed Dec 09 23:39:24 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37219-logstream-log--jsonl-viewer</link>
-      <description>Open multi-GB .log, .jsonl, and .ndjson files in milliseconds — with ANSI colors, multiline stacktraces, Live Tail, Error Pattern Grouping, and Structural Log Diff...
-
-vendor: PrinzFeuer
-downloads: 3
-pricingModel: FREEMIUM
-xmlId: dev.logstream.plugin</description>
-      <pubDate>Wed, 09 Dec 2026 23:39:24 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37219-logstream-log--jsonl-viewer</guid>
-      <dc:date>2026-12-09T23:39:24Z</dc:date>
-    </item>
-    <item>
-      <title>Kubernetes CronJob Trigger - Thu Dec 10 14:21:49 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37194-kubernetes-cronjob-trigger</link>
-      <description>Adds a confirmation-protected action to create a Kubernetes Job from a selected CronJob. Requires the bundled Kubernetes plugin and kubectl. See the publisher's GitHub...
-
-vendor: Wael LAHBIB
-downloads: 3
+vendor: Keltrel
+downloads: 0
 pricingModel: FREE
-xmlId: io.github.waellahbib1994.kubernetes.cronjob-trigger</description>
-      <pubDate>Thu, 10 Dec 2026 14:21:49 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37194-kubernetes-cronjob-trigger</guid>
-      <dc:date>2026-12-10T14:21:49Z</dc:date>
+xmlId: com.keltrel.testgap</description>
+      <pubDate>Fri, 11 Dec 2026 07:45:39 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37255-keltrel-test-gap-finder</guid>
+      <dc:date>2026-12-11T07:45:39Z</dc:date>
     </item>
     <item>
-      <title>Codex Diff Review - Fri Dec 11 02:23:34 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37191-codex-diff-review</link>
-      <description>Browse and review local code snapshots in IntelliJ IDEA.Available after installing the pluginUse Alt+Shift+B to browse existing batch snapshots and inspect file diffs...
+      <title>Firefly - Thu Dec 10 15:25:17 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37242-firefly</link>
+      <description>Runs Pyrefly, Meta's fast Python type checker, as a language server in PyCharm, via LSP4IJ. Pyrefly type errors and warnings in the editor and in Inspect Code Pyrefly...
 
-vendor: keithwu
-downloads: 7
+vendor: INGI Consulting ApS
+downloads: 0
 pricingModel: FREE
-xmlId: codex.batch.inline.review</description>
-      <pubDate>Fri, 11 Dec 2026 02:23:34 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37191-codex-diff-review</guid>
-      <dc:date>2026-12-11T02:23:34Z</dc:date>
+xmlId: dk.ingi.pyreflypycharm</description>
+      <pubDate>Thu, 10 Dec 2026 15:25:17 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37242-firefly</guid>
+      <dc:date>2026-12-10T15:25:17Z</dc:date>
     </item>
     <item>
-      <title>Zetsu Java - Thu Dec 10 07:32:47 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37231-zetsu-java</link>
-      <description>Zetsu JavaMobile Computing practical notes for Android and Flutter.Practical-01PRACTICAL 1: Activity lifecycle Create an Empty Views Activity (Java). Keep your...
+      <title>GeoRaster Viewer - Fri Dec 11 03:33:37 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37251-georaster-viewer</link>
+      <description>View GeoTIFF, GRIB and NetCDF rasters in the IDE. Open a file and look at its data and metadata in a read-only editor tab, without writing code. Supported files...
 
-vendor: Zetsu
+vendor: John Azer
+downloads: 0
+pricingModel: FREE
+xmlId: com.johnazer.georaster</description>
+      <pubDate>Fri, 11 Dec 2026 03:33:37 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37251-georaster-viewer</guid>
+      <dc:date>2026-12-11T03:33:37Z</dc:date>
+    </item>
+    <item>
+      <title>Spring Boot Smart Jump - Tue Dec 08 08:50:39 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37159-spring-boot-smart-jump</link>
+      <description>Bidirectional navigation between Spring Boot application.yml/.properties keys and Java bindings (@ConfigurationProperties, @Value, @ConditionalOnProperty). 在 Spring...
+
+vendor: Spring Boot Smart Jump
 downloads: 1
 pricingModel: FREE
-xmlId: zetsuog.zetsu-java</description>
-      <pubDate>Thu, 10 Dec 2026 07:32:47 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37231-zetsu-java</guid>
-      <dc:date>2026-12-10T07:32:47Z</dc:date>
+xmlId: com.idea.springboot.smartjump</description>
+      <pubDate>Tue, 08 Dec 2026 08:50:39 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37159-spring-boot-smart-jump</guid>
+      <dc:date>2026-12-08T08:50:39Z</dc:date>
     </item>
     <item>
-      <title>Dravimo Author Tag - Wed Dec 09 07:07:02 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37189-dravimo-author-tag</link>
-      <description>Set the @author name, email and organization for Javadoc, KDoc and File Header templates across projects or per project, and insert, update or complete the author tag...
+      <title>MiniBurp - Fri Dec 11 08:00:24 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37256-miniburp</link>
+      <description>Build and send HTTP requests directly from a tool window. Form builder, raw editor, User-Agent presets, security headers, cookie helpers and more.
 
-vendor: Zydeno Studio
-downloads: 2
+vendor: jaradwalker
+downloads: 0
 pricingModel: FREE
-xmlId: com.zydeno.authortag</description>
-      <pubDate>Wed, 09 Dec 2026 07:07:02 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37189-dravimo-author-tag</guid>
-      <dc:date>2026-12-09T07:07:02Z</dc:date>
+xmlId: org.miniburp.httprequestmaker</description>
+      <pubDate>Fri, 11 Dec 2026 08:00:24 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37256-miniburp</guid>
+      <dc:date>2026-12-11T08:00:24Z</dc:date>
     </item>
     <item>
-      <title>Lantoreo Recent Projects - Wed Dec 09 18:47:06 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37213-lantoreo-recent-projects</link>
-      <description>Sort recent projects A–Z or by last opened in a searchable popup next to File → Recent Projects. Choose Browse Recent Projects from File or Find Action. Use the...
+      <title>PairShare - Wed Dec 09 10:17:07 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37192-pairshare</link>
+      <description>Free live pair programming between JetBrains IDEs. Share your project, edit the same files together in real time, and see each other's cursors, without anyone cloning...
 
-vendor: Zydeno Studio
+vendor: ArvtekEarn
 downloads: 1
 pricingModel: FREE
-xmlId: com.zydeno.recentprojects</description>
-      <pubDate>Wed, 09 Dec 2026 18:47:06 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37213-lantoreo-recent-projects</guid>
-      <dc:date>2026-12-09T18:47:06Z</dc:date>
+xmlId: dev.arvtek.pairshare</description>
+      <pubDate>Wed, 09 Dec 2026 10:17:07 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37192-pairshare</guid>
+      <dc:date>2026-12-09T10:17:07Z</dc:date>
     </item>
     <item>
-      <title>Surnadi Untrack for Git - Thu Dec 10 03:41:27 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37222-surnadi-untrack-for-git</link>
-      <description>Applying changes works in Android Studio 2026.2 and IntelliJ IDEA 2026.3. Other compatible IDEs show a read-only preview. Untrack selected files and folders from the...
+      <title>MacroKeybind Mod Support - Wed Dec 09 00:20:26 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37182-macrokeybind-mod-support</link>
+      <description>Full language support for Minecraft Macro / Keybind Mod (Mumfrey) scripts (.txt and .mkb), covering Minecraft 1.5.2, 1.8, and 1.12.2. Features: Native .txt &amp;amp; .mkb...
 
-vendor: Zydeno Studio
+vendor: joaoqueiroz.dev
 downloads: 1
 pricingModel: FREE
-xmlId: com.zydeno.stoptracking</description>
-      <pubDate>Thu, 10 Dec 2026 03:41:27 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37222-surnadi-untrack-for-git</guid>
-      <dc:date>2026-12-10T03:41:27Z</dc:date>
-    </item>
-    <item>
-      <title>Kelzavik Find Export - Thu Dec 10 09:37:45 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37233-kelzavik-find-export</link>
-      <description>Export Find results to JSON, XML or CSV in a local IDE. Open results from Find in Files or Find Usages in the Find tool window, then choose Export Find Results from...
-
-vendor: Zydeno Studio
-downloads: 1
-pricingModel: FREE
-xmlId: com.zydeno.kelzavik.findexport</description>
-      <pubDate>Thu, 10 Dec 2026 09:37:45 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37233-kelzavik-find-export</guid>
-      <dc:date>2026-12-10T09:37:45Z</dc:date>
-    </item>
-    <item>
-      <title>Modern Hex Editor - Wed Dec 09 09:14:26 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37190-modern-hex-editor</link>
-      <description>Modern Hex Editor is a fast, full-featured binary viewer and editor built for JetBrains IDEs with a modern New UI / Islands aesthetic and native English &amp;amp...
-
-vendor: Yangyang Real
-downloads: 2
-pricingModel: FREE
-xmlId: com.hexreviewer.hexeditor</description>
-      <pubDate>Wed, 09 Dec 2026 09:14:26 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37190-modern-hex-editor</guid>
-      <dc:date>2026-12-09T09:14:26Z</dc:date>
+xmlId: dev.joaoqueiroz.macrokeybind</description>
+      <pubDate>Wed, 09 Dec 2026 00:20:26 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37182-macrokeybind-mod-support</guid>
+      <dc:date>2026-12-09T00:20:26Z</dc:date>
     </item>
   </channel>
 </rss>
