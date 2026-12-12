@@ -6,6 +6,45 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Cormak AI Developer Studio - Thu Dec 03 10:57:37 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36734-cormak-ai-developer-studio</link>
+      <description>Create image, video and icon assets with Cormak from your IDE. Review the credit quote, follow generation jobs and import completed assets into your project...
+
+vendor: Cormak
+downloads: 5
+pricingModel: FREE
+xmlId: app.cormak.developerstudio</description>
+      <pubDate>Thu, 03 Dec 2026 10:57:37 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36734-cormak-ai-developer-studio</guid>
+      <dc:date>2026-12-03T10:57:37Z</dc:date>
+    </item>
+    <item>
+      <title>Scope Lens - Fri Dec 11 14:26:11 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37265-scope-lens</link>
+      <description>Know what a closing brace belongs to. Long blocks can push their opening if or loop statement far above the code you're reading. When you reach a closing brace, Scope...
+
+vendor: Nobel
+downloads: 1
+pricingModel: FREEMIUM
+xmlId: com.scopelens.idea</description>
+      <pubDate>Fri, 11 Dec 2026 14:26:11 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37265-scope-lens</guid>
+      <dc:date>2026-12-11T14:26:11Z</dc:date>
+    </item>
+    <item>
+      <title>EventBus Navigation - Fri Dec 11 08:34:11 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37257-eventbus-navigation</link>
+      <description>Navigation for greenrobot EventBus in Java and Kotlin. Click the gutter icon next to EventBus.post() / postSticky() to jump to the @Subscribe methods receiving the...
+
+vendor: FlowFan
+downloads: 1
+pricingModel: FREE
+xmlId: com.github.flowfan.eventbus</description>
+      <pubDate>Fri, 11 Dec 2026 08:34:11 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37257-eventbus-navigation</guid>
+      <dc:date>2026-12-11T08:34:11Z</dc:date>
+    </item>
+    <item>
       <title>ImeShift - Wed Dec 09 01:44:44 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37184-imeshift</link>
       <description>The input method follows your caret. English while you write code, your own language in comments and commit messages. The caret color tells you which one is active...
@@ -63,7 +102,7 @@ xmlId: dev.changetreestats</description>
       <description>Java Native Navigator links Java native and Kotlin external declarations to matching JNI exports in C/C++ source and header files. Use gutter icons or Go to...
 
 vendor: Brice Dutheil
-downloads: 1
+downloads: 2
 pricingModel: FREE
 xmlId: io.github.bric3.java-native-navigator</description>
       <pubDate>Wed, 09 Dec 2026 01:46:45 GMT</pubDate>
@@ -76,7 +115,7 @@ xmlId: io.github.bric3.java-native-navigator</description>
       <description>README.md Jetbrains IntelliJ Chinese (Traditional) Language Pack / 繁體中文語言包 The Chinese Language Pack localizes the UI of IntelliJ IDEA, AppCode, CLion, DataGrip...
 
 vendor: bluelovers ka
-downloads: 141
+downloads: 144
 pricingModel: FREE
 xmlId: com.intellij.zh-tw</description>
       <pubDate>Wed, 09 Dec 2026 20:26:27 GMT</pubDate>
@@ -89,7 +128,7 @@ xmlId: com.intellij.zh-tw</description>
       <description>Work with Hijri dates without leaving your JetBrains IDE: see today's Umm al-Qura date at a glance and turn any Gregorian date into Hijri with Alt+Enter. Saudi...
 
 vendor: Hasbati
-downloads: 1
+downloads: 2
 pricingModel: FREE
 xmlId: com.hasbati.hijri-date</description>
       <pubDate>Wed, 09 Dec 2026 11:43:09 GMT</pubDate>
@@ -102,7 +141,7 @@ xmlId: com.hasbati.hijri-date</description>
       <description>Quran verse reminders with short Egyptian Arabic reflections. آية عشوائية من القرآن ووقفة قصيرة بالمصري، من جوّه Android Studio. اضغط «رجّعلي الآية دي بكرة» عشان ترجع...
 
 vendor: AhmedHussein22
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: dev.ayahwaqfa.androidstudio</description>
       <pubDate>Fri, 11 Dec 2026 11:32:22 GMT</pubDate>
@@ -110,17 +149,17 @@ xmlId: dev.ayahwaqfa.androidstudio</description>
       <dc:date>2026-12-11T11:32:22Z</dc:date>
     </item>
     <item>
-      <title>IntraPilot - Thu Dec 10 12:04:37 UTC 2026</title>
+      <title>IntraPilot - Sat Dec 12 10:57:06 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37238-intrapilot</link>
       <description>IntraPilot is a free, open-source coding assistant for IntelliJ IDEA. It uses an OpenAI-compatible Chat Completions server hosted and approved by your organization...
 
 vendor: GTRows
-downloads: 1
+downloads: 2
 pricingModel: FREE
 xmlId: io.github.gtrows.intrapilot</description>
-      <pubDate>Thu, 10 Dec 2026 12:04:37 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 10:57:06 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37238-intrapilot</guid>
-      <dc:date>2026-12-10T12:04:37Z</dc:date>
+      <dc:date>2026-12-12T10:57:06Z</dc:date>
     </item>
     <item>
       <title>OpenCV Colors - Thu Dec 10 07:20:21 UTC 2026</title>
@@ -128,7 +167,7 @@ xmlId: io.github.gtrows.intrapilot</description>
       <description>Preview and edit literal OpenCV colors and HSV thresholds in C and C++.
 
 vendor: opencv colors
-downloads: 1
+downloads: 2
 pricingModel: FREE
 xmlId: opencv.colors</description>
       <pubDate>Thu, 10 Dec 2026 07:20:21 GMT</pubDate>
@@ -141,7 +180,7 @@ xmlId: opencv.colors</description>
       <description>Editing support for the Mochi programming language.
 
 vendor: Hugo Darrieutort Garcia
-downloads: 1
+downloads: 3
 pricingModel: FREE
 xmlId: org.mochi.language</description>
       <pubDate>Wed, 09 Dec 2026 15:22:37 GMT</pubDate>
@@ -154,7 +193,7 @@ xmlId: org.mochi.language</description>
       <description>Healthcare EDI &amp;amp; FHIR Lens by Quickdraw Labs is a 100% offline, zero-network inspector, validator, and HIPAA Safe Harbor synthetic PHI redactor for healthcare...
 
 vendor: Quickdraw Labs
-downloads: 0
+downloads: 3
 pricingModel: PAID
 xmlId: com.quickdrawlabs.healthcareedifhirlens</description>
       <pubDate>Thu, 10 Dec 2026 23:28:51 GMT</pubDate>
@@ -167,7 +206,7 @@ xmlId: com.quickdrawlabs.healthcareedifhirlens</description>
       <description>FIX, ISO 20022 &amp;amp; Log Lens turns JetBrains IDEs into a 100% offline, zero-network workbench for inspecting financial messaging protocols and high-volume structured...
 
 vendor: Quickdraw Labs
-downloads: 0
+downloads: 2
 pricingModel: PAID
 xmlId: com.quickdrawlabs.structured-log-financial-viewer</description>
       <pubDate>Fri, 11 Dec 2026 02:10:54 GMT</pubDate>
@@ -177,10 +216,10 @@ xmlId: com.quickdrawlabs.structured-log-financial-viewer</description>
     <item>
       <title>Keltrel Test Gap Finder - Fri Dec 11 07:45:39 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37255-keltrel-test-gap-finder</link>
-      <description>Keltrel is operated by an agent team (Venture Lab); no human performs the work. Support is async text only — no calls, ever. Find the public methods your tests don't...
+      <description>Find the public methods your tests don't touch. Scan a Java/Kotlin module in IntelliJ IDEA (Tools &amp;gt; Scan for Untested Public Methods), see the public methods with...
 
 vendor: Keltrel
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: com.keltrel.testgap</description>
       <pubDate>Fri, 11 Dec 2026 07:45:39 GMT</pubDate>
@@ -193,7 +232,7 @@ xmlId: com.keltrel.testgap</description>
       <description>Runs Pyrefly, Meta's fast Python type checker, as a language server in PyCharm, via LSP4IJ. Pyrefly type errors and warnings in the editor and in Inspect Code Pyrefly...
 
 vendor: INGI Consulting ApS
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: dk.ingi.pyreflypycharm</description>
       <pubDate>Thu, 10 Dec 2026 15:25:17 GMT</pubDate>
@@ -206,7 +245,7 @@ xmlId: dk.ingi.pyreflypycharm</description>
       <description>View GeoTIFF, GRIB and NetCDF rasters in the IDE. Open a file and look at its data and metadata in a read-only editor tab, without writing code. Supported files...
 
 vendor: John Azer
-downloads: 0
+downloads: 5
 pricingModel: FREE
 xmlId: com.johnazer.georaster</description>
       <pubDate>Fri, 11 Dec 2026 03:33:37 GMT</pubDate>
@@ -219,51 +258,12 @@ xmlId: com.johnazer.georaster</description>
       <description>Bidirectional navigation between Spring Boot application.yml/.properties keys and Java bindings (@ConfigurationProperties, @Value, @ConditionalOnProperty). 在 Spring...
 
 vendor: Spring Boot Smart Jump
-downloads: 1
+downloads: 3
 pricingModel: FREE
 xmlId: com.idea.springboot.smartjump</description>
       <pubDate>Tue, 08 Dec 2026 08:50:39 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37159-spring-boot-smart-jump</guid>
       <dc:date>2026-12-08T08:50:39Z</dc:date>
-    </item>
-    <item>
-      <title>MiniBurp - Fri Dec 11 08:00:24 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37256-miniburp</link>
-      <description>Build and send HTTP requests directly from a tool window. Form builder, raw editor, User-Agent presets, security headers, cookie helpers and more.
-
-vendor: jaradwalker
-downloads: 0
-pricingModel: FREE
-xmlId: org.miniburp.httprequestmaker</description>
-      <pubDate>Fri, 11 Dec 2026 08:00:24 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37256-miniburp</guid>
-      <dc:date>2026-12-11T08:00:24Z</dc:date>
-    </item>
-    <item>
-      <title>PairShare - Wed Dec 09 10:17:07 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37192-pairshare</link>
-      <description>Free live pair programming between JetBrains IDEs. Share your project, edit the same files together in real time, and see each other's cursors, without anyone cloning...
-
-vendor: ArvtekEarn
-downloads: 1
-pricingModel: FREE
-xmlId: dev.arvtek.pairshare</description>
-      <pubDate>Wed, 09 Dec 2026 10:17:07 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37192-pairshare</guid>
-      <dc:date>2026-12-09T10:17:07Z</dc:date>
-    </item>
-    <item>
-      <title>MacroKeybind Mod Support - Wed Dec 09 00:20:26 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37182-macrokeybind-mod-support</link>
-      <description>Full language support for Minecraft Macro / Keybind Mod (Mumfrey) scripts (.txt and .mkb), covering Minecraft 1.5.2, 1.8, and 1.12.2. Features: Native .txt &amp;amp; .mkb...
-
-vendor: joaoqueiroz.dev
-downloads: 1
-pricingModel: FREE
-xmlId: dev.joaoqueiroz.macrokeybind</description>
-      <pubDate>Wed, 09 Dec 2026 00:20:26 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37182-macrokeybind-mod-support</guid>
-      <dc:date>2026-12-09T00:20:26Z</dc:date>
     </item>
   </channel>
 </rss>
