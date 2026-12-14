@@ -6,6 +6,58 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>FlagSweeper - Sat Oct 31 21:50:06 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35357-flagsweeper</link>
+      <description>Find feature flags in Java code FlagSweeper finds supported Unleash and LaunchDarkly SDK calls in IntelliJ IDEA. Jump to the source line for each call and see which...
+
+vendor: AFK Mesh
+downloads: 16
+pricingModel: FREEMIUM
+xmlId: com.afkmesh.flagsweeper</description>
+      <pubDate>Sat, 31 Oct 2026 21:50:06 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35357-flagsweeper</guid>
+      <dc:date>2026-10-31T21:50:06Z</dc:date>
+    </item>
+    <item>
+      <title>Notebook Repro Guard - Wed Nov 18 11:58:08 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36251-notebook-repro-guard</link>
+      <description>Can your saved Python notebook reproduce its outputs from a fresh kernel? Inspect a local .ipynb file in PyCharm to review its metadata and execution-order clues.Pro...
+
+vendor: AFK Mesh
+downloads: 4
+pricingModel: FREEMIUM
+xmlId: com.afkmesh.notebookreproguard</description>
+      <pubDate>Wed, 18 Nov 2026 11:58:08 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36251-notebook-repro-guard</guid>
+      <dc:date>2026-11-18T11:58:08Z</dc:date>
+    </item>
+    <item>
+      <title>Mutation Review Studio - Thu Nov 12 14:13:28 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36001-mutation-review-studio</link>
+      <description>Separate existing mutation debt from mutation evidence in changed Java code. Import local PIT 1.17.4 XML reports and inspect mutation operators, statuses and supplied...
+
+vendor: AFK Mesh
+downloads: 7
+pricingModel: FREEMIUM
+xmlId: com.afkmesh.mutationreview</description>
+      <pubDate>Thu, 12 Nov 2026 14:13:28 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36001-mutation-review-studio</guid>
+      <dc:date>2026-11-12T14:13:28Z</dc:date>
+    </item>
+    <item>
+      <title>ContractWatch - Fri Dec 04 13:53:08 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36824-contractwatch</link>
+      <description>Review an OpenAPI contract change alongside selected local JavaScript/TypeScript consumer repositories and usage locations. Compare two selected OpenAPI 3.0/3.1 YAML...
+
+vendor: AFK Mesh
+downloads: 5
+pricingModel: FREEMIUM
+xmlId: com.afkmesh.contractwatch</description>
+      <pubDate>Fri, 04 Dec 2026 13:53:08 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36824-contractwatch</guid>
+      <dc:date>2026-12-04T13:53:08Z</dc:date>
+    </item>
+    <item>
       <title>Cormak AI Developer Studio - Thu Dec 03 10:57:37 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36734-cormak-ai-developer-studio</link>
       <description>Create image, video and icon assets with Cormak from your IDE. Review the credit quote, follow generation jobs and import completed assets into your project...
@@ -212,58 +264,6 @@ xmlId: com.quickdrawlabs.structured-log-financial-viewer</description>
       <pubDate>Fri, 11 Dec 2026 02:10:54 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37249-fix-iso-20022--log-lens</guid>
       <dc:date>2026-12-11T02:10:54Z</dc:date>
-    </item>
-    <item>
-      <title>Keltrel Test Gap Finder - Fri Dec 11 07:45:39 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37255-keltrel-test-gap-finder</link>
-      <description>Find the public methods your tests don't touch. Scan a Java/Kotlin module in IntelliJ IDEA (Tools &amp;gt; Scan for Untested Public Methods), see the public methods with...
-
-vendor: Keltrel
-downloads: 8
-pricingModel: FREE
-xmlId: com.keltrel.testgap</description>
-      <pubDate>Fri, 11 Dec 2026 07:45:39 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37255-keltrel-test-gap-finder</guid>
-      <dc:date>2026-12-11T07:45:39Z</dc:date>
-    </item>
-    <item>
-      <title>Firefly - Thu Dec 10 15:25:17 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37242-firefly</link>
-      <description>Runs Pyrefly, Meta's fast Python type checker, as a language server in PyCharm, via LSP4IJ. Pyrefly type errors and warnings in the editor and in Inspect Code Pyrefly...
-
-vendor: INGI Consulting ApS
-downloads: 7
-pricingModel: FREE
-xmlId: dk.ingi.pyreflypycharm</description>
-      <pubDate>Thu, 10 Dec 2026 15:25:17 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37242-firefly</guid>
-      <dc:date>2026-12-10T15:25:17Z</dc:date>
-    </item>
-    <item>
-      <title>GeoRaster Viewer - Fri Dec 11 03:33:37 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37251-georaster-viewer</link>
-      <description>View GeoTIFF, GRIB and NetCDF rasters in the IDE. Open a file and look at its data and metadata in a read-only editor tab, without writing code. Supported files...
-
-vendor: John Azer
-downloads: 11
-pricingModel: FREE
-xmlId: com.johnazer.georaster</description>
-      <pubDate>Fri, 11 Dec 2026 03:33:37 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37251-georaster-viewer</guid>
-      <dc:date>2026-12-11T03:33:37Z</dc:date>
-    </item>
-    <item>
-      <title>Spring Boot Smart Jump - Tue Dec 08 08:50:39 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37159-spring-boot-smart-jump</link>
-      <description>Bidirectional navigation between Spring Boot application.yml/.properties keys and Java bindings (@ConfigurationProperties, @Value, @ConditionalOnProperty). 在 Spring...
-
-vendor: Spring Boot Smart Jump
-downloads: 7
-pricingModel: FREE
-xmlId: com.idea.springboot.smartjump</description>
-      <pubDate>Tue, 08 Dec 2026 08:50:39 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37159-spring-boot-smart-jump</guid>
-      <dc:date>2026-12-08T08:50:39Z</dc:date>
     </item>
   </channel>
 </rss>
