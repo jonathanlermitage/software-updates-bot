@@ -6,6 +6,45 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>IDE Policies - Thu Dec 10 12:36:32 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37240-ide-policies</link>
+      <description>Applies managed IDE policies on macOS after IDE startup.
+
+vendor: JetBrains s.r.o.
+downloads: 1
+pricingModel: FREE
+xmlId: com.intellij.ide.policies</description>
+      <pubDate>Thu, 10 Dec 2026 12:36:32 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37240-ide-policies</guid>
+      <dc:date>2026-12-10T12:36:32Z</dc:date>
+    </item>
+    <item>
+      <title>LineSprout - AI Completion - Mon Dec 14 07:19:58 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37340-linesprout--ai-completion</link>
+      <description>Get inline code suggestions as you type. LineSprout uses a local Codex executable and your own ChatGPT account with available Codex quota. No API key is required...
+
+vendor: huaqinlu
+downloads: 0
+pricingModel: FREE
+xmlId: dev.linesprout.inline</description>
+      <pubDate>Mon, 14 Dec 2026 07:19:58 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37340-linesprout--ai-completion</guid>
+      <dc:date>2026-12-14T07:19:58Z</dc:date>
+    </item>
+    <item>
+      <title>French Language Pack Pro - Sun Dec 13 11:40:34 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37315-french-language-pack-pro</link>
+      <description>French Language Pack Pro Clean, CI-verified French (Français) UI localization covering 24 core IntelliJ Platform bundles (15,800+ official UI keys) across IntelliJ...
+
+vendor: OSB Studio
+downloads: 1
+pricingModel: PAID
+xmlId: com.osbstudio.languagepack.fr</description>
+      <pubDate>Sun, 13 Dec 2026 11:40:34 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37315-french-language-pack-pro</guid>
+      <dc:date>2026-12-13T11:40:34Z</dc:date>
+    </item>
+    <item>
       <title>FlagSweeper - Sat Oct 31 21:50:06 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/35357-flagsweeper</link>
       <description>Find feature flags in Java code FlagSweeper finds supported Unleash and LaunchDarkly SDK calls in IntelliJ IDEA. Jump to the source line for each call and see which...
@@ -50,7 +89,7 @@ xmlId: com.afkmesh.mutationreview</description>
       <description>Review an OpenAPI contract change alongside selected local JavaScript/TypeScript consumer repositories and usage locations. Compare two selected OpenAPI 3.0/3.1 YAML...
 
 vendor: AFK Mesh
-downloads: 5
+downloads: 6
 pricingModel: FREEMIUM
 xmlId: com.afkmesh.contractwatch</description>
       <pubDate>Fri, 04 Dec 2026 13:53:08 GMT</pubDate>
@@ -63,7 +102,7 @@ xmlId: com.afkmesh.contractwatch</description>
       <description>Create image, video and icon assets with Cormak from your IDE. Review the credit quote, follow generation jobs and import completed assets into your project...
 
 vendor: Cormak
-downloads: 6
+downloads: 10
 pricingModel: FREE
 xmlId: app.cormak.developerstudio</description>
       <pubDate>Thu, 03 Dec 2026 10:57:37 GMT</pubDate>
@@ -71,17 +110,17 @@ xmlId: app.cormak.developerstudio</description>
       <dc:date>2026-12-03T10:57:37Z</dc:date>
     </item>
     <item>
-      <title>Scope Lens - Fri Dec 11 14:26:11 UTC 2026</title>
+      <title>Scope Lens - Sun Dec 13 10:55:41 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37265-scope-lens</link>
       <description>Know what a closing brace belongs to. Long blocks can push their opening if or loop statement far above the code you're reading. When you reach a closing brace, Scope...
 
 vendor: Nobel
-downloads: 7
+downloads: 13
 pricingModel: FREEMIUM
 xmlId: com.scopelens.idea</description>
-      <pubDate>Fri, 11 Dec 2026 14:26:11 GMT</pubDate>
+      <pubDate>Sun, 13 Dec 2026 10:55:41 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37265-scope-lens</guid>
-      <dc:date>2026-12-11T14:26:11Z</dc:date>
+      <dc:date>2026-12-13T10:55:41Z</dc:date>
     </item>
     <item>
       <title>EventBus Navigation - Fri Dec 11 08:34:11 UTC 2026</title>
@@ -89,7 +128,7 @@ xmlId: com.scopelens.idea</description>
       <description>Navigation for greenrobot EventBus in Java and Kotlin. Click the gutter icon next to EventBus.post() / postSticky() to jump to the @Subscribe methods receiving the...
 
 vendor: FlowFan
-downloads: 8
+downloads: 12
 pricingModel: FREE
 xmlId: com.github.flowfan.eventbus</description>
       <pubDate>Fri, 11 Dec 2026 08:34:11 GMT</pubDate>
@@ -102,7 +141,7 @@ xmlId: com.github.flowfan.eventbus</description>
       <description>The input method follows your caret. English while you write code, your own language in comments and commit messages. The caret color tells you which one is active...
 
 vendor: ImeShift
-downloads: 6
+downloads: 7
 pricingModel: FREE
 xmlId: dev.imeshift</description>
       <pubDate>Wed, 09 Dec 2026 01:44:44 GMT</pubDate>
@@ -115,7 +154,7 @@ xmlId: dev.imeshift</description>
       <description>Pack Commit Files Select one or more commits in the Git Log, right-click and choose "Pack Commit Files" (打包编译文件). The plugin collects all files touched by the selected...
 
 vendor: tianchao
-downloads: 6
+downloads: 9
 pricingModel: FREE
 xmlId: com.sysware.packcommit</description>
       <pubDate>Thu, 10 Dec 2026 02:51:21 GMT</pubDate>
@@ -128,7 +167,7 @@ xmlId: com.sysware.packcommit</description>
       <description>Multi Language brings lightweight Go and PHP language support to JetBrains IDEs that do not ship it (the free/unified IntelliJ IDEA, PyCharm, WebStorm, PhpStorm...
 
 vendor: Multi Language
-downloads: 23
+downloads: 27
 pricingModel: FREE
 xmlId: io.github.black1552.multilanguage</description>
       <pubDate>Sat, 12 Dec 2026 01:15:28 GMT</pubDate>
@@ -136,17 +175,17 @@ xmlId: io.github.black1552.multilanguage</description>
       <dc:date>2026-12-12T01:15:28Z</dc:date>
     </item>
     <item>
-      <title>Change Tree Stats - Wed Dec 09 16:02:50 UTC 2026</title>
+      <title>Change Tree Stats - Mon Dec 14 11:35:39 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37198-change-tree-stats</link>
-      <description>Added and deleted line counts in VCS change trees and beside locally changed files in Project.
+      <description>See added and deleted lines at a glance. Change Tree Stats shows line counts next to files and folders in your IDE. Spot the largest changes and decide where to start...
 
 vendor: alyldas
-downloads: 10
+downloads: 11
 pricingModel: FREE
 xmlId: dev.changetreestats</description>
-      <pubDate>Wed, 09 Dec 2026 16:02:50 GMT</pubDate>
+      <pubDate>Mon, 14 Dec 2026 11:35:39 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37198-change-tree-stats</guid>
-      <dc:date>2026-12-09T16:02:50Z</dc:date>
+      <dc:date>2026-12-14T11:35:39Z</dc:date>
     </item>
     <item>
       <title>Java Native Navigator - Wed Dec 09 01:46:45 UTC 2026</title>
@@ -167,7 +206,7 @@ xmlId: io.github.bric3.java-native-navigator</description>
       <description>README.md Jetbrains IntelliJ Chinese (Traditional) Language Pack / 繁體中文語言包 The Chinese Language Pack localizes the UI of IntelliJ IDEA, AppCode, CLion, DataGrip...
 
 vendor: bluelovers ka
-downloads: 391
+downloads: 617
 pricingModel: FREE
 xmlId: com.intellij.zh-tw</description>
       <pubDate>Wed, 09 Dec 2026 20:26:27 GMT</pubDate>
@@ -180,7 +219,7 @@ xmlId: com.intellij.zh-tw</description>
       <description>Work with Hijri dates without leaving your JetBrains IDE: see today's Umm al-Qura date at a glance and turn any Gregorian date into Hijri with Alt+Enter. Saudi...
 
 vendor: Hasbati
-downloads: 8
+downloads: 9
 pricingModel: FREE
 xmlId: com.hasbati.hijri-date</description>
       <pubDate>Wed, 09 Dec 2026 11:43:09 GMT</pubDate>
@@ -193,7 +232,7 @@ xmlId: com.hasbati.hijri-date</description>
       <description>Quran verse reminders with short Egyptian Arabic reflections. آية عشوائية من القرآن ووقفة قصيرة بالمصري، من جوّه Android Studio. اضغط «رجّعلي الآية دي بكرة» عشان ترجع...
 
 vendor: AhmedHussein22
-downloads: 9
+downloads: 10
 pricingModel: FREE
 xmlId: dev.ayahwaqfa.androidstudio</description>
       <pubDate>Fri, 11 Dec 2026 11:32:22 GMT</pubDate>
@@ -201,17 +240,17 @@ xmlId: dev.ayahwaqfa.androidstudio</description>
       <dc:date>2026-12-11T11:32:22Z</dc:date>
     </item>
     <item>
-      <title>IntraPilot - Sat Dec 12 10:57:06 UTC 2026</title>
+      <title>IntraPilot - Mon Dec 14 14:13:40 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37238-intrapilot</link>
       <description>IntraPilot is a free, open-source coding assistant for IntelliJ IDEA. It uses an OpenAI-compatible Chat Completions server hosted and approved by your organization...
 
 vendor: GTRows
-downloads: 22
+downloads: 25
 pricingModel: FREE
 xmlId: io.github.gtrows.intrapilot</description>
-      <pubDate>Sat, 12 Dec 2026 10:57:06 GMT</pubDate>
+      <pubDate>Mon, 14 Dec 2026 14:13:40 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37238-intrapilot</guid>
-      <dc:date>2026-12-12T10:57:06Z</dc:date>
+      <dc:date>2026-12-14T14:13:40Z</dc:date>
     </item>
     <item>
       <title>OpenCV Colors - Thu Dec 10 07:20:21 UTC 2026</title>
@@ -225,45 +264,6 @@ xmlId: opencv.colors</description>
       <pubDate>Thu, 10 Dec 2026 07:20:21 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37230-opencv-colors</guid>
       <dc:date>2026-12-10T07:20:21Z</dc:date>
-    </item>
-    <item>
-      <title>Mochi - Wed Dec 09 15:22:37 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37207-mochi</link>
-      <description>Editing support for the Mochi programming language.
-
-vendor: Hugo Darrieutort Garcia
-downloads: 7
-pricingModel: FREE
-xmlId: org.mochi.language</description>
-      <pubDate>Wed, 09 Dec 2026 15:22:37 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37207-mochi</guid>
-      <dc:date>2026-12-09T15:22:37Z</dc:date>
-    </item>
-    <item>
-      <title>Healthcare EDI &amp; FHIR Lens - Thu Dec 10 23:28:51 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37245-healthcare-edi--fhir-lens</link>
-      <description>Healthcare EDI &amp;amp; FHIR Lens by Quickdraw Labs is a 100% offline, zero-network inspector, validator, and HIPAA Safe Harbor synthetic PHI redactor for healthcare...
-
-vendor: Quickdraw Labs
-downloads: 8
-pricingModel: PAID
-xmlId: com.quickdrawlabs.healthcareedifhirlens</description>
-      <pubDate>Thu, 10 Dec 2026 23:28:51 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37245-healthcare-edi--fhir-lens</guid>
-      <dc:date>2026-12-10T23:28:51Z</dc:date>
-    </item>
-    <item>
-      <title>FIX, ISO 20022 &amp; Log Lens - Fri Dec 11 02:10:54 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37249-fix-iso-20022--log-lens</link>
-      <description>FIX, ISO 20022 &amp;amp; Log Lens turns JetBrains IDEs into a 100% offline, zero-network workbench for inspecting financial messaging protocols and high-volume structured...
-
-vendor: Quickdraw Labs
-downloads: 8
-pricingModel: PAID
-xmlId: com.quickdrawlabs.structured-log-financial-viewer</description>
-      <pubDate>Fri, 11 Dec 2026 02:10:54 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37249-fix-iso-20022--log-lens</guid>
-      <dc:date>2026-12-11T02:10:54Z</dc:date>
     </item>
   </channel>
 </rss>

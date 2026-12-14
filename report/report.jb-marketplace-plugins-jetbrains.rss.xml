@@ -5,5 +5,18 @@
     <link>https://github.com/jonathanlermitage/software-updates-bot/raw/master/report/report.jb-marketplace-plugins-jetbrains.rss.xml</link>
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
+    <item>
+      <title>IDE Policies - Thu Dec 10 12:36:32 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37240-ide-policies</link>
+      <description>Applies managed IDE policies on macOS after IDE startup.
+
+vendor: JetBrains s.r.o.
+downloads: 1
+pricingModel: FREE
+xmlId: com.intellij.ide.policies</description>
+      <pubDate>Thu, 10 Dec 2026 12:36:32 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37240-ide-policies</guid>
+      <dc:date>2026-12-10T12:36:32Z</dc:date>
+    </item>
   </channel>
 </rss>
