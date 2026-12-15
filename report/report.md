@@ -24,7 +24,7 @@
 |![logo](../media/logo/ijeap.png) IntelliJ IDEA EAP|2026.3.2 (263.9005.22) ~ 2026-12-10|[www.jetbrains.com](https://www.jetbrains.com/idea/nextversion/)|Thu Dec 10 19:00:56 UTC 2026|
 |![logo](../media/logo/ij.png) IntelliJ IDEA|2026.3.1 (263.8311.190) ~ 2026-12-03|[www.jetbrains.com](https://www.jetbrains.com/idea/)|Fri Dec 04 10:01:27 UTC 2026|
 |![logo](../media/logo/klite.png) K-Lite Codec Pack Basic|20.1.0 to 20.2.0 ~ 2026-11-06|[www.codecguide.com](https://www.codecguide.com/download_k-lite_codec_pack_basic.htm)|Fri Nov 06 18:40:27 UTC 2026|
-|![logo](../media/logo/castcodeurs.png) Les Cast Codeurs (French podcast)|LCC 345 - Rust in peace, Java ressuscite|[lescastcodeurs.com](https://lescastcodeurs.com)|Tue Nov 17 17:12:07 UTC 2026|
+|![logo](../media/logo/castcodeurs.png) Les Cast Codeurs (French podcast)|LCC 346 - Un lapin râle contre Rust|[lescastcodeurs.com](https://lescastcodeurs.com)|Tue Dec 15 17:28:27 UTC 2026|
 |![logo](../media/logo/maven.png) Maven|4.0.0-rc-7|[maven.apache.org](https://maven.apache.org/download.cgi)|Thu Sep 24 23:02:16 UTC 2026|
 |![logo](../media/logo/nodejs.png) NodeJS Current|27.0.0-alpha.0.3.0|[nodejs.org](https://nodejs.org)|Thu Dec 10 01:54:29 UTC 2026|
 |![logo](../media/logo/nodejs.png) NodeJS LTS|26.15.0|[nodejs.org](https://nodejs.org)|Thu Dec 10 01:54:29 UTC 2026|

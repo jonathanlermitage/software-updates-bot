@@ -6,264 +6,264 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
-      <title>IDE Policies - Thu Dec 10 12:36:32 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37240-ide-policies</link>
-      <description>Applies managed IDE policies on macOS after IDE startup.
+      <title>Fresh Deps - Tue Dec 15 14:13:00 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37292-fresh-deps</link>
+      <description>See the newest version next to your dependencies, and update to the newest patch in one click. Fresh Deps puts a hint after each dependency in your build files...
 
-vendor: JetBrains s.r.o.
+vendor: RNGenesis
 downloads: 1
-pricingModel: FREE
-xmlId: com.intellij.ide.policies</description>
-      <pubDate>Thu, 10 Dec 2026 12:36:32 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37240-ide-policies</guid>
-      <dc:date>2026-12-10T12:36:32Z</dc:date>
+pricingModel: FREEMIUM
+xmlId: dev.rngenesis.freshdeps</description>
+      <pubDate>Tue, 15 Dec 2026 14:13:00 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37292-fresh-deps</guid>
+      <dc:date>2026-12-15T14:13:00Z</dc:date>
     </item>
     <item>
-      <title>LineSprout - AI Completion - Mon Dec 14 07:19:58 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37340-linesprout--ai-completion</link>
-      <description>Get inline code suggestions as you type. LineSprout uses a local Codex executable and your own ChatGPT account with available Codex quota. No API key is required...
+      <title>YourKit .NET Profiler - Mon Dec 14 15:13:22 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36335-yourkit-net-profiler</link>
+      <description>Integration with YourKit .NET Profiler. Profile applications directly from Rider. Navigate from profiling results to the source code.
 
-vendor: huaqinlu
-downloads: 0
+vendor: YourKit GmbH
+downloads: 21
 pricingModel: FREE
-xmlId: dev.linesprout.inline</description>
-      <pubDate>Mon, 14 Dec 2026 07:19:58 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37340-linesprout--ai-completion</guid>
-      <dc:date>2026-12-14T07:19:58Z</dc:date>
+xmlId: com.yourkit.riderPlugin</description>
+      <pubDate>Mon, 14 Dec 2026 15:13:22 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36335-yourkit-net-profiler</guid>
+      <dc:date>2026-12-14T15:13:22Z</dc:date>
     </item>
     <item>
-      <title>French Language Pack Pro - Sun Dec 13 11:40:34 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37315-french-language-pack-pro</link>
-      <description>French Language Pack Pro Clean, CI-verified French (Français) UI localization covering 24 core IntelliJ Platform bundles (15,800+ official UI keys) across IntelliJ...
+      <title>YourKit Java Profiler - Mon Dec 14 15:12:31 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36334-yourkit-java-profiler</link>
+      <description>Integration with YourKit Java Profiler. Profile applications directly from IDEA. Navigate from profiling results to the source code.
+
+vendor: YourKit GmbH
+downloads: 61
+pricingModel: FREE
+xmlId: com.yourkit.ideaPlugin</description>
+      <pubDate>Mon, 14 Dec 2026 15:12:31 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36334-yourkit-java-profiler</guid>
+      <dc:date>2026-12-14T15:12:31Z</dc:date>
+    </item>
+    <item>
+      <title>Value Tracer for Terraform and OpenTofu - Tue Dec 15 14:13:08 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37354-value-tracer-for-terraform-and-opentofu</link>
+      <description>Shows the value a Terraform or OpenTofu variable really gets in the environment you pick, which file sets it, and what it overrides, without running plan. Navigation...
+
+vendor: LUX
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: pro.tftracer</description>
+      <pubDate>Tue, 15 Dec 2026 14:13:08 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37354-value-tracer-for-terraform-and-opentofu</guid>
+      <dc:date>2026-12-15T14:13:08Z</dc:date>
+    </item>
+    <item>
+      <title>Ansible Variable Tracer - Tue Dec 15 14:12:16 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37350-ansible-variable-tracer</link>
+      <description>Shows which value an Ansible variable gets on each host, which file wins and what it overrides, without running Ansible. Generic Ansible support stops at syntax and...
+
+vendor: LUX
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: pro.ansible.tracer</description>
+      <pubDate>Tue, 15 Dec 2026 14:12:16 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37350-ansible-variable-tracer</guid>
+      <dc:date>2026-12-15T14:12:16Z</dc:date>
+    </item>
+    <item>
+      <title>ForgeFlow - GitHub &amp; GitLab Workbench - Tue Dec 15 09:56:56 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37302-forgeflow--github--gitlab-workbench</link>
+      <description>ForgeFlow - GitHub &amp;amp; GitLab Workbench Unified GitHub and GitLab workflow for JetBrains IDEs. ForgeFlow integrates GitHub and GitLab repositories, Issues, Git...
+
+vendor: Vasylenko Denys
+downloads: 1
+pricingModel: FREEMIUM
+xmlId: io.github.forgeflow.ForgeFlow</description>
+      <pubDate>Tue, 15 Dec 2026 09:56:56 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37302-forgeflow--github--gitlab-workbench</guid>
+      <dc:date>2026-12-15T09:56:56Z</dc:date>
+    </item>
+    <item>
+      <title>Console Sift: Live Log Filter - Tue Dec 08 17:46:47 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37177-console-sift-live-log-filter</link>
+      <description>Type in a bar above the Run console, and only the lines you want stay on screen. Every other line is hidden at once and new output is filtered as it arrives. Clear the...
+
+vendor: Sonneblom Studio
+downloads: 2
+pricingModel: FREEMIUM
+xmlId: studio.sonneblom.consolesift</description>
+      <pubDate>Tue, 08 Dec 2026 17:46:47 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37177-console-sift-live-log-filter</guid>
+      <dc:date>2026-12-08T17:46:47Z</dc:date>
+    </item>
+    <item>
+      <title>Branch Desk: Tabs per Git Branch - Wed Dec 09 07:20:49 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37181-branch-desk-tabs-per-git-branch</link>
+      <description>Every Git branch keeps its own open tabs. Switch a branch and the tabs you had on that branch come back, and the old branch's tabs go away. It works for every switch...
+
+vendor: Sonneblom Studio
+downloads: 4
+pricingModel: FREEMIUM
+xmlId: studio.sonneblom.branchdesk</description>
+      <pubDate>Wed, 09 Dec 2026 07:20:49 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37181-branch-desk-tabs-per-git-branch</guid>
+      <dc:date>2026-12-09T07:20:49Z</dc:date>
+    </item>
+    <item>
+      <title>SQL Migration Safety Guard - Fri Dec 11 21:55:41 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37282-sql-migration-safety-guard</link>
+      <description>SQL Migration Safety Guard is a 100% offline static analysis and safe-DDL refactoring tool for database migration scripts in JetBrains IDEs. Designed for production...
+
+vendor: Quickdraw Labs
+downloads: 2
+pricingModel: PAID
+xmlId: com.quickdrawlabs.sqlmigrationsafetyinspector</description>
+      <pubDate>Fri, 11 Dec 2026 21:55:41 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37282-sql-migration-safety-guard</guid>
+      <dc:date>2026-12-11T21:55:41Z</dc:date>
+    </item>
+    <item>
+      <title>Protobuf &amp; Avro Schema Guard - Fri Dec 11 21:59:22 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37283-protobuf--avro-schema-guard</link>
+      <description>Protobuf &amp;amp; Avro Schema Guard is a 100% offline, zero-network schema compatibility linter and wire-breaking change detector for Protocol Buffers (.proto) and Apache...
+
+vendor: Quickdraw Labs
+downloads: 2
+pricingModel: PAID
+xmlId: com.quickdrawlabs.protobufavroschemaguard</description>
+      <pubDate>Fri, 11 Dec 2026 21:59:22 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37283-protobuf--avro-schema-guard</guid>
+      <dc:date>2026-12-11T21:59:22Z</dc:date>
+    </item>
+    <item>
+      <title>Traditional Chinese Pack Pro - Mon Dec 14 13:59:58 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37347-traditional-chinese-pack-pro</link>
+      <description>Traditional Chinese Pack Pro for JetBrains IDEs Clean, CI-verified Traditional Chinese (Taiwan standard) UI localization covering 24 core IntelliJ Platform bundles...
 
 vendor: OSB Studio
 downloads: 1
 pricingModel: PAID
-xmlId: com.osbstudio.languagepack.fr</description>
-      <pubDate>Sun, 13 Dec 2026 11:40:34 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37315-french-language-pack-pro</guid>
-      <dc:date>2026-12-13T11:40:34Z</dc:date>
+xmlId: com.osbstudio.languagepack.zhtw</description>
+      <pubDate>Mon, 14 Dec 2026 13:59:58 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37347-traditional-chinese-pack-pro</guid>
+      <dc:date>2026-12-14T13:59:58Z</dc:date>
     </item>
     <item>
-      <title>FlagSweeper - Sat Oct 31 21:50:06 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/35357-flagsweeper</link>
-      <description>Find feature flags in Java code FlagSweeper finds supported Unleash and LaunchDarkly SDK calls in IntelliJ IDEA. Jump to the source line for each call and see which...
+      <title>MSI Installer XML (.wxs) Files - Mon Dec 14 11:02:31 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37345-msi-installer-xml--wxs-files</link>
+      <description>MSI Installer XML (.wxs) Files teaches IntelliJ IDEA, Rider, CLion, PyCharm and the other JetBrains IDEs (2025.1 and newer) to work with the XML sources of MSI...
 
-vendor: AFK Mesh
-downloads: 16
-pricingModel: FREEMIUM
-xmlId: com.afkmesh.flagsweeper</description>
-      <pubDate>Sat, 31 Oct 2026 21:50:06 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/35357-flagsweeper</guid>
-      <dc:date>2026-10-31T21:50:06Z</dc:date>
+vendor: Oskuvi
+downloads: 1
+pricingModel: PAID
+xmlId: com.npcoding.msixmlfiles</description>
+      <pubDate>Mon, 14 Dec 2026 11:02:31 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37345-msi-installer-xml--wxs-files</guid>
+      <dc:date>2026-12-14T11:02:31Z</dc:date>
     </item>
     <item>
-      <title>Notebook Repro Guard - Wed Nov 18 11:58:08 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36251-notebook-repro-guard</link>
-      <description>Can your saved Python notebook reproduce its outputs from a fresh kernel? Inspect a local .ipynb file in PyCharm to review its metadata and execution-order clues.Pro...
+      <title>JSON Atlas Local - Sun Dec 13 14:43:14 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37319-json-atlas-local</link>
+      <description>JSON Atlas Local opens local JSON and JSON Lines as an interactive tree in the IDE's main editor area. 简体中文 · 在项目树中右键文件，选择 用 JSON Atlas Local 打开，即可在主编辑区查看只读树形预览...
 
-vendor: AFK Mesh
+vendor: The_cute_cat
+downloads: 1
+pricingModel: FREE
+xmlId: io.github.thecutecat.json-atlas</description>
+      <pubDate>Sun, 13 Dec 2026 14:43:14 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37319-json-atlas-local</guid>
+      <dc:date>2026-12-13T14:43:14Z</dc:date>
+    </item>
+    <item>
+      <title>Glut - Mon Dec 14 00:10:00 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37327-glut</link>
+      <description>Glut beside your JetBrains IDE. Glut — a terminal coding agent with its own sandbox, gate and sessions — runs in the IDE's terminal (or in any terminal in the...
+
+vendor: Axiomata Labs
+downloads: 1
+pricingModel: FREE
+xmlId: com.glut-ai.glut</description>
+      <pubDate>Mon, 14 Dec 2026 00:10:00 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37327-glut</guid>
+      <dc:date>2026-12-14T00:10:00Z</dc:date>
+    </item>
+    <item>
+      <title>Agent Profile per Repo - Tue Dec 15 15:49:14 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37352-agent-profile-per-repo</link>
+      <description>Picks the right coding-agent account and profile for each Git repository. It sets CLAUDE_CONFIG_DIR so Claude Code starts on the right account in every local IDE...
+
+vendor: Roman Kushyk
+downloads: 2
+pricingModel: FREE
+xmlId: dev.roman.agent-profile-per-repo</description>
+      <pubDate>Tue, 15 Dec 2026 15:49:14 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37352-agent-profile-per-repo</guid>
+      <dc:date>2026-12-15T15:49:14Z</dc:date>
+    </item>
+    <item>
+      <title>Worktree AI Sessions - Fri Dec 11 16:12:19 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37270-worktree-ai-sessions</link>
+      <description>Your Worktree AI sessions and projects in a tool window. Worktree (formerly omnisession) is one session manager for all AI coding tools: Claude Code, other AI CLIs and...
+
+vendor: AI Worktree
+downloads: 2
+pricingModel: FREE
+xmlId: worktree.jetbrains</description>
+      <pubDate>Fri, 11 Dec 2026 16:12:19 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37270-worktree-ai-sessions</guid>
+      <dc:date>2026-12-11T16:12:19Z</dc:date>
+    </item>
+    <item>
+      <title>Gin Route Resolver - Mon Dec 14 03:38:34 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37333-gin-route-resolver</link>
+      <description>Lists every gin route in your Go project with the real path it is served at, including all router group prefixes — even when groups are passed through function...
+
+vendor: Ghostbb
+downloads: 1
+pricingModel: FREE
+xmlId: com.ghostbb.gin-route-resolver</description>
+      <pubDate>Mon, 14 Dec 2026 03:38:34 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37333-gin-route-resolver</guid>
+      <dc:date>2026-12-14T03:38:34Z</dc:date>
+    </item>
+    <item>
+      <title>Steerwise - Tue Dec 15 13:05:49 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37341-steerwise</link>
+      <description>The Steerwise coding agent in your JetBrains IDE: chat in a tool window, review proposed edits as diffs, and approve commands, all through the steerwise CLI. The...
+
+vendor: S3TechPulse
+downloads: 2
+pricingModel: FREE
+xmlId: s3techpulse.steerwise</description>
+      <pubDate>Tue, 15 Dec 2026 13:05:49 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37341-steerwise</guid>
+      <dc:date>2026-12-15T13:05:49Z</dc:date>
+    </item>
+    <item>
+      <title>Shande Switch - Sun Dec 13 14:43:26 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37314-shande-switch</link>
+      <description>Shande Switch is an all-in-one Multi-API Gateway, Project-Isolated Router, and DevTools-grade Token &amp;amp; Agent Session Inspector for Claude Code, Codex CLI, and...
+
+vendor: huanshan0909
 downloads: 4
-pricingModel: FREEMIUM
-xmlId: com.afkmesh.notebookreproguard</description>
-      <pubDate>Wed, 18 Nov 2026 11:58:08 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36251-notebook-repro-guard</guid>
-      <dc:date>2026-11-18T11:58:08Z</dc:date>
-    </item>
-    <item>
-      <title>Mutation Review Studio - Thu Nov 12 14:13:28 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36001-mutation-review-studio</link>
-      <description>Separate existing mutation debt from mutation evidence in changed Java code. Import local PIT 1.17.4 XML reports and inspect mutation operators, statuses and supplied...
-
-vendor: AFK Mesh
-downloads: 7
-pricingModel: FREEMIUM
-xmlId: com.afkmesh.mutationreview</description>
-      <pubDate>Thu, 12 Nov 2026 14:13:28 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36001-mutation-review-studio</guid>
-      <dc:date>2026-11-12T14:13:28Z</dc:date>
-    </item>
-    <item>
-      <title>ContractWatch - Fri Dec 04 13:53:08 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36824-contractwatch</link>
-      <description>Review an OpenAPI contract change alongside selected local JavaScript/TypeScript consumer repositories and usage locations. Compare two selected OpenAPI 3.0/3.1 YAML...
-
-vendor: AFK Mesh
-downloads: 6
-pricingModel: FREEMIUM
-xmlId: com.afkmesh.contractwatch</description>
-      <pubDate>Fri, 04 Dec 2026 13:53:08 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36824-contractwatch</guid>
-      <dc:date>2026-12-04T13:53:08Z</dc:date>
-    </item>
-    <item>
-      <title>Cormak AI Developer Studio - Thu Dec 03 10:57:37 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36734-cormak-ai-developer-studio</link>
-      <description>Create image, video and icon assets with Cormak from your IDE. Review the credit quote, follow generation jobs and import completed assets into your project...
-
-vendor: Cormak
-downloads: 10
 pricingModel: FREE
-xmlId: app.cormak.developerstudio</description>
-      <pubDate>Thu, 03 Dec 2026 10:57:37 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36734-cormak-ai-developer-studio</guid>
-      <dc:date>2026-12-03T10:57:37Z</dc:date>
+xmlId: com.shande.switch</description>
+      <pubDate>Sun, 13 Dec 2026 14:43:26 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37314-shande-switch</guid>
+      <dc:date>2026-12-13T14:43:26Z</dc:date>
     </item>
     <item>
-      <title>Scope Lens - Sun Dec 13 10:55:41 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37265-scope-lens</link>
-      <description>Know what a closing brace belongs to. Long blocks can push their opening if or loop statement far above the code you're reading. When you reach a closing brace, Scope...
+      <title>Panoptics - Fri Dec 11 16:38:20 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37274-panoptics</link>
+      <description>See every record of a data file, whatever its size or format. Panoptics opens a file in its own tab and shows all of it: real line numbers, exact search counts, and...
 
-vendor: Nobel
-downloads: 13
-pricingModel: FREEMIUM
-xmlId: com.scopelens.idea</description>
-      <pubDate>Sun, 13 Dec 2026 10:55:41 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37265-scope-lens</guid>
-      <dc:date>2026-12-13T10:55:41Z</dc:date>
-    </item>
-    <item>
-      <title>EventBus Navigation - Fri Dec 11 08:34:11 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37257-eventbus-navigation</link>
-      <description>Navigation for greenrobot EventBus in Java and Kotlin. Click the gutter icon next to EventBus.post() / postSticky() to jump to the @Subscribe methods receiving the...
-
-vendor: FlowFan
-downloads: 12
+vendor: Veryation
+downloads: 2
 pricingModel: FREE
-xmlId: com.github.flowfan.eventbus</description>
-      <pubDate>Fri, 11 Dec 2026 08:34:11 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37257-eventbus-navigation</guid>
-      <dc:date>2026-12-11T08:34:11Z</dc:date>
-    </item>
-    <item>
-      <title>ImeShift - Wed Dec 09 01:44:44 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37184-imeshift</link>
-      <description>The input method follows your caret. English while you write code, your own language in comments and commit messages. The caret color tells you which one is active...
-
-vendor: ImeShift
-downloads: 7
-pricingModel: FREE
-xmlId: dev.imeshift</description>
-      <pubDate>Wed, 09 Dec 2026 01:44:44 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37184-imeshift</guid>
-      <dc:date>2026-12-09T01:44:44Z</dc:date>
-    </item>
-    <item>
-      <title>Pack Commit Files - Thu Dec 10 02:51:21 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37221-pack-commit-files</link>
-      <description>Pack Commit Files Select one or more commits in the Git Log, right-click and choose "Pack Commit Files" (打包编译文件). The plugin collects all files touched by the selected...
-
-vendor: tianchao
-downloads: 9
-pricingModel: FREE
-xmlId: com.sysware.packcommit</description>
-      <pubDate>Thu, 10 Dec 2026 02:51:21 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37221-pack-commit-files</guid>
-      <dc:date>2026-12-10T02:51:21Z</dc:date>
-    </item>
-    <item>
-      <title>Multi Language - Sat Dec 12 01:15:28 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37152-multi-language</link>
-      <description>Multi Language brings lightweight Go and PHP language support to JetBrains IDEs that do not ship it (the free/unified IntelliJ IDEA, PyCharm, WebStorm, PhpStorm...
-
-vendor: Multi Language
-downloads: 27
-pricingModel: FREE
-xmlId: io.github.black1552.multilanguage</description>
-      <pubDate>Sat, 12 Dec 2026 01:15:28 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37152-multi-language</guid>
-      <dc:date>2026-12-12T01:15:28Z</dc:date>
-    </item>
-    <item>
-      <title>Change Tree Stats - Mon Dec 14 17:29:40 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37198-change-tree-stats</link>
-      <description>See added and deleted lines at a glance. Change Tree Stats shows line counts next to files and folders in your IDE. Spot the largest changes and decide where to start...
-
-vendor: alyldas
-downloads: 11
-pricingModel: FREE
-xmlId: dev.changetreestats</description>
-      <pubDate>Mon, 14 Dec 2026 17:29:40 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37198-change-tree-stats</guid>
-      <dc:date>2026-12-14T17:29:40Z</dc:date>
-    </item>
-    <item>
-      <title>Java Native Navigator - Wed Dec 09 01:46:45 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37185-java-native-navigator</link>
-      <description>Java Native Navigator links Java native and Kotlin external declarations to matching JNI exports in C/C++ source and header files. Use gutter icons or Go to...
-
-vendor: Brice Dutheil
-downloads: 10
-pricingModel: FREE
-xmlId: io.github.bric3.java-native-navigator</description>
-      <pubDate>Wed, 09 Dec 2026 01:46:45 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37185-java-native-navigator</guid>
-      <dc:date>2026-12-09T01:46:45Z</dc:date>
-    </item>
-    <item>
-      <title>Chinese (Traditional) Language Pack / 繁體中文語言包 - Wed Dec 09 20:26:27 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/18365-chinese-traditional-language-pack-----</link>
-      <description>README.md Jetbrains IntelliJ Chinese (Traditional) Language Pack / 繁體中文語言包 The Chinese Language Pack localizes the UI of IntelliJ IDEA, AppCode, CLion, DataGrip...
-
-vendor: bluelovers ka
-downloads: 617
-pricingModel: FREE
-xmlId: com.intellij.zh-tw</description>
-      <pubDate>Wed, 09 Dec 2026 20:26:27 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/18365-chinese-traditional-language-pack-----</guid>
-      <dc:date>2026-12-09T20:26:27Z</dc:date>
-    </item>
-    <item>
-      <title>Hasbati Hijri Date - Wed Dec 09 11:43:09 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37199-hasbati-hijri-date</link>
-      <description>Work with Hijri dates without leaving your JetBrains IDE: see today's Umm al-Qura date at a glance and turn any Gregorian date into Hijri with Alt+Enter. Saudi...
-
-vendor: Hasbati
-downloads: 9
-pricingModel: FREE
-xmlId: com.hasbati.hijri-date</description>
-      <pubDate>Wed, 09 Dec 2026 11:43:09 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37199-hasbati-hijri-date</guid>
-      <dc:date>2026-12-09T11:43:09Z</dc:date>
-    </item>
-    <item>
-      <title>Ayah Wa Waqfa - Fri Dec 11 11:32:22 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37261-ayah-wa-waqfa</link>
-      <description>Quran verse reminders with short Egyptian Arabic reflections. آية عشوائية من القرآن ووقفة قصيرة بالمصري، من جوّه Android Studio. اضغط «رجّعلي الآية دي بكرة» عشان ترجع...
-
-vendor: AhmedHussein22
-downloads: 10
-pricingModel: FREE
-xmlId: dev.ayahwaqfa.androidstudio</description>
-      <pubDate>Fri, 11 Dec 2026 11:32:22 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37261-ayah-wa-waqfa</guid>
-      <dc:date>2026-12-11T11:32:22Z</dc:date>
-    </item>
-    <item>
-      <title>IntraPilot - Mon Dec 14 19:25:38 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37238-intrapilot</link>
-      <description>IntraPilot is a free, open-source coding assistant for IntelliJ IDEA. It uses an OpenAI-compatible Chat Completions server hosted and approved by your organization...
-
-vendor: GTRows
-downloads: 25
-pricingModel: FREE
-xmlId: io.github.gtrows.intrapilot</description>
-      <pubDate>Mon, 14 Dec 2026 19:25:38 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37238-intrapilot</guid>
-      <dc:date>2026-12-14T19:25:38Z</dc:date>
-    </item>
-    <item>
-      <title>OpenCV Colors - Thu Dec 10 07:20:21 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37230-opencv-colors</link>
-      <description>Preview and edit literal OpenCV colors and HSV thresholds in C and C++.
-
-vendor: opencv colors
-downloads: 6
-pricingModel: FREE
-xmlId: opencv.colors</description>
-      <pubDate>Thu, 10 Dec 2026 07:20:21 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37230-opencv-colors</guid>
-      <dc:date>2026-12-10T07:20:21Z</dc:date>
+xmlId: com.veryation.panoptics</description>
+      <pubDate>Fri, 11 Dec 2026 16:38:20 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37274-panoptics</guid>
+      <dc:date>2026-12-11T16:38:20Z</dc:date>
     </item>
   </channel>
 </rss>
