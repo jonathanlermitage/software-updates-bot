@@ -6,7 +6,189 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
-      <title>Unified Logcat Flow - Thu Dec 17 08:27:46 UTC 2026</title>
+      <title>Context Upload Budget - Mon Dec 14 19:50:29 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37356-context-upload-budget</link>
+      <description>Compare two Docker ignore files against one local inventory, identify changed logical file bytes and their deciding rules, and check per-folder budgets.
+
+vendor: AFK Mesh
+downloads: 2
+pricingModel: PAID
+xmlId: com.afkmesh.contextuploadbudget</description>
+      <pubDate>Mon, 14 Dec 2026 19:50:29 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37356-context-upload-budget</guid>
+      <dc:date>2026-12-14T19:50:29Z</dc:date>
+    </item>
+    <item>
+      <title>BurnValve - Cloud FinOps, AI Spend Gate &amp; MCP - Thu Dec 17 17:11:09 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37459-burnvalve--cloud-finops-ai-spend-gate--mcp</link>
+      <description>BurnValve is a 100% local-first Cloud FinOps &amp;amp; AI/LLM Spend-Leak Pre-Commit Gate and zero-port stdio Agent MCP server for JetBrains IDEs. Catch runaway AI token...
+
+vendor: Past Light
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: com.pastlight.burnvalve</description>
+      <pubDate>Thu, 17 Dec 2026 17:11:09 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37459-burnvalve--cloud-finops-ai-spend-gate--mcp</guid>
+      <dc:date>2026-12-17T17:11:09Z</dc:date>
+    </item>
+    <item>
+      <title>DiffVise - AI Patch Audit, Supply-Chain Gate &amp; MCP - Thu Dec 17 16:33:51 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37455-diffvise--ai-patch-audit-supply-chain-gate--mcp</link>
+      <description>DiffVise is a 100% local &amp;amp; offline pre-commit AI-patch and supply-chain security gate for every JetBrains IDE (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider...
+
+vendor: Past Light
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: com.pastlight.diffvise</description>
+      <pubDate>Thu, 17 Dec 2026 16:33:51 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37455-diffvise--ai-patch-audit-supply-chain-gate--mcp</guid>
+      <dc:date>2026-12-17T16:33:51Z</dc:date>
+    </item>
+    <item>
+      <title>SchemaBrace - Zero-Downtime Migration, Lock Gate &amp; MCP - Thu Dec 17 16:56:23 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37458-schemabrace--zero-downtime-migration-lock-gate--mcp</link>
+      <description>SchemaBrace is a 100% local &amp;amp; offline zero-downtime SQL migration safety gate, table-lock analyzer, Expand-Contract rewrite planner, and zero-port Agent MCP server...
+
+vendor: Past Light
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: com.pastlight.schemabrace</description>
+      <pubDate>Thu, 17 Dec 2026 16:56:23 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37458-schemabrace--zero-downtime-migration-lock-gate--mcp</guid>
+      <dc:date>2026-12-17T16:56:23Z</dc:date>
+    </item>
+    <item>
+      <title>wikiros - Thu Dec 17 14:28:41 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37451-wikiros</link>
+      <description>Catkin (ROS 1) workspaces in CLion. Open a repository, and all its packages load, build, run and debug through catkin build. You do not need a top-level...
+
+vendor: wikipop
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.wikipop.wikiros</description>
+      <pubDate>Thu, 17 Dec 2026 14:28:41 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37451-wikiros</guid>
+      <dc:date>2026-12-17T14:28:41Z</dc:date>
+    </item>
+    <item>
+      <title>SaC (Single Assignment C) Language Support - Thu Dec 17 13:33:58 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37448-sac-single-assignment-c-language-support</link>
+      <description>Language support for SaC (Single Assignment C) in CLion and other JetBrains IDEs. Features Syntax highlighting, structure view, brackets, comments and snippets (Live...
+
+vendor: SacBase
+downloads: 0
+pricingModel: FREE
+xmlId: org.sacbase.sac</description>
+      <pubDate>Thu, 17 Dec 2026 13:33:58 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37448-sac-single-assignment-c-language-support</guid>
+      <dc:date>2026-12-17T13:33:58Z</dc:date>
+    </item>
+    <item>
+      <title>Sendero - REST &amp; API Client - Thu Dec 17 14:41:40 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37449-sendero--rest--api-client</link>
+      <description>A graphical HTTP client inside the IDE, in the style of Postman or Bruno. Save requests in a tree, send them with one click and read the response next to your code. No...
+
+vendor: Zangles
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.zangles.sendero</description>
+      <pubDate>Thu, 17 Dec 2026 14:41:40 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37449-sendero--rest--api-client</guid>
+      <dc:date>2026-12-17T14:41:40Z</dc:date>
+    </item>
+    <item>
+      <title>JwtPeek - Offline JWT Decoder &amp; Verifier - Thu Dec 17 11:53:41 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37445-jwtpeek--offline-jwt-decoder--verifier</link>
+      <description>Decode and verify JWT tokens 100% offline inside IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, and Rider. Stop pasting production bearer tokens into random...
+
+vendor: Ahmet Guldas
+downloads: 0
+pricingModel: FREE
+xmlId: com.ahguldas.jwtpeek</description>
+      <pubDate>Thu, 17 Dec 2026 11:53:41 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37445-jwtpeek--offline-jwt-decoder--verifier</guid>
+      <dc:date>2026-12-17T11:53:41Z</dc:date>
+    </item>
+    <item>
+      <title>DanielVerse E-commerce Tools - Thu Dec 17 11:38:06 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37444-danielverse-e-commerce-tools</link>
+      <description>Four offline e-commerce calculators in one tool window, for developers who also sell online and want the numbers next to their code - no spreadsheet, no account, no...
+
+vendor: Chenghan Yang
+downloads: 0
+pricingModel: FREE
+xmlId: com.danielverse.ecommerce-tools</description>
+      <pubDate>Thu, 17 Dec 2026 11:38:06 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37444-danielverse-e-commerce-tools</guid>
+      <dc:date>2026-12-17T11:38:06Z</dc:date>
+    </item>
+    <item>
+      <title>CronLens - Cron Schedule Explainer &amp; Next Runs - Thu Dec 17 11:55:53 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37446-cronlens--cron-schedule-explainer--next-runs</link>
+      <description>Decode any 5-field POSIX cron expression and preview exact upcoming UTC run times offline inside IntelliJ IDEA, PyCharm, WebStorm, GoLand, and Rider. Works with GitHub...
+
+vendor: Ahmet Guldas
+downloads: 0
+pricingModel: FREE
+xmlId: com.ahguldas.cronlens</description>
+      <pubDate>Thu, 17 Dec 2026 11:55:53 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37446-cronlens--cron-schedule-explainer--next-runs</guid>
+      <dc:date>2026-12-17T11:55:53Z</dc:date>
+    </item>
+    <item>
+      <title>CycleCut - Architecture Guard, Cut Planner &amp; MCP - Sat Dec 12 00:36:12 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37284-cyclecut--architecture-guard-cut-planner--mcp</link>
+      <description>100% local &amp;amp; offline architecture control plane for Java &amp;amp; Kotlin teams and AI coding agents (Claude Code, Codex, Cursor, Junie). Powered by Java PSI...
+
+vendor: Past Light
+downloads: 1
+pricingModel: FREEMIUM
+xmlId: com.pastlight.cyclecut</description>
+      <pubDate>Sat, 12 Dec 2026 00:36:12 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37284-cyclecut--architecture-guard-cut-planner--mcp</guid>
+      <dc:date>2026-12-12T00:36:12Z</dc:date>
+    </item>
+    <item>
+      <title>LogSieve - Large Log, Error Triage &amp; MCP - Sat Dec 12 00:43:14 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37223-logsieve--large-log-error-triage--mcp</link>
+      <description>LogSieve is a cross-IDE, lock-free streaming analyzer for massive 100MB–2GB .log, .jsonl, .ndjson, and .log.gz files across JCEF-enabled IntelliJ Platform 2025.1...
+
+vendor: Past Light
+downloads: 4
+pricingModel: FREEMIUM
+xmlId: com.pastlight.logsieve</description>
+      <pubDate>Sat, 12 Dec 2026 00:43:14 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37223-logsieve--large-log-error-triage--mcp</guid>
+      <dc:date>2026-12-12T00:43:14Z</dc:date>
+    </item>
+    <item>
+      <title>Jar Text Search - Thu Dec 17 03:29:28 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37432-jar-text-search</link>
+      <description>Search string literals inside decompiled .class bytecode and resource files across all project dependency JARs directly from IntelliJ IDEA's Search Everywhere popup...
+
+vendor: zhzhlit
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.zhzhlit.jartextsearch</description>
+      <pubDate>Thu, 17 Dec 2026 03:29:28 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37432-jar-text-search</guid>
+      <dc:date>2026-12-17T03:29:28Z</dc:date>
+    </item>
+    <item>
+      <title>OpenInTerminal - Thu Dec 17 07:16:43 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37438-openinterminal</link>
+      <description>Right-click any file or folder in the project tree or editor to open a new cmd or PowerShell window in that location and start a terminal AI agent such as Kiro CLI...
+
+vendor: yszln
+downloads: 0
+pricingModel: FREE
+xmlId: com.yszln.OpenInTerminal.OpenInTerminal</description>
+      <pubDate>Thu, 17 Dec 2026 07:16:43 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37438-openinterminal</guid>
+      <dc:date>2026-12-17T07:16:43Z</dc:date>
+    </item>
+    <item>
+      <title>Unified Logcat Flow - Thu Dec 17 12:17:03 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37439-unified-logcat-flow</link>
       <description>A unified multi-application Logcat viewer with HTTP request inspection and JSON formatting.
 
@@ -14,9 +196,9 @@ vendor: Unified Logcat Flow
 downloads: 0
 pricingModel: FREE
 xmlId: com.omar20alaa.unifiedlogcatflow</description>
-      <pubDate>Thu, 17 Dec 2026 08:27:46 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 12:17:03 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37439-unified-logcat-flow</guid>
-      <dc:date>2026-12-17T08:27:46Z</dc:date>
+      <dc:date>2026-12-17T12:17:03Z</dc:date>
     </item>
     <item>
       <title>SDC Files - Thu Dec 17 06:40:29 UTC 2026</title>
@@ -58,7 +240,7 @@ xmlId: com.meriadol.envguard</description>
       <dc:date>2026-12-17T06:25:45Z</dc:date>
     </item>
     <item>
-      <title>Agent Traces for LangGraph - Thu Dec 17 08:47:18 UTC 2026</title>
+      <title>Agent Traces for LangGraph - Thu Dec 17 16:35:24 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37441-agent-traces-for-langgraph</link>
       <description>Debug LangGraph and LangChain agents inside the IDE: see the graph nodes, model calls and tool calls of each run, with inputs, outputs, tokens and time. Click Run with...
 
@@ -66,9 +248,9 @@ vendor: GRAMSHIFT
 downloads: 0
 pricingModel: PAID
 xmlId: com.gramshift.agenttraces</description>
-      <pubDate>Thu, 17 Dec 2026 08:47:18 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 16:35:24 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37441-agent-traces-for-langgraph</guid>
-      <dc:date>2026-12-17T08:47:18Z</dc:date>
+      <dc:date>2026-12-17T16:35:24Z</dc:date>
     </item>
     <item>
       <title>CurlCraft - Spring to cURL &amp; HTTP Generator - Thu Dec 17 05:23:27 UTC 2026</title>
@@ -82,188 +264,6 @@ xmlId: com.curlcraft.plugin</description>
       <pubDate>Thu, 17 Dec 2026 05:23:27 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37434-curlcraft--spring-to-curl--http-generator</guid>
       <dc:date>2026-12-17T05:23:27Z</dc:date>
-    </item>
-    <item>
-      <title>ArkSec Scanner - Thu Dec 17 09:19:02 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37442-arksec-scanner</link>
-      <description>ArkSec Scanner is a static security analysis plugin for OpenHarmony / HarmonyOS ArkTS applications in DevEco Studio and IntelliJ-based IDEs. Privacy Data Leak...
-
-vendor: BUAA SMAT
-downloads: 0
-pricingModel: FREE
-xmlId: cn.edu.buaa.arksec.scanner</description>
-      <pubDate>Thu, 17 Dec 2026 09:19:02 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37442-arksec-scanner</guid>
-      <dc:date>2026-12-17T09:19:02Z</dc:date>
-    </item>
-    <item>
-      <title>CodeWalk Reader - Thu Dec 17 08:43:03 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37440-codewalk-reader</link>
-      <description>CodeWalk is an interactive codebase walkthrough player. It reads walk files from your repository (.codewalk/*.codewalk.json) and guides you through the code step by...
-
-vendor: Properwork Studio
-downloads: 0
-pricingModel: FREE
-xmlId: com.properworkstudio.codewalk</description>
-      <pubDate>Thu, 17 Dec 2026 08:43:03 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37440-codewalk-reader</guid>
-      <dc:date>2026-12-17T08:43:03Z</dc:date>
-    </item>
-    <item>
-      <title>Shardview - Thu Dec 17 09:57:46 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37430-shardview</link>
-      <description>Browse and query Elasticsearch and OpenSearch without leaving the IDE, and let the AI agent you work with look at the same data, read-only. In the tool window Every...
-
-vendor: Kerion
-downloads: 0
-pricingModel: FREE
-xmlId: dev.kerion.shardview</description>
-      <pubDate>Thu, 17 Dec 2026 09:57:46 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37430-shardview</guid>
-      <dc:date>2026-12-17T09:57:46Z</dc:date>
-    </item>
-    <item>
-      <title>Bongo MacBridge - Mon Dec 14 05:11:54 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37334-bongo-macbridge</link>
-      <description>Build and run the iOS app of your Kotlin Multiplatform or Flutter project from Windows — on your Mac. Building for iOS needs Xcode, and Xcode needs a Mac. Bongo...
-
-vendor: Bongo Academy
-downloads: 1
-pricingModel: FREE
-xmlId: com.bongoacademy.macbridge</description>
-      <pubDate>Mon, 14 Dec 2026 05:11:54 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37334-bongo-macbridge</guid>
-      <dc:date>2026-12-14T05:11:54Z</dc:date>
-    </item>
-    <item>
-      <title>UE Toolkit - Wed Dec 16 07:30:59 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37376-ue-toolkit</link>
-      <description>Track Unreal Engine C++ build progress in Rider, even when warnings flood the log. How much longer will this build take? You change a shared header, start a rebuild...
-
-vendor: AR_Kermit
-downloads: 2
-pricingModel: FREE
-xmlId: com.arkermit.uetoolkit</description>
-      <pubDate>Wed, 16 Dec 2026 07:30:59 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37376-ue-toolkit</guid>
-      <dc:date>2026-12-16T07:30:59Z</dc:date>
-    </item>
-    <item>
-      <title>Debug Snapshots: Variables as JSON - Wed Dec 16 20:27:31 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37427-debug-snapshots-variables-as-json</link>
-      <description>Right-click any variable in the debugger and copy it as JSON, save it as a snapshot that stays after the session ends, or compare two snapshots to see what changed...
-
-vendor: Sonneblom Studio
-downloads: 3
-pricingModel: FREEMIUM
-xmlId: studio.sonneblom.debugsnapshots</description>
-      <pubDate>Wed, 16 Dec 2026 20:27:31 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37427-debug-snapshots-variables-as-json</guid>
-      <dc:date>2026-12-16T20:27:31Z</dc:date>
-    </item>
-    <item>
-      <title>Terminal Tab Color - Wed Dec 16 20:38:27 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37428-terminal-tab-color</link>
-      <description>Color your terminal tabs, so you can tell them apart at a glance. Pick a color by hand: right-click a terminal tab and choose Set Terminal Tab Color…. Choose one of...
-
-vendor: rasmusp
-downloads: 5
-pricingModel: FREE
-xmlId: com.rasmusp.terminal-tab-color</description>
-      <pubDate>Wed, 16 Dec 2026 20:38:27 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37428-terminal-tab-color</guid>
-      <dc:date>2026-12-16T20:38:27Z</dc:date>
-    </item>
-    <item>
-      <title>MsgPack Explorer (LsMsgPack) - Thu Dec 03 22:40:03 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/36633-msgpack-explorer-lsmsgpack-</link>
-      <description>Explore MsgPack data in the IDE: the bytes of variables of the program you are debugging, .msgpack files, any other file, the clipboard and selected text. View as...
-
-vendor: Louis Somers
-downloads: 5
-pricingModel: FREE
-xmlId: com.github.mlsomers.lsmsgpack-explorer</description>
-      <pubDate>Thu, 03 Dec 2026 22:40:03 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/36633-msgpack-explorer-lsmsgpack-</guid>
-      <dc:date>2026-12-03T22:40:03Z</dc:date>
-    </item>
-    <item>
-      <title>History Vault: Local History That Survives - Wed Dec 16 19:39:23 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37426-history-vault-local-history-that-survives</link>
-      <description>Your own local history, kept outside the IDE's caches, so it survives IDE upgrades, "Invalidate Caches" and reinstalls. History Vault saves a copy of every text file...
-
-vendor: Sonneblom Studio
-downloads: 2
-pricingModel: FREEMIUM
-xmlId: studio.sonneblom.historyvault</description>
-      <pubDate>Wed, 16 Dec 2026 19:39:23 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37426-history-vault-local-history-that-survives</guid>
-      <dc:date>2026-12-16T19:39:23Z</dc:date>
-    </item>
-    <item>
-      <title>DanielVerse Creator Template Packs - Thu Dec 17 00:05:26 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37285-danielverse-creator-template-packs</link>
-      <description>58 animated cards, hooks, charts and timelines for creators, teachers and faceless channels, right inside your IDE. Search and filter by pack, preview the fields, edit...
-
-vendor: Chenghan Yang
-downloads: 2
-pricingModel: FREE
-xmlId: com.danielverse.creator-template-packs</description>
-      <pubDate>Thu, 17 Dec 2026 00:05:26 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37285-danielverse-creator-template-packs</guid>
-      <dc:date>2026-12-17T00:05:26Z</dc:date>
-    </item>
-    <item>
-      <title>Problem Sweep: Errors in Every File - Wed Dec 16 13:07:31 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37410-problem-sweep-errors-in-every-file</link>
-      <description>One list of every error and warning in the files you changed, or in a whole folder or project, without opening the files. Problem Sweep runs the IDE's own highlighting...
-
-vendor: Sonneblom Studio
-downloads: 1
-pricingModel: FREEMIUM
-xmlId: studio.sonneblom.problemsweep</description>
-      <pubDate>Wed, 16 Dec 2026 13:07:31 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37410-problem-sweep-errors-in-every-file</guid>
-      <dc:date>2026-12-16T13:07:31Z</dc:date>
-    </item>
-    <item>
-      <title>EnvGuard - .env Secret Masker &amp; Leak Shield - Wed Dec 16 18:44:21 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37425-envguard--env-secret-masker--leak-shield</link>
-      <description>Never leak an API key on Zoom, Google Meet, Slack huddles, or screenshots again. EnvGuard visually masks .env secret values inside IntelliJ IDEA, PyCharm, WebStorm...
-
-vendor: Ahmet Guldas
-downloads: 7
-pricingModel: FREE
-xmlId: com.ahguldas.envguard</description>
-      <pubDate>Wed, 16 Dec 2026 18:44:21 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37425-envguard--env-secret-masker--leak-shield</guid>
-      <dc:date>2026-12-16T18:44:21Z</dc:date>
-    </item>
-    <item>
-      <title>HandlerJump - CQRS &amp; Message Bus Navigator - Wed Dec 16 15:35:38 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37418-handlerjump--cqrs--message-bus-navigator</link>
-      <description>Instant navigation in .NET CQRS and message-driven codebases. Press Alt+Enter (or right-click) on any Send / Publish / InvokeAsync dispatch call to jump directly to...
-
-vendor: Serhii Lukashov
-downloads: 3
-pricingModel: FREE
-xmlId: io.github.slukashov.handlerjump</description>
-      <pubDate>Wed, 16 Dec 2026 15:35:38 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37418-handlerjump--cqrs--message-bus-navigator</guid>
-      <dc:date>2026-12-16T15:35:38Z</dc:date>
-    </item>
-    <item>
-      <title>Projections - Thu Dec 17 02:03:32 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37417-projections</link>
-      <description>Compare the structure of two Git revisions inside IntelliJ IDEA. See Java package relationships, direct Maven dependencies, and other supported projections as...
-
-vendor: Toby Jow
-downloads: 2
-pricingModel: FREE
-xmlId: com.tobyjow.idea.plugin.projections</description>
-      <pubDate>Thu, 17 Dec 2026 02:03:32 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37417-projections</guid>
-      <dc:date>2026-12-17T02:03:32Z</dc:date>
     </item>
   </channel>
 </rss>

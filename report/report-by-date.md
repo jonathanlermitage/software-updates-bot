@@ -1,10 +1,10 @@
 |Software|Version|Website|Check date|
 |---|---|---|---|
+|![logo](../media/logo/nodejs.png) NodeJS LTS|26.15.1|[nodejs.org](https://nodejs.org)|Thu Dec 17 18:25:08 UTC 2026|
+|![logo](../media/logo/nodejs.png) NodeJS Current|27.0.0-alpha.0.4.0|[nodejs.org](https://nodejs.org)|Thu Dec 17 18:25:08 UTC 2026|
 |![logo](../media/logo/castcodeurs.png) Les Cast Codeurs (French podcast)|LCC 346 - Un lapin râle contre Rust|[lescastcodeurs.com](https://lescastcodeurs.com)|Tue Dec 15 17:28:27 UTC 2026|
 |![logo](../media/logo/gradle.png) Gradle|9.9.4|[gradle.org](https://gradle.org/releases)|Fri Dec 11 09:54:25 UTC 2026|
 |![logo](../media/logo/ijeap.png) IntelliJ IDEA EAP|2026.3.2 (263.9005.22) ~ 2026-12-10|[www.jetbrains.com](https://www.jetbrains.com/idea/nextversion/)|Thu Dec 10 19:00:56 UTC 2026|
-|![logo](../media/logo/nodejs.png) NodeJS Current|27.0.0-alpha.0.3.0|[nodejs.org](https://nodejs.org)|Thu Dec 10 01:54:29 UTC 2026|
-|![logo](../media/logo/nodejs.png) NodeJS LTS|26.15.0|[nodejs.org](https://nodejs.org)|Thu Dec 10 01:54:29 UTC 2026|
 |![logo](../media/logo/python.png) Python 3 windows| 3.15.3|[www.python.org](https://www.python.org/downloads/windows/)|Tue Dec 08 22:44:46 UTC 2026|
 |![logo](../media/logo/python.png) Python 3 mac| 3.15.3|[www.python.org](https://www.python.org/downloads/mac-osx/)|Tue Dec 08 22:44:45 UTC 2026|
 |![logo](../media/logo/go.png) Go|go1.27.5|[golang.org](https://golang.org/dl/)|Tue Dec 08 22:44:33 UTC 2026|
