@@ -6,7 +6,98 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
-      <title>DanielVerse Creator Template Packs - Sat Dec 12 05:43:55 UTC 2026</title>
+      <title>Shardview - Wed Dec 16 23:32:14 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37430-shardview</link>
+      <description>Browse and query Elasticsearch and OpenSearch without leaving the IDE, and let the AI agent you work with look at the same data, read-only. In the tool window Every...
+
+vendor: Kerion
+downloads: 0
+pricingModel: FREE
+xmlId: dev.kerion.shardview</description>
+      <pubDate>Wed, 16 Dec 2026 23:32:14 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37430-shardview</guid>
+      <dc:date>2026-12-16T23:32:14Z</dc:date>
+    </item>
+    <item>
+      <title>Bongo MacBridge - Mon Dec 14 05:11:54 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37334-bongo-macbridge</link>
+      <description>Build and run the iOS app of your Kotlin Multiplatform or Flutter project from Windows — on your Mac. Building for iOS needs Xcode, and Xcode needs a Mac. Bongo...
+
+vendor: Bongo Academy
+downloads: 1
+pricingModel: FREE
+xmlId: com.bongoacademy.macbridge</description>
+      <pubDate>Mon, 14 Dec 2026 05:11:54 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37334-bongo-macbridge</guid>
+      <dc:date>2026-12-14T05:11:54Z</dc:date>
+    </item>
+    <item>
+      <title>UE Toolkit - Wed Dec 16 07:30:59 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37376-ue-toolkit</link>
+      <description>Track Unreal Engine C++ build progress in Rider, even when warnings flood the log. How much longer will this build take? You change a shared header, start a rebuild...
+
+vendor: AR_Kermit
+downloads: 1
+pricingModel: FREE
+xmlId: com.arkermit.uetoolkit</description>
+      <pubDate>Wed, 16 Dec 2026 07:30:59 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37376-ue-toolkit</guid>
+      <dc:date>2026-12-16T07:30:59Z</dc:date>
+    </item>
+    <item>
+      <title>Debug Snapshots: Variables as JSON - Wed Dec 16 20:27:31 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37427-debug-snapshots-variables-as-json</link>
+      <description>Right-click any variable in the debugger and copy it as JSON, save it as a snapshot that stays after the session ends, or compare two snapshots to see what changed...
+
+vendor: Sonneblom Studio
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: studio.sonneblom.debugsnapshots</description>
+      <pubDate>Wed, 16 Dec 2026 20:27:31 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37427-debug-snapshots-variables-as-json</guid>
+      <dc:date>2026-12-16T20:27:31Z</dc:date>
+    </item>
+    <item>
+      <title>Terminal Tab Color - Wed Dec 16 20:38:27 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37428-terminal-tab-color</link>
+      <description>Color your terminal tabs, so you can tell them apart at a glance. Pick a color by hand: right-click a terminal tab and choose Set Terminal Tab Color…. Choose one of...
+
+vendor: rasmusp
+downloads: 0
+pricingModel: FREE
+xmlId: com.rasmusp.terminal-tab-color</description>
+      <pubDate>Wed, 16 Dec 2026 20:38:27 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37428-terminal-tab-color</guid>
+      <dc:date>2026-12-16T20:38:27Z</dc:date>
+    </item>
+    <item>
+      <title>MsgPack Explorer (LsMsgPack) - Thu Dec 03 22:40:03 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36633-msgpack-explorer-lsmsgpack-</link>
+      <description>Explore MsgPack data in the IDE: the bytes of variables of the program you are debugging, .msgpack files, any other file, the clipboard and selected text. View as...
+
+vendor: Louis Somers
+downloads: 5
+pricingModel: FREE
+xmlId: com.github.mlsomers.lsmsgpack-explorer</description>
+      <pubDate>Thu, 03 Dec 2026 22:40:03 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36633-msgpack-explorer-lsmsgpack-</guid>
+      <dc:date>2026-12-03T22:40:03Z</dc:date>
+    </item>
+    <item>
+      <title>History Vault: Local History That Survives - Wed Dec 16 19:39:23 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37426-history-vault-local-history-that-survives</link>
+      <description>Your own local history, kept outside the IDE's caches, so it survives IDE upgrades, "Invalidate Caches" and reinstalls. History Vault saves a copy of every text file...
+
+vendor: Sonneblom Studio
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: studio.sonneblom.historyvault</description>
+      <pubDate>Wed, 16 Dec 2026 19:39:23 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37426-history-vault-local-history-that-survives</guid>
+      <dc:date>2026-12-16T19:39:23Z</dc:date>
+    </item>
+    <item>
+      <title>DanielVerse Creator Template Packs - Thu Dec 17 00:05:26 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37285-danielverse-creator-template-packs</link>
       <description>58 animated cards, hooks, charts and timelines for creators, teachers and faceless channels, right inside your IDE. Search and filter by pack, preview the fields, edit...
 
@@ -14,9 +105,9 @@ vendor: Chenghan Yang
 downloads: 1
 pricingModel: FREE
 xmlId: com.danielverse.creator-template-packs</description>
-      <pubDate>Sat, 12 Dec 2026 05:43:55 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:05:26 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37285-danielverse-creator-template-packs</guid>
-      <dc:date>2026-12-12T05:43:55Z</dc:date>
+      <dc:date>2026-12-17T00:05:26Z</dc:date>
     </item>
     <item>
       <title>Problem Sweep: Errors in Every File - Wed Dec 16 13:07:31 UTC 2026</title>
@@ -58,7 +149,7 @@ xmlId: io.github.slukashov.handlerjump</description>
       <dc:date>2026-12-16T15:35:38Z</dc:date>
     </item>
     <item>
-      <title>Projections - Wed Dec 16 15:10:59 UTC 2026</title>
+      <title>Projections - Thu Dec 17 02:03:32 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37417-projections</link>
       <description>Compare the structure of two Git revisions inside IntelliJ IDEA. See Java package relationships, direct Maven dependencies, and other supported projections as...
 
@@ -66,9 +157,9 @@ vendor: Toby Jow
 downloads: 0
 pricingModel: FREE
 xmlId: com.tobyjow.idea.plugin.projections</description>
-      <pubDate>Wed, 16 Dec 2026 15:10:59 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 02:03:32 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37417-projections</guid>
-      <dc:date>2026-12-16T15:10:59Z</dc:date>
+      <dc:date>2026-12-17T02:03:32Z</dc:date>
     </item>
     <item>
       <title>OpenCode Chat - Wed Dec 16 13:00:30 UTC 2026</title>
@@ -162,7 +253,7 @@ xmlId: com.envlineup</description>
       <dc:date>2026-12-16T13:28:14Z</dc:date>
     </item>
     <item>
-      <title>CC Agents Seats for Air - Wed Dec 16 13:02:54 UTC 2026</title>
+      <title>CC Agents Seats for Air - Thu Dec 17 01:08:07 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37394-cc-agents-seats-for-air</link>
       <description>CC Agents Seats for Air lets you chat with Claude Code from the JetBrains Air chat, using your own Claude account(s), with one agent per account so personal and work...
 
@@ -170,100 +261,9 @@ vendor: KSFREITAS Software
 downloads: 0
 pricingModel: FREE
 xmlId: br.com.ksfreitas.ccagentsseatsforair</description>
-      <pubDate>Wed, 16 Dec 2026 13:02:54 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 01:08:07 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37394-cc-agents-seats-for-air</guid>
-      <dc:date>2026-12-16T13:02:54Z</dc:date>
-    </item>
-    <item>
-      <title>Git Wizard - Wed Dec 16 15:57:30 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37419-git-wizard</link>
-      <description>Free, fast git helpers for WebStorm and IntelliJ IDEA. Inline blame next to the caret Hover the blame text: author, date, summary, commit link, PR link Branch status...
-
-vendor: Hussein AbdElaziz
-downloads: 0
-pricingModel: FREE
-xmlId: com.gitwizard.git-wizard</description>
-      <pubDate>Wed, 16 Dec 2026 15:57:30 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37419-git-wizard</guid>
-      <dc:date>2026-12-16T15:57:30Z</dc:date>
-    </item>
-    <item>
-      <title>Job Monitor for Apache Flink - Wed Dec 16 17:44:14 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37424-job-monitor-for-apache-flink</link>
-      <description>Watch your Apache Flink jobs inside IntelliJ IDEA and other JetBrains IDEs: operator busy time, backpressure and records as Flink reports them, checkpoints...
-
-vendor: GRAMSHIFT
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: com.gramshift.flinkjobs</description>
-      <pubDate>Wed, 16 Dec 2026 17:44:14 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37424-job-monitor-for-apache-flink</guid>
-      <dc:date>2026-12-16T17:44:14Z</dc:date>
-    </item>
-    <item>
-      <title>IconWire - Wed Dec 16 14:22:54 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37413-iconwire</link>
-      <description>Search 4,000+ Material Symbols and insert them into Jetpack Compose or Compose Multiplatform directly from your Kotlin editor. Open Tools → IconWire → Open Material...
-
-vendor: Bernardo Ferrari
-downloads: 0
-pricingModel: FREE
-xmlId: com.bernaferrari.iconwire</description>
-      <pubDate>Wed, 16 Dec 2026 14:22:54 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37413-iconwire</guid>
-      <dc:date>2026-12-16T14:22:54Z</dc:date>
-    </item>
-    <item>
-      <title>CFootprint - Wed Dec 16 14:55:30 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37416-cfootprint</link>
-      <description>Track your Codeforces progress in any JetBrains IDE. A matrix view of contests and problems with status colors, filters, and one-click navigation.
-
-vendor: Azathorpe
-downloads: 0
-pricingModel: FREE
-xmlId: com.azathorpe.CFootprint</description>
-      <pubDate>Wed, 16 Dec 2026 14:55:30 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37416-cfootprint</guid>
-      <dc:date>2026-12-16T14:55:30Z</dc:date>
-    </item>
-    <item>
-      <title>Code Tour Studio - Wed Dec 16 15:14:50 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37415-code-tour-studio</link>
-      <description>Record and replay guided tours of a codebase inside the IDE. A tour is a plain .tour file stored in .tours/ and committed with your code. The format is the one used by...
-
-vendor: Qwackididuck
-downloads: 0
-pricingModel: FREE
-xmlId: dev.codetour</description>
-      <pubDate>Wed, 16 Dec 2026 15:14:50 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37415-code-tour-studio</guid>
-      <dc:date>2026-12-16T15:14:50Z</dc:date>
-    </item>
-    <item>
-      <title>Diff Review Comments - Wed Dec 16 10:28:55 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37408-diff-review-comments</link>
-      <description>Leave review comments on code in the diff viewer or the editor, and let an AI coding agent such as Claude Code address them through the IDE's built-in MCP server...
-
-vendor: hakimi
-downloads: 0
-pricingModel: FREE
-xmlId: dev.review.diffcomments</description>
-      <pubDate>Wed, 16 Dec 2026 10:28:55 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37408-diff-review-comments</guid>
-      <dc:date>2026-12-16T10:28:55Z</dc:date>
-    </item>
-    <item>
-      <title>Git Graphical Tools - Wed Dec 16 02:59:10 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37398-git-graphical-tools</link>
-      <description>Graphical tools for common Git operations without typing commands. Includes configuration, repositories, commits, diffs, branches, remotes, history, resets, stash...
-
-vendor: git-idea-pro
-downloads: 0
-pricingModel: FREE
-xmlId: icu.silencis.git.tools</description>
-      <pubDate>Wed, 16 Dec 2026 02:59:10 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37398-git-graphical-tools</guid>
-      <dc:date>2026-12-16T02:59:10Z</dc:date>
+      <dc:date>2026-12-17T01:08:07Z</dc:date>
     </item>
   </channel>
 </rss>
