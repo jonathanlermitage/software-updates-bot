@@ -19,7 +19,10 @@ class SevenTTChecker : Checker {
 
     override fun check(): SoftwareUpdate {
         val body = scrapper.fetchHtml("https://ramensoftware.com/downloads/7tt_setup.exe?changelog")
-        val version = body.getElementsByTag("b")[0].text().trim()
+        var version = body.getElementsByTag("b")[0].text().trim()
+        if (version.length > 100) {
+            throw Exception("Content is too long: ${version.length}")
+        }
 
         return SoftwareUpdate(
             listOf(Category.MS_WINDOWS.label),
