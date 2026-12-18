@@ -188,9 +188,9 @@ class TuxedoInfinityBookProGen10AmdReporterImpl(private val conf: LocalAppConf) 
     companion object {
         private const val DAV_NS = "DAV:"
         private const val SHARE_TOKEN = "ZeB8FTf8CrpEtJr"
-        private const val SHARE_DIR = "InfinityBook_Pro_Series/InfinityBook_Pro_Gen10_AMD"
+        private const val SHARE_DIR = "InfinityBook_Pro_Series/InfinityBook_Pro_Gen10_AMD/Ryzen AI 300 series"
         private const val SHARE_URL = "https://mytuxedo.de/index.php/s/$SHARE_TOKEN"
-        private const val WEBDAV_URL = "https://mytuxedo.de/public.php/webdav/$SHARE_DIR/"
+        private val WEBDAV_URL = "https://mytuxedo.de/public.php/webdav/" + SHARE_DIR.replace(" ", "%20") + "/"
         private val OUTPUT_DATE_FORMAT = DateTimeFormatter.ofPattern("yyyy/MM/dd")
         private val GERMAN_TO_ENGLISH = listOf(
             "Mo" to "Mon", "Di" to "Tue", "Mi" to "Wed", "Do" to "Thu", "Fr" to "Fri", "Sa" to "Sat", "So" to "Sun",
