@@ -6,6 +6,110 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>ReleaseKit - Tue Dec 08 10:45:00 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37163-releasekit</link>
+      <description>Pre-upload checks for Google Play apps. Before you upload a release, ReleaseKit compares the built app bundle with your Play Console answers, your privacy policy and...
+
+vendor: ayush
+downloads: 1
+pricingModel: PAID
+xmlId: club.peacebridge.releasekit</description>
+      <pubDate>Tue, 08 Dec 2026 10:45:00 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37163-releasekit</guid>
+      <dc:date>2026-12-08T10:45:00Z</dc:date>
+    </item>
+    <item>
+      <title>Java Shield - Fri Dec 18 02:25:56 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37433-java-shield</link>
+      <description>Java Shield - JAR protection plugin for IntelliJ IDEA. Java Shield brings a Java program protection engine directly into IntelliJ IDEA. Select the JAR produced by your...
+
+vendor: Java Shield
+downloads: 1
+pricingModel: PAID
+xmlId: com.javashield.idea</description>
+      <pubDate>Fri, 18 Dec 2026 02:25:56 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37433-java-shield</guid>
+      <dc:date>2026-12-18T02:25:56Z</dc:date>
+    </item>
+    <item>
+      <title>BackendLab APM - Fri Dec 18 13:57:34 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37487-backendlab-apm</link>
+      <description>BackendLab APM is a local APM for Java web development. Start Tomcat or Spring Boot from IntelliJ IDEA the way you always do, and see every request with its response...
+
+vendor: backend-lab
+downloads: 0
+pricingModel: FREE
+xmlId: com.backendlab.apm</description>
+      <pubDate>Fri, 18 Dec 2026 13:57:34 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37487-backendlab-apm</guid>
+      <dc:date>2026-12-18T13:57:34Z</dc:date>
+    </item>
+    <item>
+      <title>Curator - Fri Dec 18 09:46:50 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37480-curator</link>
+      <description>Organise, clean and document code with Curator: one standard layout for React, React Native, Vue, Svelte, Angular, Flutter, SwiftUI, Jetpack Compose, Kotlin, Python...
+
+vendor: Curator
+downloads: 0
+pricingModel: FREE
+xmlId: dev.codecurator.curator</description>
+      <pubDate>Fri, 18 Dec 2026 09:46:50 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37480-curator</guid>
+      <dc:date>2026-12-18T09:46:50Z</dc:date>
+    </item>
+    <item>
+      <title>JVM Lens - Fri Dec 18 14:36:31 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37489-jvm-lens</link>
+      <description>Inspect Java collections at a breakpoint in IntelliJ IDEA. Select a local variable or argument in the JVM Lens tool window to explore its structure in the suspended...
+
+vendor: mephisto
+downloads: 0
+pricingModel: FREE
+xmlId: com.github.mephisto.jvm-lens</description>
+      <pubDate>Fri, 18 Dec 2026 14:36:31 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37489-jvm-lens</guid>
+      <dc:date>2026-12-18T14:36:31Z</dc:date>
+    </item>
+    <item>
+      <title>Modular Monolith - Fri Dec 18 12:16:24 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37485-modular-monolith</link>
+      <description>Modular Monolith helps PHP projects follow modular monolith rules and displays the module of the currently edited file in an editor banner. It highlights class imports...
+
+vendor: Maciej Kłak
+downloads: 0
+pricingModel: FREE
+xmlId: gilek.modular-monolith</description>
+      <pubDate>Fri, 18 Dec 2026 12:16:24 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37485-modular-monolith</guid>
+      <dc:date>2026-12-18T12:16:24Z</dc:date>
+    </item>
+    <item>
+      <title>Oxlint Vue - Fri Dec 18 11:59:47 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37481-oxlint-vue</link>
+      <description>Problems and quick fixes from oxlint-vue-rs (Vue template rules, --lsp) in .vue files, oxlint diagnostics and code actions, and oxfmt formatting, through the project's...
+
+vendor: s00d
+downloads: 0
+pricingModel: FREE
+xmlId: oxlint-vue-rs</description>
+      <pubDate>Fri, 18 Dec 2026 11:59:47 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37481-oxlint-vue</guid>
+      <dc:date>2026-12-18T11:59:47Z</dc:date>
+    </item>
+    <item>
+      <title>CorvinOS - Thu Dec 17 20:34:32 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37325-corvinos</link>
+      <description>Your AI pair programmer, with a voice, a memory and a plan. Around 60 % lower model costs.* CorvinOS brings its full chat into your IDE. Every answer is read to you as...
+
+vendor: CorvinLabs
+downloads: 6
+pricingModel: FREE
+xmlId: com.corvinlabs.corvinos-chat</description>
+      <pubDate>Thu, 17 Dec 2026 20:34:32 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37325-corvinos</guid>
+      <dc:date>2026-12-17T20:34:32Z</dc:date>
+    </item>
+    <item>
       <title>Tjs2 - Thu Dec 17 23:14:28 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37450-tjs2</link>
       <description>TJS2 language support: TextMate syntax highlighting, Ciallang Language Server, and cial-fmt formatting. TVP TJS2 script support.
@@ -160,110 +264,6 @@ xmlId: com.pastlight.speccinch</description>
       <pubDate>Thu, 17 Dec 2026 17:25:30 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37460-speccinch--api-contract-breaking-change-gate--mcp</guid>
       <dc:date>2026-12-17T17:25:30Z</dc:date>
-    </item>
-    <item>
-      <title>Spring Boot Multi-Module Generator - Fri Dec 18 14:33:01 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37462-spring-boot-multi-module-generator</link>
-      <description>Adds Spring Boot Multi-Module to File | New | Project. It generates a multi-module build in Gradle (Kotlin or Groovy DSL) or Maven with: for Gradle, a version catalog...
-
-vendor: Cawooka
-downloads: 1
-pricingModel: FREE
-xmlId: com.nickpeachey.springgen</description>
-      <pubDate>Fri, 18 Dec 2026 14:33:01 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37462-spring-boot-multi-module-generator</guid>
-      <dc:date>2026-12-18T14:33:01Z</dc:date>
-    </item>
-    <item>
-      <title>SwiftCat - Thu Dec 17 18:39:41 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37464-swiftcat</link>
-      <description>Build iOS, iPadOS, macOS, watchOS, tvOS and visionOS apps in IntelliJ-based IDEs, Android Studio included: open your Xcode project and code, build, run, debug, test...
-
-vendor: humbledroid
-downloads: 2
-pricingModel: FREE
-xmlId: com.humbledroid.swiftcat</description>
-      <pubDate>Thu, 17 Dec 2026 18:39:41 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37464-swiftcat</guid>
-      <dc:date>2026-12-17T18:39:41Z</dc:date>
-    </item>
-    <item>
-      <title>TypePHP (.tphp) - Fri Dec 18 08:19:40 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37465-typephp--tphp-</link>
-      <description>Language support for TypePHP (.tphp) — a typed PHP superset with generics, refinements, array shapes, arrow callables, typestates, and scoped type aliases. Features...
-
-vendor: Reymart Calicdan
-downloads: 2
-pricingModel: FREE
-xmlId: dev.typephp.lang</description>
-      <pubDate>Fri, 18 Dec 2026 08:19:40 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37465-typephp--tphp-</guid>
-      <dc:date>2026-12-18T08:19:40Z</dc:date>
-    </item>
-    <item>
-      <title>Context Upload Budget - Mon Dec 14 19:50:29 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37356-context-upload-budget</link>
-      <description>Compare two Docker ignore files against one local inventory, identify changed logical file bytes and their deciding rules, and check per-folder budgets.
-
-vendor: AFK Mesh
-downloads: 4
-pricingModel: PAID
-xmlId: com.afkmesh.contextuploadbudget</description>
-      <pubDate>Mon, 14 Dec 2026 19:50:29 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37356-context-upload-budget</guid>
-      <dc:date>2026-12-14T19:50:29Z</dc:date>
-    </item>
-    <item>
-      <title>BurnValve - Cloud FinOps, AI Spend Gate &amp; MCP - Thu Dec 17 17:11:09 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37459-burnvalve--cloud-finops-ai-spend-gate--mcp</link>
-      <description>BurnValve is a 100% local-first Cloud FinOps &amp;amp; AI/LLM Spend-Leak Pre-Commit Gate and zero-port stdio Agent MCP server for JetBrains IDEs. Catch runaway AI token...
-
-vendor: Past Light
-downloads: 9
-pricingModel: FREEMIUM
-xmlId: com.pastlight.burnvalve</description>
-      <pubDate>Thu, 17 Dec 2026 17:11:09 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37459-burnvalve--cloud-finops-ai-spend-gate--mcp</guid>
-      <dc:date>2026-12-17T17:11:09Z</dc:date>
-    </item>
-    <item>
-      <title>DiffVise - AI Patch Audit, Supply-Chain Gate &amp; MCP - Thu Dec 17 16:33:51 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37455-diffvise--ai-patch-audit-supply-chain-gate--mcp</link>
-      <description>DiffVise is a 100% local &amp;amp; offline pre-commit AI-patch and supply-chain security gate for every JetBrains IDE (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider...
-
-vendor: Past Light
-downloads: 7
-pricingModel: FREEMIUM
-xmlId: com.pastlight.diffvise</description>
-      <pubDate>Thu, 17 Dec 2026 16:33:51 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37455-diffvise--ai-patch-audit-supply-chain-gate--mcp</guid>
-      <dc:date>2026-12-17T16:33:51Z</dc:date>
-    </item>
-    <item>
-      <title>SchemaBrace - Zero-Downtime Migration, Lock Gate &amp; MCP - Thu Dec 17 16:56:23 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37458-schemabrace--zero-downtime-migration-lock-gate--mcp</link>
-      <description>SchemaBrace is a 100% local &amp;amp; offline zero-downtime SQL migration safety gate, table-lock analyzer, Expand-Contract rewrite planner, and zero-port Agent MCP server...
-
-vendor: Past Light
-downloads: 9
-pricingModel: FREEMIUM
-xmlId: com.pastlight.schemabrace</description>
-      <pubDate>Thu, 17 Dec 2026 16:56:23 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37458-schemabrace--zero-downtime-migration-lock-gate--mcp</guid>
-      <dc:date>2026-12-17T16:56:23Z</dc:date>
-    </item>
-    <item>
-      <title>wikiros - Thu Dec 17 14:28:41 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37451-wikiros</link>
-      <description>Catkin (ROS 1) workspaces in CLion. Open a repository, and all its packages load, build, run and debug through catkin build. You do not need a top-level...
-
-vendor: wikipop
-downloads: 12
-pricingModel: FREE
-xmlId: io.github.wikipop.wikiros</description>
-      <pubDate>Thu, 17 Dec 2026 14:28:41 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37451-wikiros</guid>
-      <dc:date>2026-12-17T14:28:41Z</dc:date>
     </item>
   </channel>
 </rss>
