@@ -6,6 +6,84 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>passionApi - Thu Dec 03 02:25:01 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/36569-passionapi</link>
+      <description>passionApi is an API workbench for Spring MVC / JAX-RS projects: scan endpoints, debug them right inside the IDE, and persist endpoints, parameters and settings per...
+
+vendor: passionApi
+downloads: 4
+pricingModel: FREE
+xmlId: com.passionapi.idea</description>
+      <pubDate>Thu, 03 Dec 2026 02:25:01 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/36569-passionapi</guid>
+      <dc:date>2026-12-03T02:25:01Z</dc:date>
+    </item>
+    <item>
+      <title>Security Review - Fri Dec 18 18:55:49 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37497-security-review</link>
+      <description>Shows the open findings of a Security Review Controller server in the editor: problems at the recorded line, the project gate in the status bar, scan on save and...
+
+vendor: cyr-ius
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.cyrius.securityreview</description>
+      <pubDate>Fri, 18 Dec 2026 18:55:49 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37497-security-review</guid>
+      <dc:date>2026-12-18T18:55:49Z</dc:date>
+    </item>
+    <item>
+      <title>MeshOrbit 3D Viewer - Fri Dec 18 16:59:53 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37492-meshorbit-3d-viewer</link>
+      <description>3D model viewer for 3MF, GLB, and glTF. Open 3D models directly from the Project tool window. Drag to orbit, scroll to zoom, and pan to inspect details. Fit the entire...
+
+vendor: MeshOrbit 3D Viewer
+downloads: 0
+pricingModel: FREE
+xmlId: pl.a4code.jetbrains.meshorbit</description>
+      <pubDate>Fri, 18 Dec 2026 16:59:53 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37492-meshorbit-3d-viewer</guid>
+      <dc:date>2026-12-18T16:59:53Z</dc:date>
+    </item>
+    <item>
+      <title>LogSight - Laravel log viewer - Fri Dec 18 17:46:28 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37493-logsight--laravel-log-viewer</link>
+      <description>Read your Laravel logs without leaving the IDE. Every log file of storage/logs in a tree, the entries of a file in a table, and the selected entry with its context as...
+
+vendor: Zangles
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.zangles.logsight</description>
+      <pubDate>Fri, 18 Dec 2026 17:46:28 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37493-logsight--laravel-log-viewer</guid>
+      <dc:date>2026-12-18T17:46:28Z</dc:date>
+    </item>
+    <item>
+      <title>Local Data Engineering with Spark - Fri Dec 18 19:31:11 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37498-local-data-engineering-with-spark</link>
+      <description>Adds Local Spark Data Engineering to File | New | Project. It generates a complete local data engineering environment that runs on your machine in Docker: Spark jobs...
+
+vendor: Cawooka
+downloads: 0
+pricingModel: FREE
+xmlId: com.nickpeachey.sparkdevenv</description>
+      <pubDate>Fri, 18 Dec 2026 19:31:11 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37498-local-data-engineering-with-spark</guid>
+      <dc:date>2026-12-18T19:31:11Z</dc:date>
+    </item>
+    <item>
+      <title>Claude Desktop Launcher - Fri Dec 18 21:37:01 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37500-claude-desktop-launcher</link>
+      <description>Opens the Code tab of the Claude Desktop app for the current project, from a button in the Project view toolbar. The button opens a dropdown with: Run Claude Desktop...
+
+vendor: ktornax
+downloads: 0
+pricingModel: FREE
+xmlId: com.yuraw.claudedesktop</description>
+      <pubDate>Fri, 18 Dec 2026 21:37:01 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37500-claude-desktop-launcher</guid>
+      <dc:date>2026-12-18T21:37:01Z</dc:date>
+    </item>
+    <item>
       <title>ReleaseKit - Tue Dec 08 10:45:00 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37163-releasekit</link>
       <description>Pre-upload checks for Google Play apps. Before you upload a release, ReleaseKit compares the built app bundle with your Play Console answers, your privacy policy and...
@@ -45,7 +123,7 @@ xmlId: com.backendlab.apm</description>
       <dc:date>2026-12-18T13:57:34Z</dc:date>
     </item>
     <item>
-      <title>Curator - Fri Dec 18 09:46:50 UTC 2026</title>
+      <title>Curator - Fri Dec 18 19:23:10 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37480-curator</link>
       <description>Organise, clean and document code with Curator: one standard layout for React, React Native, Vue, Svelte, Angular, Flutter, SwiftUI, Jetpack Compose, Kotlin, Python...
 
@@ -53,9 +131,9 @@ vendor: Curator
 downloads: 0
 pricingModel: FREE
 xmlId: dev.codecurator.curator</description>
-      <pubDate>Fri, 18 Dec 2026 09:46:50 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 19:23:10 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37480-curator</guid>
-      <dc:date>2026-12-18T09:46:50Z</dc:date>
+      <dc:date>2026-12-18T19:23:10Z</dc:date>
     </item>
     <item>
       <title>JVM Lens - Fri Dec 18 14:36:31 UTC 2026</title>
@@ -84,17 +162,17 @@ xmlId: gilek.modular-monolith</description>
       <dc:date>2026-12-18T12:16:24Z</dc:date>
     </item>
     <item>
-      <title>Oxlint Vue - Fri Dec 18 11:59:47 UTC 2026</title>
+      <title>Oxlint Vue - Fri Dec 18 18:47:04 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37481-oxlint-vue</link>
-      <description>Problems and quick fixes from oxlint-vue-rs (Vue template rules, --lsp) in .vue files, oxlint diagnostics and code actions, and oxfmt formatting, through the project's...
+      <description>Vue linting at Rust speed: the 210 eslint-plugin-vue rules oxlint does not have (&amp;lt;template&amp;gt; rules included), plus oxlint and oxfmt, in one plugin. Features...
 
 vendor: s00d
 downloads: 0
 pricingModel: FREE
 xmlId: oxlint-vue-rs</description>
-      <pubDate>Fri, 18 Dec 2026 11:59:47 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 18:47:04 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37481-oxlint-vue</guid>
-      <dc:date>2026-12-18T11:59:47Z</dc:date>
+      <dc:date>2026-12-18T18:47:04Z</dc:date>
     </item>
     <item>
       <title>CorvinOS - Thu Dec 17 20:34:32 UTC 2026</title>
@@ -186,84 +264,6 @@ xmlId: io.github.devsentinel-labs.flakyradar</description>
       <pubDate>Thu, 17 Dec 2026 16:35:51 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37456-flakyradar</guid>
       <dc:date>2026-12-17T16:35:51Z</dc:date>
-    </item>
-    <item>
-      <title>4GL Syntax Highlighter - Thu Dec 17 20:05:44 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37466-4gl-syntax-highlighter</link>
-      <description>Syntax highlighting for 4GL source files (.src).
-
-vendor: kmelicode
-downloads: 2
-pricingModel: FREE
-xmlId: com.kmelicode.fourgl</description>
-      <pubDate>Thu, 17 Dec 2026 20:05:44 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37466-4gl-syntax-highlighter</guid>
-      <dc:date>2026-12-17T20:05:44Z</dc:date>
-    </item>
-    <item>
-      <title>Elastic &amp; OpenSearch Studio - Thu Dec 17 20:47:07 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37268-elastic--opensearch-studio</link>
-      <description>IntelliJ plugin for Elasticsearch: connect to clusters, browse indices, run queries, edit documents, and manage mappings without leaving the IDE. Features Connection...
-
-vendor: VijayTank
-downloads: 4
-pricingModel: FREE
-xmlId: io.github.elasticsearch-plugin</description>
-      <pubDate>Thu, 17 Dec 2026 20:47:07 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37268-elastic--opensearch-studio</guid>
-      <dc:date>2026-12-17T20:47:07Z</dc:date>
-    </item>
-    <item>
-      <title>Naratmal - Thu Dec 17 17:46:22 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37463-naratmal</link>
-      <description>Learn programming in Korean by turning a short scenario into runnable Python-backed code. Create an empty .han file and use the editor context menu to plan inputs...
-
-vendor: Naratmal
-downloads: 2
-pricingModel: FREE
-xmlId: dev.naratmal.flow.training</description>
-      <pubDate>Thu, 17 Dec 2026 17:46:22 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37463-naratmal</guid>
-      <dc:date>2026-12-17T17:46:22Z</dc:date>
-    </item>
-    <item>
-      <title>PiiWeir - PII/HIPAA/PCI Data-Flow Leak Gate &amp; MCP - Thu Dec 17 17:38:03 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37461-piiweir--pii-hipaa-pci-data-flow-leak-gate--mcp</link>
-      <description>PiiWeir is a 100% local, offline PII, GDPR, HIPAA, PCI-DSS v4.0, and SOC 2 Sensitive Data-Flow &amp;amp; Logging Redaction Pre-Commit Gate with a bundled zero-port stdio...
-
-vendor: Past Light
-downloads: 2
-pricingModel: FREEMIUM
-xmlId: com.pastlight.piiweir</description>
-      <pubDate>Thu, 17 Dec 2026 17:38:03 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37461-piiweir--pii-hipaa-pci-data-flow-leak-gate--mcp</guid>
-      <dc:date>2026-12-17T17:38:03Z</dc:date>
-    </item>
-    <item>
-      <title>PipeDeck for Concourse CI - Fri Dec 18 10:03:52 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37469-pipedeck-for-concourse-ci</link>
-      <description>Concourse CI in your IDE. Watch your Concourse pipelines, jobs and builds next to your code, using the fly CLI and the login you already have. Pipelines across the...
-
-vendor: Victor Madu
-downloads: 4
-pricingModel: FREE
-xmlId: dev.pipedeck</description>
-      <pubDate>Fri, 18 Dec 2026 10:03:52 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37469-pipedeck-for-concourse-ci</guid>
-      <dc:date>2026-12-18T10:03:52Z</dc:date>
-    </item>
-    <item>
-      <title>SpecCinch - API Contract, Breaking-Change Gate &amp; MCP - Thu Dec 17 17:25:30 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37460-speccinch--api-contract-breaking-change-gate--mcp</link>
-      <description>SpecCinch is a 100% local-first multi-protocol API &amp;amp; Schema Breaking-Change Pre-Commit Gate, Consumer Blast-Radius Analyzer, and zero-port stdio Agent MCP server...
-
-vendor: Past Light
-downloads: 2
-pricingModel: FREEMIUM
-xmlId: com.pastlight.speccinch</description>
-      <pubDate>Thu, 17 Dec 2026 17:25:30 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37460-speccinch--api-contract-breaking-change-gate--mcp</guid>
-      <dc:date>2026-12-17T17:25:30Z</dc:date>
     </item>
   </channel>
 </rss>
