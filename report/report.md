@@ -43,7 +43,7 @@
 |![logo](../media/logo/postgresql.png) PostgreSQL 9.6|9.6.24|[www.postgresql.org](https://www.postgresql.org/download/)|Sat Nov 13 00:00:49 UTC 2021|
 |![logo](../media/logo/python.png) Python 3 mac| 3.15.3|[www.python.org](https://www.python.org/downloads/mac-osx/)|Tue Dec 08 22:44:45 UTC 2026|
 |![logo](../media/logo/python.png) Python 3 windows| 3.15.3|[www.python.org](https://www.python.org/downloads/windows/)|Tue Dec 08 22:44:46 UTC 2026|
-|![logo](../media/logo/springboot.png) Spring Boot|4.2.0.RELEASE|[start.spring.io](https://start.spring.io)|Fri Nov 20 12:18:51 UTC 2026|
+|![logo](../media/logo/springboot.png) Spring Boot|4.2.1.RELEASE|[start.spring.io](https://start.spring.io)|Fri Dec 18 10:10:05 UTC 2026|
 |![logo](../media/logo/vlc.png) VLC|3.0.24|[www.videolan.org](https://www.videolan.org/vlc/)|Tue Sep 22 16:08:16 UTC 2026|
 |![logo](../media/logo/veracrypt.png) VeraCrypt|1.26.31|[www.veracrypt.fr](https://www.veracrypt.fr/en/Downloads.html)|Mon Nov 09 15:05:16 UTC 2026|
 |![logo](../media/logo/windhawk.png) Windhawk|2.0 beta 1|[github.com](https://github.com/ramensoftware/windhawk/releases)|Sun Nov 29 00:53:28 UTC 2026|

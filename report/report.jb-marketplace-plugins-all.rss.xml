@@ -6,12 +6,90 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Tjs2 - Thu Dec 17 23:14:28 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37450-tjs2</link>
+      <description>TJS2 language support: TextMate syntax highlighting, Ciallang Language Server, and cial-fmt formatting. TVP TJS2 script support.
+
+vendor: Tjs2
+downloads: 0
+pricingModel: FREE
+xmlId: org.github.tjs2</description>
+      <pubDate>Thu, 17 Dec 2026 23:14:28 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37450-tjs2</guid>
+      <dc:date>2026-12-17T23:14:28Z</dc:date>
+    </item>
+    <item>
+      <title>Switchyard - Fri Dec 18 01:04:17 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37471-switchyard</link>
+      <description>Run several tickets at once with GitHub Copilot CLI or Claude Code, each in its own git worktree, across more than one repository. Workspaces and multi-repo tasks...
+
+vendor: switchyard
+downloads: 0
+pricingModel: FREE
+xmlId: dev.switchyard.ide</description>
+      <pubDate>Fri, 18 Dec 2026 01:04:17 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37471-switchyard</guid>
+      <dc:date>2026-12-18T01:04:17Z</dc:date>
+    </item>
+    <item>
+      <title>Hookbench - Fri Dec 18 08:17:19 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37478-hookbench</link>
+      <description>Test and debug the hooks of your AI coding agents, Claude Code and Codex, without running the agent. You wrote a hook in .claude/settings.json or in your Codex config...
+
+vendor: Kerion
+downloads: 0
+pricingModel: FREE
+xmlId: dev.kerion.hookbench</description>
+      <pubDate>Fri, 18 Dec 2026 08:17:19 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37478-hookbench</guid>
+      <dc:date>2026-12-18T08:17:19Z</dc:date>
+    </item>
+    <item>
+      <title>Dafny - Fri Dec 18 05:03:26 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37473-dafny</link>
+      <description>Unofficial editor support for Dafny source files (.dfy). Tested with IntelliJ IDEA 2026.1.4. Syntax highlighting with a color settings page Comment with Line Comment...
+
+vendor: Jun Sekine
+downloads: 0
+pricingModel: FREE
+xmlId: com.jsoizo.dafny</description>
+      <pubDate>Fri, 18 Dec 2026 05:03:26 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37473-dafny</guid>
+      <dc:date>2026-12-18T05:03:26Z</dc:date>
+    </item>
+    <item>
+      <title>FaultChoke - Idempotency, Retry-Storm &amp; Concurrency Gate &amp; MCP - Thu Dec 17 23:54:52 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37470-faultchoke--idempotency-retry-storm--concurrency-gate--mcp</link>
+      <description>FaultChoke is a 100% local, offline Distributed Reliability, Payment Idempotency, Retry-Storm, Missing Timeout, Transaction Starvation &amp;amp; Async Concurrency...
+
+vendor: Past Light
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: com.pastlight.faultchoke</description>
+      <pubDate>Thu, 17 Dec 2026 23:54:52 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37470-faultchoke--idempotency-retry-storm--concurrency-gate--mcp</guid>
+      <dc:date>2026-12-17T23:54:52Z</dc:date>
+    </item>
+    <item>
+      <title>FlakyRadar - Thu Dec 17 16:35:51 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37456-flakyradar</link>
+      <description>Find flaky tests before they waste your afternoon. FlakyRadar silently records every local test run and tells you which tests pass and fail on the same code – and what...
+
+vendor: devSentinel-labs
+downloads: 1
+pricingModel: FREE
+xmlId: io.github.devsentinel-labs.flakyradar</description>
+      <pubDate>Thu, 17 Dec 2026 16:35:51 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37456-flakyradar</guid>
+      <dc:date>2026-12-17T16:35:51Z</dc:date>
+    </item>
+    <item>
       <title>4GL Syntax Highlighter - Thu Dec 17 20:05:44 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37466-4gl-syntax-highlighter</link>
       <description>Syntax highlighting for 4GL source files (.src).
 
 vendor: kmelicode
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: com.kmelicode.fourgl</description>
       <pubDate>Thu, 17 Dec 2026 20:05:44 GMT</pubDate>
@@ -24,7 +102,7 @@ xmlId: com.kmelicode.fourgl</description>
       <description>IntelliJ plugin for Elasticsearch: connect to clusters, browse indices, run queries, edit documents, and manage mappings without leaving the IDE. Features Connection...
 
 vendor: VijayTank
-downloads: 2
+downloads: 4
 pricingModel: FREE
 xmlId: io.github.elasticsearch-plugin</description>
       <pubDate>Thu, 17 Dec 2026 20:47:07 GMT</pubDate>
@@ -37,7 +115,7 @@ xmlId: io.github.elasticsearch-plugin</description>
       <description>Learn programming in Korean by turning a short scenario into runnable Python-backed code. Create an empty .han file and use the editor context menu to plan inputs...
 
 vendor: Naratmal
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: dev.naratmal.flow.training</description>
       <pubDate>Thu, 17 Dec 2026 17:46:22 GMT</pubDate>
@@ -50,7 +128,7 @@ xmlId: dev.naratmal.flow.training</description>
       <description>PiiWeir is a 100% local, offline PII, GDPR, HIPAA, PCI-DSS v4.0, and SOC 2 Sensitive Data-Flow &amp;amp; Logging Redaction Pre-Commit Gate with a bundled zero-port stdio...
 
 vendor: Past Light
-downloads: 0
+downloads: 2
 pricingModel: FREEMIUM
 xmlId: com.pastlight.piiweir</description>
       <pubDate>Thu, 17 Dec 2026 17:38:03 GMT</pubDate>
@@ -63,7 +141,7 @@ xmlId: com.pastlight.piiweir</description>
       <description>Concourse CI in your IDE. Watch your Concourse pipelines, jobs and builds next to your code, using the fly CLI and the login you already have. Pipelines across the...
 
 vendor: Victor Madu
-downloads: 0
+downloads: 4
 pricingModel: FREE
 xmlId: dev.pipedeck</description>
       <pubDate>Thu, 17 Dec 2026 22:15:29 GMT</pubDate>
@@ -76,7 +154,7 @@ xmlId: dev.pipedeck</description>
       <description>SpecCinch is a 100% local-first multi-protocol API &amp;amp; Schema Breaking-Change Pre-Commit Gate, Consumer Blast-Radius Analyzer, and zero-port stdio Agent MCP server...
 
 vendor: Past Light
-downloads: 0
+downloads: 2
 pricingModel: FREEMIUM
 xmlId: com.pastlight.speccinch</description>
       <pubDate>Thu, 17 Dec 2026 17:25:30 GMT</pubDate>
@@ -84,17 +162,17 @@ xmlId: com.pastlight.speccinch</description>
       <dc:date>2026-12-17T17:25:30Z</dc:date>
     </item>
     <item>
-      <title>Spring Boot Multi-Module Generator - Thu Dec 17 20:05:41 UTC 2026</title>
+      <title>Spring Boot Multi-Module Generator - Fri Dec 18 09:27:42 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37462-spring-boot-multi-module-generator</link>
       <description>Adds Spring Boot Multi-Module to File | New | Project. It generates a Gradle build with: a version catalog, gradle/libs.versions.toml convention plugins in an included...
 
 vendor: Cawooka
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: com.nickpeachey.springgen</description>
-      <pubDate>Thu, 17 Dec 2026 20:05:41 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 09:27:42 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37462-spring-boot-multi-module-generator</guid>
-      <dc:date>2026-12-17T20:05:41Z</dc:date>
+      <dc:date>2026-12-18T09:27:42Z</dc:date>
     </item>
     <item>
       <title>SwiftCat - Thu Dec 17 18:39:41 UTC 2026</title>
@@ -102,7 +180,7 @@ xmlId: com.nickpeachey.springgen</description>
       <description>Build iOS, iPadOS, macOS, watchOS, tvOS and visionOS apps in IntelliJ-based IDEs, Android Studio included: open your Xcode project and code, build, run, debug, test...
 
 vendor: humbledroid
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: com.humbledroid.swiftcat</description>
       <pubDate>Thu, 17 Dec 2026 18:39:41 GMT</pubDate>
@@ -110,17 +188,17 @@ xmlId: com.humbledroid.swiftcat</description>
       <dc:date>2026-12-17T18:39:41Z</dc:date>
     </item>
     <item>
-      <title>TypePHP (.tphp) - Thu Dec 17 19:24:12 UTC 2026</title>
+      <title>TypePHP (.tphp) - Fri Dec 18 08:19:40 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37465-typephp--tphp-</link>
-      <description>Language support for TypePHP (.tphp).. a typed PHP superset with generics, refinements, array shapes, arrow callables, typestates, and scoped type aliases. Features...
+      <description>Language support for TypePHP (.tphp) — a typed PHP superset with generics, refinements, array shapes, arrow callables, typestates, and scoped type aliases. Features...
 
 vendor: Reymart Calicdan
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: dev.typephp.lang</description>
-      <pubDate>Thu, 17 Dec 2026 19:24:12 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 08:19:40 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37465-typephp--tphp-</guid>
-      <dc:date>2026-12-17T19:24:12Z</dc:date>
+      <dc:date>2026-12-18T08:19:40Z</dc:date>
     </item>
     <item>
       <title>Context Upload Budget - Mon Dec 14 19:50:29 UTC 2026</title>
@@ -128,7 +206,7 @@ xmlId: dev.typephp.lang</description>
       <description>Compare two Docker ignore files against one local inventory, identify changed logical file bytes and their deciding rules, and check per-folder budgets.
 
 vendor: AFK Mesh
-downloads: 2
+downloads: 4
 pricingModel: PAID
 xmlId: com.afkmesh.contextuploadbudget</description>
       <pubDate>Mon, 14 Dec 2026 19:50:29 GMT</pubDate>
@@ -141,7 +219,7 @@ xmlId: com.afkmesh.contextuploadbudget</description>
       <description>BurnValve is a 100% local-first Cloud FinOps &amp;amp; AI/LLM Spend-Leak Pre-Commit Gate and zero-port stdio Agent MCP server for JetBrains IDEs. Catch runaway AI token...
 
 vendor: Past Light
-downloads: 0
+downloads: 9
 pricingModel: FREEMIUM
 xmlId: com.pastlight.burnvalve</description>
       <pubDate>Thu, 17 Dec 2026 17:11:09 GMT</pubDate>
@@ -154,7 +232,7 @@ xmlId: com.pastlight.burnvalve</description>
       <description>DiffVise is a 100% local &amp;amp; offline pre-commit AI-patch and supply-chain security gate for every JetBrains IDE (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider...
 
 vendor: Past Light
-downloads: 0
+downloads: 7
 pricingModel: FREEMIUM
 xmlId: com.pastlight.diffvise</description>
       <pubDate>Thu, 17 Dec 2026 16:33:51 GMT</pubDate>
@@ -167,7 +245,7 @@ xmlId: com.pastlight.diffvise</description>
       <description>SchemaBrace is a 100% local &amp;amp; offline zero-downtime SQL migration safety gate, table-lock analyzer, Expand-Contract rewrite planner, and zero-port Agent MCP server...
 
 vendor: Past Light
-downloads: 0
+downloads: 9
 pricingModel: FREEMIUM
 xmlId: com.pastlight.schemabrace</description>
       <pubDate>Thu, 17 Dec 2026 16:56:23 GMT</pubDate>
@@ -180,90 +258,12 @@ xmlId: com.pastlight.schemabrace</description>
       <description>Catkin (ROS 1) workspaces in CLion. Open a repository, and all its packages load, build, run and debug through catkin build. You do not need a top-level...
 
 vendor: wikipop
-downloads: 0
+downloads: 12
 pricingModel: FREE
 xmlId: io.github.wikipop.wikiros</description>
       <pubDate>Thu, 17 Dec 2026 14:28:41 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37451-wikiros</guid>
       <dc:date>2026-12-17T14:28:41Z</dc:date>
-    </item>
-    <item>
-      <title>SaC (Single Assignment C) Language Support - Thu Dec 17 13:33:58 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37448-sac-single-assignment-c-language-support</link>
-      <description>Language support for SaC (Single Assignment C) in CLion and other JetBrains IDEs. Features Syntax highlighting, structure view, brackets, comments and snippets (Live...
-
-vendor: SacBase
-downloads: 0
-pricingModel: FREE
-xmlId: org.sacbase.sac</description>
-      <pubDate>Thu, 17 Dec 2026 13:33:58 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37448-sac-single-assignment-c-language-support</guid>
-      <dc:date>2026-12-17T13:33:58Z</dc:date>
-    </item>
-    <item>
-      <title>Sendero - REST &amp; API Client - Thu Dec 17 14:41:40 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37449-sendero--rest--api-client</link>
-      <description>A graphical HTTP client inside the IDE, in the style of Postman or Bruno. Save requests in a tree, send them with one click and read the response next to your code. No...
-
-vendor: Zangles
-downloads: 0
-pricingModel: FREE
-xmlId: io.github.zangles.sendero</description>
-      <pubDate>Thu, 17 Dec 2026 14:41:40 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37449-sendero--rest--api-client</guid>
-      <dc:date>2026-12-17T14:41:40Z</dc:date>
-    </item>
-    <item>
-      <title>JwtPeek - Offline JWT Decoder &amp; Verifier - Thu Dec 17 11:53:41 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37445-jwtpeek--offline-jwt-decoder--verifier</link>
-      <description>Decode and verify JWT tokens 100% offline inside IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, and Rider. Stop pasting production bearer tokens into random...
-
-vendor: Ahmet Guldas
-downloads: 0
-pricingModel: FREE
-xmlId: com.ahguldas.jwtpeek</description>
-      <pubDate>Thu, 17 Dec 2026 11:53:41 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37445-jwtpeek--offline-jwt-decoder--verifier</guid>
-      <dc:date>2026-12-17T11:53:41Z</dc:date>
-    </item>
-    <item>
-      <title>DanielVerse E-commerce Tools - Thu Dec 17 11:38:06 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37444-danielverse-e-commerce-tools</link>
-      <description>Four offline e-commerce calculators in one tool window, for developers who also sell online and want the numbers next to their code - no spreadsheet, no account, no...
-
-vendor: Chenghan Yang
-downloads: 0
-pricingModel: FREE
-xmlId: com.danielverse.ecommerce-tools</description>
-      <pubDate>Thu, 17 Dec 2026 11:38:06 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37444-danielverse-e-commerce-tools</guid>
-      <dc:date>2026-12-17T11:38:06Z</dc:date>
-    </item>
-    <item>
-      <title>CronLens - Cron Schedule Explainer &amp; Next Runs - Thu Dec 17 11:55:53 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37446-cronlens--cron-schedule-explainer--next-runs</link>
-      <description>Decode any 5-field POSIX cron expression and preview exact upcoming UTC run times offline inside IntelliJ IDEA, PyCharm, WebStorm, GoLand, and Rider. Works with GitHub...
-
-vendor: Ahmet Guldas
-downloads: 0
-pricingModel: FREE
-xmlId: com.ahguldas.cronlens</description>
-      <pubDate>Thu, 17 Dec 2026 11:55:53 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37446-cronlens--cron-schedule-explainer--next-runs</guid>
-      <dc:date>2026-12-17T11:55:53Z</dc:date>
-    </item>
-    <item>
-      <title>CycleCut - Architecture Guard, Cut Planner &amp; MCP - Sat Dec 12 00:36:12 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37284-cyclecut--architecture-guard-cut-planner--mcp</link>
-      <description>100% local &amp;amp; offline architecture control plane for Java &amp;amp; Kotlin teams and AI coding agents (Claude Code, Codex, Cursor, Junie). Powered by Java PSI...
-
-vendor: Past Light
-downloads: 1
-pricingModel: FREEMIUM
-xmlId: com.pastlight.cyclecut</description>
-      <pubDate>Sat, 12 Dec 2026 00:36:12 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37284-cyclecut--architecture-guard-cut-planner--mcp</guid>
-      <dc:date>2026-12-12T00:36:12Z</dc:date>
     </item>
   </channel>
 </rss>
