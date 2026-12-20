@@ -11,7 +11,7 @@
       <description>Completion, checks and docs for Logstash pipeline files. Logstash reports a mistake in a pipeline file when it refuses to start. This plugin reports it while you type...
 
 vendor: Syntaxwright
-downloads: 4
+downloads: 5
 pricingModel: FREEMIUM
 xmlId: io.github.syntaxwright.logstash</description>
       <pubDate>Sat, 19 Dec 2026 04:15:29 GMT</pubDate>
@@ -24,7 +24,7 @@ xmlId: io.github.syntaxwright.logstash</description>
       <description>passionApi is an API workbench for Spring MVC / JAX-RS projects: scan endpoints, debug them right inside the IDE, and persist endpoints, parameters and settings per...
 
 vendor: passionApi
-downloads: 4
+downloads: 10
 pricingModel: FREE
 xmlId: com.passionapi.idea</description>
       <pubDate>Thu, 03 Dec 2026 02:25:01 GMT</pubDate>
@@ -37,7 +37,7 @@ xmlId: com.passionapi.idea</description>
       <description>Shows the open findings of a Security Review Controller server in the editor: problems at the recorded line, the project gate in the status bar, scan on save...
 
 vendor: cyr-ius
-downloads: 2
+downloads: 32
 pricingModel: FREE
 xmlId: io.github.cyrius.securityreview</description>
       <pubDate>Sat, 19 Dec 2026 11:55:44 GMT</pubDate>
@@ -50,7 +50,7 @@ xmlId: io.github.cyrius.securityreview</description>
       <description>3D model viewer for 3MF, GLB, and glTF. Open 3D models directly from the Project tool window. Drag to orbit, scroll to zoom, and pan to inspect details. Fit the entire...
 
 vendor: MeshOrbit 3D Viewer
-downloads: 2
+downloads: 11
 pricingModel: FREE
 xmlId: pl.a4code.jetbrains.meshorbit</description>
       <pubDate>Fri, 18 Dec 2026 16:59:53 GMT</pubDate>
@@ -63,7 +63,7 @@ xmlId: pl.a4code.jetbrains.meshorbit</description>
       <description>Read your Laravel logs without leaving the IDE. Every log file of storage/logs in a tree, the entries of a file in a table, and the selected entry with its context as...
 
 vendor: Zangles
-downloads: 3
+downloads: 12
 pricingModel: FREE
 xmlId: io.github.zangles.logsight</description>
       <pubDate>Fri, 18 Dec 2026 17:46:28 GMT</pubDate>
@@ -76,7 +76,7 @@ xmlId: io.github.zangles.logsight</description>
       <description>Adds Local Spark Data Engineering to File | New | Project. It generates a complete local data engineering environment that runs on your machine in Docker: Spark jobs...
 
 vendor: Cawooka
-downloads: 2
+downloads: 10
 pricingModel: FREE
 xmlId: com.nickpeachey.sparkdevenv</description>
       <pubDate>Fri, 18 Dec 2026 19:31:11 GMT</pubDate>
@@ -89,7 +89,7 @@ xmlId: com.nickpeachey.sparkdevenv</description>
       <description>Opens the Code tab of the Claude Desktop app for the current project, from a button in the Project view toolbar. The button opens a dropdown with: Run Claude Desktop...
 
 vendor: ktornax
-downloads: 10
+downloads: 23
 pricingModel: FREE
 xmlId: com.yuraw.claudedesktop</description>
       <pubDate>Fri, 18 Dec 2026 21:37:01 GMT</pubDate>
@@ -102,7 +102,7 @@ xmlId: com.yuraw.claudedesktop</description>
       <description>Pre-upload checks for Google Play apps. Before you upload a release, ReleaseKit compares the built app bundle with your Play Console answers, your privacy policy and...
 
 vendor: ayush
-downloads: 2
+downloads: 7
 pricingModel: PAID
 xmlId: club.peacebridge.releasekit</description>
       <pubDate>Tue, 08 Dec 2026 10:45:00 GMT</pubDate>
@@ -115,7 +115,7 @@ xmlId: club.peacebridge.releasekit</description>
       <description>Java Shield - JAR protection plugin for IntelliJ IDEA. Java Shield brings a Java program protection engine directly into IntelliJ IDEA. Select the JAR produced by your...
 
 vendor: Java Shield
-downloads: 8
+downloads: 29
 pricingModel: PAID
 xmlId: com.javashield.idea</description>
       <pubDate>Sat, 19 Dec 2026 02:27:46 GMT</pubDate>
@@ -123,17 +123,17 @@ xmlId: com.javashield.idea</description>
       <dc:date>2026-12-19T02:27:46Z</dc:date>
     </item>
     <item>
-      <title>BackendLab APM - Fri Dec 18 13:57:34 UTC 2026</title>
+      <title>BackendLab APM - Sat Dec 19 04:40:48 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37487-backendlab-apm</link>
       <description>BackendLab APM is a local APM for Java web development. Start Tomcat or Spring Boot from IntelliJ IDEA the way you always do, and see every request with its response...
 
 vendor: backend-lab
-downloads: 3
+downloads: 13
 pricingModel: FREE
 xmlId: com.backendlab.apm</description>
-      <pubDate>Fri, 18 Dec 2026 13:57:34 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 04:40:48 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37487-backendlab-apm</guid>
-      <dc:date>2026-12-18T13:57:34Z</dc:date>
+      <dc:date>2026-12-19T04:40:48Z</dc:date>
     </item>
     <item>
       <title>Curator - Sat Dec 19 18:06:12 UTC 2026</title>
@@ -141,7 +141,7 @@ xmlId: com.backendlab.apm</description>
       <description>Organise, clean and document code with Curator: one standard layout for React, React Native, Vue, Svelte, Angular, Flutter, SwiftUI, Jetpack Compose, Kotlin, Python...
 
 vendor: Curator
-downloads: 4
+downloads: 13
 pricingModel: FREE
 xmlId: dev.codecurator.curator</description>
       <pubDate>Sat, 19 Dec 2026 18:06:12 GMT</pubDate>
@@ -154,7 +154,7 @@ xmlId: dev.codecurator.curator</description>
       <description>Inspect Java collections at a breakpoint in IntelliJ IDEA. Select a local variable or argument in the JVM Lens tool window to explore its structure in the suspended...
 
 vendor: mephisto
-downloads: 3
+downloads: 10
 pricingModel: FREE
 xmlId: com.github.mephisto.jvm-lens</description>
       <pubDate>Fri, 18 Dec 2026 14:36:31 GMT</pubDate>
@@ -167,7 +167,7 @@ xmlId: com.github.mephisto.jvm-lens</description>
       <description>Modular Monolith helps PHP projects follow modular monolith rules and displays the module of the currently edited file in an editor banner. It highlights class imports...
 
 vendor: Maciej Kłak
-downloads: 4
+downloads: 10
 pricingModel: FREE
 xmlId: gilek.modular-monolith</description>
       <pubDate>Fri, 18 Dec 2026 12:16:24 GMT</pubDate>
@@ -180,7 +180,7 @@ xmlId: gilek.modular-monolith</description>
       <description>Vue linting at Rust speed: the 210 eslint-plugin-vue rules oxlint does not have (&amp;lt;template&amp;gt; rules included), plus oxlint and oxfmt, in one plugin. Features...
 
 vendor: s00d
-downloads: 8
+downloads: 18
 pricingModel: FREE
 xmlId: oxlint-vue-rs</description>
       <pubDate>Sat, 19 Dec 2026 04:10:09 GMT</pubDate>
@@ -193,7 +193,7 @@ xmlId: oxlint-vue-rs</description>
       <description>Your AI pair programmer, with a voice, a memory and a plan. Around 60 % lower model costs.* CorvinOS brings its full chat into your IDE. Every answer is read to you as...
 
 vendor: CorvinLabs
-downloads: 11
+downloads: 19
 pricingModel: FREE
 xmlId: com.corvinlabs.corvinos-chat</description>
       <pubDate>Thu, 17 Dec 2026 20:34:32 GMT</pubDate>
@@ -206,7 +206,7 @@ xmlId: com.corvinlabs.corvinos-chat</description>
       <description>TJS2 language support: TextMate syntax highlighting, Ciallang Language Server, and cial-fmt formatting. TVP TJS2 script support.
 
 vendor: Tjs2
-downloads: 7
+downloads: 10
 pricingModel: FREE
 xmlId: org.github.tjs2</description>
       <pubDate>Thu, 17 Dec 2026 23:14:28 GMT</pubDate>
@@ -219,7 +219,7 @@ xmlId: org.github.tjs2</description>
       <description>Run several tickets at once with GitHub Copilot CLI or Claude Code, each in its own git worktree, across more than one repository. Workspaces and multi-repo tasks...
 
 vendor: switchyard
-downloads: 6
+downloads: 10
 pricingModel: FREE
 xmlId: dev.switchyard.ide</description>
       <pubDate>Fri, 18 Dec 2026 01:04:17 GMT</pubDate>
@@ -232,7 +232,7 @@ xmlId: dev.switchyard.ide</description>
       <description>Test and debug the hooks of your AI coding agents, Claude Code and Codex, without running the agent. You wrote a hook in .claude/settings.json or in your Codex config...
 
 vendor: Kerion
-downloads: 6
+downloads: 10
 pricingModel: FREE
 xmlId: dev.kerion.hookbench</description>
       <pubDate>Fri, 18 Dec 2026 08:17:19 GMT</pubDate>
@@ -245,7 +245,7 @@ xmlId: dev.kerion.hookbench</description>
       <description>Unofficial editor support for Dafny source files (.dfy). Tested with IntelliJ IDEA 2026.1.4. Syntax highlighting with a color settings page Comment with Line Comment...
 
 vendor: Jun Sekine
-downloads: 8
+downloads: 11
 pricingModel: FREE
 xmlId: com.jsoizo.dafny</description>
       <pubDate>Fri, 18 Dec 2026 05:03:26 GMT</pubDate>
@@ -258,7 +258,7 @@ xmlId: com.jsoizo.dafny</description>
       <description>FaultChoke is a 100% local, offline Distributed Reliability, Payment Idempotency, Retry-Storm, Missing Timeout, Transaction Starvation &amp;amp; Async Concurrency...
 
 vendor: Past Light
-downloads: 5
+downloads: 9
 pricingModel: FREEMIUM
 xmlId: com.pastlight.faultchoke</description>
       <pubDate>Thu, 17 Dec 2026 23:54:52 GMT</pubDate>
