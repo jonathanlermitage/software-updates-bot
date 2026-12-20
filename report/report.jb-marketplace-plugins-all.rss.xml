@@ -6,6 +6,19 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Logsmith Log Viewer - Sun Dec 20 11:19:59 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37266-logsmith-log-viewer</link>
+      <description>Log file viewer that detects the format for you. Open a .log file and Logsmith colours levels, timestamps, threads and loggers, folds stack traces under their event...
+
+vendor: Lemma Group
+downloads: 7
+pricingModel: FREEMIUM
+xmlId: dev.logsmith</description>
+      <pubDate>Sun, 20 Dec 2026 11:19:59 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37266-logsmith-log-viewer</guid>
+      <dc:date>2026-12-20T11:19:59Z</dc:date>
+    </item>
+    <item>
       <title>Syntaxwright for Logstash - Sat Dec 19 04:15:29 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37306-syntaxwright-for-logstash</link>
       <description>Completion, checks and docs for Logstash pipeline files. Logstash reports a mistake in a pipeline file when it refuses to start. This plugin reports it while you type...
@@ -32,7 +45,7 @@ xmlId: com.passionapi.idea</description>
       <dc:date>2026-12-03T02:25:01Z</dc:date>
     </item>
     <item>
-      <title>Security Review - Sun Dec 20 13:27:55 UTC 2026</title>
+      <title>Security Review - Sun Dec 20 19:25:37 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37497-security-review</link>
       <description>Shows the open findings of a Security Review Controller server in the editor: problems at the recorded line, the project gate in the status bar, scan on save...
 
@@ -40,9 +53,9 @@ vendor: cyr-ius
 downloads: 32
 pricingModel: FREE
 xmlId: io.github.cyrius.securityreview</description>
-      <pubDate>Sun, 20 Dec 2026 13:27:55 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 19:25:37 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37497-security-review</guid>
-      <dc:date>2026-12-20T13:27:55Z</dc:date>
+      <dc:date>2026-12-20T19:25:37Z</dc:date>
     </item>
     <item>
       <title>MeshOrbit 3D Viewer - Fri Dec 18 16:59:53 UTC 2026</title>
@@ -214,7 +227,7 @@ xmlId: org.github.tjs2</description>
       <dc:date>2026-12-17T23:14:28Z</dc:date>
     </item>
     <item>
-      <title>Switchyard - Fri Dec 18 01:04:17 UTC 2026</title>
+      <title>Switchyard - Sun Dec 20 18:47:51 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37471-switchyard</link>
       <description>Run several tickets at once with GitHub Copilot CLI or Claude Code, each in its own git worktree, across more than one repository. Workspaces and multi-repo tasks...
 
@@ -222,9 +235,9 @@ vendor: switchyard
 downloads: 10
 pricingModel: FREE
 xmlId: dev.switchyard.ide</description>
-      <pubDate>Fri, 18 Dec 2026 01:04:17 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 18:47:51 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37471-switchyard</guid>
-      <dc:date>2026-12-18T01:04:17Z</dc:date>
+      <dc:date>2026-12-20T18:47:51Z</dc:date>
     </item>
     <item>
       <title>Hookbench - Fri Dec 18 08:17:19 UTC 2026</title>
@@ -240,7 +253,7 @@ xmlId: dev.kerion.hookbench</description>
       <dc:date>2026-12-18T08:17:19Z</dc:date>
     </item>
     <item>
-      <title>Dafny - Fri Dec 18 05:03:26 UTC 2026</title>
+      <title>Dafny - Sun Dec 20 17:16:48 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37473-dafny</link>
       <description>Unofficial editor support for Dafny source files (.dfy). Tested with IntelliJ IDEA 2026.1.4. Syntax highlighting with a color settings page Comment with Line Comment...
 
@@ -248,22 +261,9 @@ vendor: Jun Sekine
 downloads: 11
 pricingModel: FREE
 xmlId: com.jsoizo.dafny</description>
-      <pubDate>Fri, 18 Dec 2026 05:03:26 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 17:16:48 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37473-dafny</guid>
-      <dc:date>2026-12-18T05:03:26Z</dc:date>
-    </item>
-    <item>
-      <title>FaultChoke - Idempotency, Retry-Storm &amp; Concurrency Gate &amp; MCP - Thu Dec 17 23:54:52 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37470-faultchoke--idempotency-retry-storm--concurrency-gate--mcp</link>
-      <description>FaultChoke is a 100% local, offline Distributed Reliability, Payment Idempotency, Retry-Storm, Missing Timeout, Transaction Starvation &amp;amp; Async Concurrency...
-
-vendor: Past Light
-downloads: 9
-pricingModel: FREEMIUM
-xmlId: com.pastlight.faultchoke</description>
-      <pubDate>Thu, 17 Dec 2026 23:54:52 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37470-faultchoke--idempotency-retry-storm--concurrency-gate--mcp</guid>
-      <dc:date>2026-12-17T23:54:52Z</dc:date>
+      <dc:date>2026-12-20T17:16:48Z</dc:date>
     </item>
   </channel>
 </rss>
