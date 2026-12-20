@@ -6,6 +6,19 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Syntaxwright for Logstash - Sat Dec 19 04:15:29 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37306-syntaxwright-for-logstash</link>
+      <description>Completion, checks and docs for Logstash pipeline files. Logstash reports a mistake in a pipeline file when it refuses to start. This plugin reports it while you type...
+
+vendor: Syntaxwright
+downloads: 4
+pricingModel: FREEMIUM
+xmlId: io.github.syntaxwright.logstash</description>
+      <pubDate>Sat, 19 Dec 2026 04:15:29 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37306-syntaxwright-for-logstash</guid>
+      <dc:date>2026-12-19T04:15:29Z</dc:date>
+    </item>
+    <item>
       <title>passionApi - Thu Dec 03 02:25:01 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/36569-passionapi</link>
       <description>passionApi is an API workbench for Spring MVC / JAX-RS projects: scan endpoints, debug them right inside the IDE, and persist endpoints, parameters and settings per...
@@ -123,7 +136,7 @@ xmlId: com.backendlab.apm</description>
       <dc:date>2026-12-18T13:57:34Z</dc:date>
     </item>
     <item>
-      <title>Curator - Fri Dec 18 19:23:10 UTC 2026</title>
+      <title>Curator - Sat Dec 19 18:06:12 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37480-curator</link>
       <description>Organise, clean and document code with Curator: one standard layout for React, React Native, Vue, Svelte, Angular, Flutter, SwiftUI, Jetpack Compose, Kotlin, Python...
 
@@ -131,9 +144,9 @@ vendor: Curator
 downloads: 4
 pricingModel: FREE
 xmlId: dev.codecurator.curator</description>
-      <pubDate>Fri, 18 Dec 2026 19:23:10 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 18:06:12 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37480-curator</guid>
-      <dc:date>2026-12-18T19:23:10Z</dc:date>
+      <dc:date>2026-12-19T18:06:12Z</dc:date>
     </item>
     <item>
       <title>JVM Lens - Fri Dec 18 14:36:31 UTC 2026</title>
@@ -162,7 +175,7 @@ xmlId: gilek.modular-monolith</description>
       <dc:date>2026-12-18T12:16:24Z</dc:date>
     </item>
     <item>
-      <title>Oxlint Vue - Fri Dec 18 18:47:04 UTC 2026</title>
+      <title>Oxlint Vue - Sat Dec 19 04:10:09 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37481-oxlint-vue</link>
       <description>Vue linting at Rust speed: the 210 eslint-plugin-vue rules oxlint does not have (&amp;lt;template&amp;gt; rules included), plus oxlint and oxfmt, in one plugin. Features...
 
@@ -170,9 +183,9 @@ vendor: s00d
 downloads: 8
 pricingModel: FREE
 xmlId: oxlint-vue-rs</description>
-      <pubDate>Fri, 18 Dec 2026 18:47:04 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 04:10:09 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37481-oxlint-vue</guid>
-      <dc:date>2026-12-18T18:47:04Z</dc:date>
+      <dc:date>2026-12-19T04:10:09Z</dc:date>
     </item>
     <item>
       <title>CorvinOS - Thu Dec 17 20:34:32 UTC 2026</title>
@@ -251,19 +264,6 @@ xmlId: com.pastlight.faultchoke</description>
       <pubDate>Thu, 17 Dec 2026 23:54:52 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37470-faultchoke--idempotency-retry-storm--concurrency-gate--mcp</guid>
       <dc:date>2026-12-17T23:54:52Z</dc:date>
-    </item>
-    <item>
-      <title>FlakyRadar - Flaky Test Detector - Thu Dec 17 16:35:51 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37456-flakyradar--flaky-test-detector</link>
-      <description>Find flaky tests before they waste your afternoon. FlakyRadar keeps a history of your local JUnit and TestNG runs and detects flaky tests: intermittent, randomly...
-
-vendor: devSentinel-labs
-downloads: 5
-pricingModel: FREE
-xmlId: io.github.devsentinel-labs.flakyradar</description>
-      <pubDate>Thu, 17 Dec 2026 16:35:51 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37456-flakyradar--flaky-test-detector</guid>
-      <dc:date>2026-12-17T16:35:51Z</dc:date>
     </item>
   </channel>
 </rss>
