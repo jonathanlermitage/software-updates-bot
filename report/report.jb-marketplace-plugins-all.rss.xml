@@ -6,12 +6,90 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>ChatGPT Desktop Launcher - Sat Dec 19 14:47:38 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37517-chatgpt-desktop-launcher</link>
+      <description>Opens the ChatGPT desktop app on a new local chat for the current project, from a button in the Project view toolbar. The button opens a dropdown with: Run ChatGPT...
+
+vendor: ktornax
+downloads: 1
+pricingModel: FREE
+xmlId: com.yuraw.chatgptdesktop</description>
+      <pubDate>Sat, 19 Dec 2026 14:47:38 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37517-chatgpt-desktop-launcher</guid>
+      <dc:date>2026-12-19T14:47:38Z</dc:date>
+    </item>
+    <item>
+      <title>Ulvareqi Editor Tab Clone - Sat Dec 19 10:06:52 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37515-ulvareqi-editor-tab-clone</link>
+      <description>Duplicate an editor tab for a Java or Kotlin source file and keep a separate cursor and scroll position in each tab. If you usually split the same file to compare two...
+
+vendor: Zydeno Studio
+downloads: 1
+pricingModel: FREE
+xmlId: com.zydeno.ulvareqi</description>
+      <pubDate>Sat, 19 Dec 2026 10:06:52 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37515-ulvareqi-editor-tab-clone</guid>
+      <dc:date>2026-12-19T10:06:52Z</dc:date>
+    </item>
+    <item>
+      <title>GoLSP - Sun Dec 20 09:12:18 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37369-golsp</link>
+      <description>Go language tooling for WebStorm and other JetBrains IDEs that don't have the official Go plugin. Language features come from gopls via LSP4IJ, debugging from Delve...
+
+vendor: Xefise
+downloads: 1
+pricingModel: FREE
+xmlId: io.github.xefise.golsp</description>
+      <pubDate>Sun, 20 Dec 2026 09:12:18 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37369-golsp</guid>
+      <dc:date>2026-12-20T09:12:18Z</dc:date>
+    </item>
+    <item>
+      <title>Class Writer - Sat Dec 19 06:34:03 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37510-class-writer</link>
+      <description>Class Writer is an IntelliJ IDEA plugin for safely patching .class files and text resources inside standalone JARs, WARs, and deeply nested archives (such as Spring...
+
+vendor: JavayVeneno
+downloads: 1
+pricingModel: FREE
+xmlId: com.classwriter.plugin</description>
+      <pubDate>Sat, 19 Dec 2026 06:34:03 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37510-class-writer</guid>
+      <dc:date>2026-12-19T06:34:03Z</dc:date>
+    </item>
+    <item>
+      <title>ContextPack - AI Code Context &amp; Secret Masker - Mon Dec 21 04:59:37 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37561-contextpack--ai-code-context--secret-masker</link>
+      <description>ContextPack turns any file, folder or selection in your JetBrains IDE into an AI-ready context bundle in one click — a file tree, language-tagged code blocks and an...
+
+vendor: Ohtoson
+downloads: 0
+pricingModel: FREE
+xmlId: com.ohtoson.contextpack</description>
+      <pubDate>Mon, 21 Dec 2026 04:59:37 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37561-contextpack--ai-code-context--secret-masker</guid>
+      <dc:date>2026-12-21T04:59:37Z</dc:date>
+    </item>
+    <item>
+      <title>Bug Smash - Mon Dec 21 07:28:56 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37566-bug-smash</link>
+      <description>Smash the bugs in your code — a tiny platformer played right on top of your editor. Every non-blank character is a platform, and you are the caret. Your code is the...
+
+vendor: omangki
+downloads: 0
+pricingModel: FREE
+xmlId: omangki.bug-smash</description>
+      <pubDate>Mon, 21 Dec 2026 07:28:56 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37566-bug-smash</guid>
+      <dc:date>2026-12-21T07:28:56Z</dc:date>
+    </item>
+    <item>
       <title>Logsmith Log Viewer - Sun Dec 20 11:19:59 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37266-logsmith-log-viewer</link>
       <description>Log file viewer that detects the format for you. Open a .log file and Logsmith colours levels, timestamps, threads and loggers, folds stack traces under their event...
 
 vendor: Lemma Group
-downloads: 7
+downloads: 16
 pricingModel: FREEMIUM
 xmlId: dev.logsmith</description>
       <pubDate>Sun, 20 Dec 2026 11:19:59 GMT</pubDate>
@@ -24,7 +102,7 @@ xmlId: dev.logsmith</description>
       <description>Completion, checks and docs for Logstash pipeline files. Logstash reports a mistake in a pipeline file when it refuses to start. This plugin reports it while you type...
 
 vendor: Syntaxwright
-downloads: 5
+downloads: 20
 pricingModel: FREEMIUM
 xmlId: io.github.syntaxwright.logstash</description>
       <pubDate>Sat, 19 Dec 2026 04:15:29 GMT</pubDate>
@@ -37,7 +115,7 @@ xmlId: io.github.syntaxwright.logstash</description>
       <description>passionApi is an API workbench for Spring MVC / JAX-RS projects: scan endpoints, debug them right inside the IDE, and persist endpoints, parameters and settings per...
 
 vendor: passionApi
-downloads: 10
+downloads: 14
 pricingModel: FREE
 xmlId: com.passionapi.idea</description>
       <pubDate>Thu, 03 Dec 2026 02:25:01 GMT</pubDate>
@@ -50,7 +128,7 @@ xmlId: com.passionapi.idea</description>
       <description>Shows the open findings of a Security Review Controller server in the editor: problems at the recorded line, the project gate in the status bar, scan on save...
 
 vendor: cyr-ius
-downloads: 32
+downloads: 58
 pricingModel: FREE
 xmlId: io.github.cyrius.securityreview</description>
       <pubDate>Sun, 20 Dec 2026 19:25:37 GMT</pubDate>
@@ -63,7 +141,7 @@ xmlId: io.github.cyrius.securityreview</description>
       <description>3D model viewer for 3MF, GLB, and glTF. Open 3D models directly from the Project tool window. Drag to orbit, scroll to zoom, and pan to inspect details. Fit the entire...
 
 vendor: MeshOrbit 3D Viewer
-downloads: 11
+downloads: 13
 pricingModel: FREE
 xmlId: pl.a4code.jetbrains.meshorbit</description>
       <pubDate>Fri, 18 Dec 2026 16:59:53 GMT</pubDate>
@@ -76,7 +154,7 @@ xmlId: pl.a4code.jetbrains.meshorbit</description>
       <description>Read your Laravel logs without leaving the IDE. Every log file of storage/logs in a tree, the entries of a file in a table, and the selected entry with its context as...
 
 vendor: Zangles
-downloads: 12
+downloads: 16
 pricingModel: FREE
 xmlId: io.github.zangles.logsight</description>
       <pubDate>Fri, 18 Dec 2026 17:46:28 GMT</pubDate>
@@ -89,7 +167,7 @@ xmlId: io.github.zangles.logsight</description>
       <description>Adds Local Spark Data Engineering to File | New | Project. It generates a complete local data engineering environment that runs on your machine in Docker: Spark jobs...
 
 vendor: Cawooka
-downloads: 10
+downloads: 11
 pricingModel: FREE
 xmlId: com.nickpeachey.sparkdevenv</description>
       <pubDate>Fri, 18 Dec 2026 19:31:11 GMT</pubDate>
@@ -102,7 +180,7 @@ xmlId: com.nickpeachey.sparkdevenv</description>
       <description>Opens the Code tab of the Claude Desktop app for the current project, from a button in the Project view toolbar. The button opens a dropdown with: Run Claude Desktop...
 
 vendor: ktornax
-downloads: 23
+downloads: 32
 pricingModel: FREE
 xmlId: com.yuraw.claudedesktop</description>
       <pubDate>Fri, 18 Dec 2026 21:37:01 GMT</pubDate>
@@ -115,7 +193,7 @@ xmlId: com.yuraw.claudedesktop</description>
       <description>Pre-upload checks for Google Play apps. Before you upload a release, ReleaseKit compares the built app bundle with your Play Console answers, your privacy policy and...
 
 vendor: ayush
-downloads: 7
+downloads: 9
 pricingModel: PAID
 xmlId: club.peacebridge.releasekit</description>
       <pubDate>Tue, 08 Dec 2026 10:45:00 GMT</pubDate>
@@ -123,17 +201,17 @@ xmlId: club.peacebridge.releasekit</description>
       <dc:date>2026-12-08T10:45:00Z</dc:date>
     </item>
     <item>
-      <title>Java Shield - Sun Dec 20 09:04:09 UTC 2026</title>
+      <title>Java Shield - Mon Dec 21 06:59:39 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37433-java-shield</link>
-      <description>Java Shield - JAR protection plugin for IntelliJ IDEA. Java Shield brings a Java program protection engine directly into IntelliJ IDEA. Select the JAR produced by your...
+      <description>Java Shield protects Java applications without leaving your IDE. Pick the JAR produced by Maven, Gradle or IntelliJ IDEA, choose the protections you need, and generate...
 
 vendor: Java Shield
-downloads: 29
+downloads: 47
 pricingModel: PAID
 xmlId: com.javashield.idea</description>
-      <pubDate>Sun, 20 Dec 2026 09:04:09 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 06:59:39 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37433-java-shield</guid>
-      <dc:date>2026-12-20T09:04:09Z</dc:date>
+      <dc:date>2026-12-21T06:59:39Z</dc:date>
     </item>
     <item>
       <title>BackendLab APM - Sat Dec 19 04:40:48 UTC 2026</title>
@@ -141,7 +219,7 @@ xmlId: com.javashield.idea</description>
       <description>BackendLab APM is a local APM for Java web development. Start Tomcat or Spring Boot from IntelliJ IDEA the way you always do, and see every request with its response...
 
 vendor: backend-lab
-downloads: 13
+downloads: 21
 pricingModel: FREE
 xmlId: com.backendlab.apm</description>
       <pubDate>Sat, 19 Dec 2026 04:40:48 GMT</pubDate>
@@ -154,7 +232,7 @@ xmlId: com.backendlab.apm</description>
       <description>Prettier formats your code. Curator curates it. One standard layout for React, React Native, Vue, Svelte, Angular, Flutter, SwiftUI, Jetpack Compose, Kotlin, Python...
 
 vendor: Curator
-downloads: 13
+downloads: 40
 pricingModel: FREE
 xmlId: dev.codecurator.curator</description>
       <pubDate>Sun, 20 Dec 2026 11:57:53 GMT</pubDate>
@@ -167,7 +245,7 @@ xmlId: dev.codecurator.curator</description>
       <description>Inspect Java collections at a breakpoint in IntelliJ IDEA. Select a local variable or argument in the JVM Lens tool window to explore its structure in the suspended...
 
 vendor: mephisto
-downloads: 10
+downloads: 11
 pricingModel: FREE
 xmlId: com.github.mephisto.jvm-lens</description>
       <pubDate>Fri, 18 Dec 2026 14:36:31 GMT</pubDate>
@@ -180,90 +258,12 @@ xmlId: com.github.mephisto.jvm-lens</description>
       <description>Modular Monolith helps PHP projects follow modular monolith rules and displays the module of the currently edited file in an editor banner. It highlights class imports...
 
 vendor: Maciej Kłak
-downloads: 10
+downloads: 11
 pricingModel: FREE
 xmlId: gilek.modular-monolith</description>
       <pubDate>Fri, 18 Dec 2026 12:16:24 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37485-modular-monolith</guid>
       <dc:date>2026-12-18T12:16:24Z</dc:date>
-    </item>
-    <item>
-      <title>Oxlint Vue - Sat Dec 19 04:10:09 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37481-oxlint-vue</link>
-      <description>Vue linting at Rust speed: the 210 eslint-plugin-vue rules oxlint does not have (&amp;lt;template&amp;gt; rules included), plus oxlint and oxfmt, in one plugin. Features...
-
-vendor: s00d
-downloads: 18
-pricingModel: FREE
-xmlId: oxlint-vue-rs</description>
-      <pubDate>Sat, 19 Dec 2026 04:10:09 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37481-oxlint-vue</guid>
-      <dc:date>2026-12-19T04:10:09Z</dc:date>
-    </item>
-    <item>
-      <title>CorvinOS - Thu Dec 17 20:34:32 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37325-corvinos</link>
-      <description>Your AI pair programmer, with a voice, a memory and a plan. Around 60 % lower model costs.* CorvinOS brings its full chat into your IDE. Every answer is read to you as...
-
-vendor: CorvinLabs
-downloads: 19
-pricingModel: FREE
-xmlId: com.corvinlabs.corvinos-chat</description>
-      <pubDate>Thu, 17 Dec 2026 20:34:32 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37325-corvinos</guid>
-      <dc:date>2026-12-17T20:34:32Z</dc:date>
-    </item>
-    <item>
-      <title>Tjs2 - Thu Dec 17 23:14:28 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37450-tjs2</link>
-      <description>TJS2 language support: TextMate syntax highlighting, Ciallang Language Server, and cial-fmt formatting. TVP TJS2 script support.
-
-vendor: Tjs2
-downloads: 10
-pricingModel: FREE
-xmlId: org.github.tjs2</description>
-      <pubDate>Thu, 17 Dec 2026 23:14:28 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37450-tjs2</guid>
-      <dc:date>2026-12-17T23:14:28Z</dc:date>
-    </item>
-    <item>
-      <title>Switchyard - Sun Dec 20 18:47:51 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37471-switchyard</link>
-      <description>Run several tickets at once with GitHub Copilot CLI or Claude Code, each in its own git worktree, across more than one repository. Workspaces and multi-repo tasks...
-
-vendor: switchyard
-downloads: 10
-pricingModel: FREE
-xmlId: dev.switchyard.ide</description>
-      <pubDate>Sun, 20 Dec 2026 18:47:51 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37471-switchyard</guid>
-      <dc:date>2026-12-20T18:47:51Z</dc:date>
-    </item>
-    <item>
-      <title>Hookbench - Fri Dec 18 08:17:19 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37478-hookbench</link>
-      <description>Test and debug the hooks of your AI coding agents, Claude Code and Codex, without running the agent. You wrote a hook in .claude/settings.json or in your Codex config...
-
-vendor: Kerion
-downloads: 10
-pricingModel: FREE
-xmlId: dev.kerion.hookbench</description>
-      <pubDate>Fri, 18 Dec 2026 08:17:19 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37478-hookbench</guid>
-      <dc:date>2026-12-18T08:17:19Z</dc:date>
-    </item>
-    <item>
-      <title>Dafny - Sun Dec 20 17:16:48 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37473-dafny</link>
-      <description>Edit, verify, and run Dafny code in JetBrains IDEs. Unofficial plugin. Syntax highlighting, comments, and brace matching for .dfy files Verification errors, method...
-
-vendor: Jun Sekine
-downloads: 11
-pricingModel: FREE
-xmlId: com.jsoizo.dafny</description>
-      <pubDate>Sun, 20 Dec 2026 17:16:48 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37473-dafny</guid>
-      <dc:date>2026-12-20T17:16:48Z</dc:date>
     </item>
   </channel>
 </rss>
