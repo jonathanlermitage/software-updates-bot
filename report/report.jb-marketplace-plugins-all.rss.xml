@@ -6,6 +6,97 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>API Workbench - Mon Dec 21 16:02:43 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37580-api-workbench</link>
+      <description>Project-centric API development, testing, inspection, and code-integration workbench for PhpStorm and WebStorm. Framework-aware API discovery for Laravel, Symfony...
+
+vendor: Vasylenko Denys
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: io.github.apiworkbench</description>
+      <pubDate>Mon, 21 Dec 2026 16:02:43 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37580-api-workbench</guid>
+      <dc:date>2026-12-21T16:02:43Z</dc:date>
+    </item>
+    <item>
+      <title>LEF and DEF Files - Mon Dec 21 06:39:27 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37565-lef-and-def-files</link>
+      <description>LEF and DEF Files teaches IntelliJ IDEA, CLion, PyCharm and the other JetBrains IDEs (2025.1 and newer) to read .lef and .def files, the text formats that chip design...
+
+vendor: Oskuvi
+downloads: 0
+pricingModel: PAID
+xmlId: com.npcoding.lefdeffiles</description>
+      <pubDate>Mon, 21 Dec 2026 06:39:27 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37565-lef-and-def-files</guid>
+      <dc:date>2026-12-21T06:39:27Z</dc:date>
+    </item>
+    <item>
+      <title>PTX Files - Sat Dec 19 08:55:52 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37514-ptx-files</link>
+      <description>PTX Files teaches IntelliJ IDEA, CLion, PyCharm and the other JetBrains IDEs (2025.1 and newer) to read PTX files (.ptx), the text assembly that GPU compilers write...
+
+vendor: Oskuvi
+downloads: 1
+pricingModel: PAID
+xmlId: com.npcoding.ptxfiles</description>
+      <pubDate>Sat, 19 Dec 2026 08:55:52 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37514-ptx-files</guid>
+      <dc:date>2026-12-19T08:55:52Z</dc:date>
+    </item>
+    <item>
+      <title>Rocq Hero - Sat Dec 19 13:16:15 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37516-rocq-hero</link>
+      <description>Write and check proofs with Rocq (formerly Coq) in IntelliJ IDEA. Open a .v file and you’ll get syntax highlighting, code completion and navigation. With Rocq and...
+
+vendor: Language Heroes
+downloads: 2
+pricingModel: PAID
+xmlId: com.langheroes.rocq</description>
+      <pubDate>Sat, 19 Dec 2026 13:16:15 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37516-rocq-hero</guid>
+      <dc:date>2026-12-19T13:16:15Z</dc:date>
+    </item>
+    <item>
+      <title>SheetForge - Safe Excel &amp; CSV Editor - Mon Dec 21 10:52:13 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37575-sheetforge--safe-excel--csv-editor</link>
+      <description>Review and edit spreadsheets beside your code with SheetForge. Safe, lossless editing for supported .xlsx and UTF-8 .csv/.tsv files protects leading zeros in...
+
+vendor: Webin Studio
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: kr.co.webinstudio.sheetforge</description>
+      <pubDate>Mon, 21 Dec 2026 10:52:13 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37575-sheetforge--safe-excel--csv-editor</guid>
+      <dc:date>2026-12-21T10:52:13Z</dc:date>
+    </item>
+    <item>
+      <title>TraceLens - Structured Log &amp; Trace Explorer - Mon Dec 21 12:00:58 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37576-tracelens--structured-log--trace-explorer</link>
+      <description>TraceLens is a fast, 100% local structured log viewer and distributed trace explorer for IntelliJ IDEA, PyCharm, WebStorm, GoLand, Rider, and every JetBrains IDE...
+
+vendor: Webin Studio
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: kr.co.webinstudio.tracelens</description>
+      <pubDate>Mon, 21 Dec 2026 12:00:58 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37576-tracelens--structured-log--trace-explorer</guid>
+      <dc:date>2026-12-21T12:00:58Z</dc:date>
+    </item>
+    <item>
+      <title>PullPilot - Mon Dec 21 07:03:47 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37563-pullpilot</link>
+      <description>PullPilot — never commit on a stale branch again. PullPilot keeps every Git repository in your project fresh automatically. It pulls in the background on a schedule...
+
+vendor: youngyangvip
+downloads: 0
+pricingModel: FREE
+xmlId: com.pullpilot.vcs</description>
+      <pubDate>Mon, 21 Dec 2026 07:03:47 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37563-pullpilot</guid>
+      <dc:date>2026-12-21T07:03:47Z</dc:date>
+    </item>
+    <item>
       <title>ChatGPT Desktop Launcher - Sat Dec 19 14:47:38 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37517-chatgpt-desktop-launcher</link>
       <description>Opens the ChatGPT desktop app on a new local chat for the current project, from a button in the Project view toolbar. The button opens a dropdown with: Run ChatGPT...
@@ -84,7 +175,7 @@ xmlId: omangki.bug-smash</description>
       <dc:date>2026-12-21T07:28:56Z</dc:date>
     </item>
     <item>
-      <title>Logsmith Log Viewer - Sun Dec 20 11:19:59 UTC 2026</title>
+      <title>Logsmith Log Viewer - Mon Dec 21 13:56:08 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37266-logsmith-log-viewer</link>
       <description>Log file viewer that detects the format for you. Open a .log file and Logsmith colours levels, timestamps, threads and loggers, folds stack traces under their event...
 
@@ -92,9 +183,9 @@ vendor: Lemma Group
 downloads: 16
 pricingModel: FREEMIUM
 xmlId: dev.logsmith</description>
-      <pubDate>Sun, 20 Dec 2026 11:19:59 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 13:56:08 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37266-logsmith-log-viewer</guid>
-      <dc:date>2026-12-20T11:19:59Z</dc:date>
+      <dc:date>2026-12-21T13:56:08Z</dc:date>
     </item>
     <item>
       <title>Syntaxwright for Logstash - Sat Dec 19 04:15:29 UTC 2026</title>
@@ -123,7 +214,7 @@ xmlId: com.passionapi.idea</description>
       <dc:date>2026-12-03T02:25:01Z</dc:date>
     </item>
     <item>
-      <title>Security Review - Sun Dec 20 19:25:37 UTC 2026</title>
+      <title>Security Review - Mon Dec 21 16:02:21 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37497-security-review</link>
       <description>Shows the open findings of a Security Review Controller server in the editor: problems at the recorded line, the project gate in the status bar, scan on save...
 
@@ -131,9 +222,9 @@ vendor: cyr-ius
 downloads: 58
 pricingModel: FREE
 xmlId: io.github.cyrius.securityreview</description>
-      <pubDate>Sun, 20 Dec 2026 19:25:37 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:02:21 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37497-security-review</guid>
-      <dc:date>2026-12-20T19:25:37Z</dc:date>
+      <dc:date>2026-12-21T16:02:21Z</dc:date>
     </item>
     <item>
       <title>MeshOrbit 3D Viewer - Fri Dec 18 16:59:53 UTC 2026</title>
@@ -162,7 +253,7 @@ xmlId: io.github.zangles.logsight</description>
       <dc:date>2026-12-18T17:46:28Z</dc:date>
     </item>
     <item>
-      <title>Local Data Engineering with Spark - Fri Dec 18 19:31:11 UTC 2026</title>
+      <title>Local Data Engineering with Spark - Mon Dec 21 13:27:20 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37498-local-data-engineering-with-spark</link>
       <description>Adds Local Spark Data Engineering to File | New | Project. It generates a complete local data engineering environment that runs on your machine in Docker: Spark jobs...
 
@@ -170,100 +261,9 @@ vendor: Cawooka
 downloads: 11
 pricingModel: FREE
 xmlId: com.nickpeachey.sparkdevenv</description>
-      <pubDate>Fri, 18 Dec 2026 19:31:11 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 13:27:20 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37498-local-data-engineering-with-spark</guid>
-      <dc:date>2026-12-18T19:31:11Z</dc:date>
-    </item>
-    <item>
-      <title>Claude Desktop Launcher - Fri Dec 18 21:37:01 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37500-claude-desktop-launcher</link>
-      <description>Opens the Code tab of the Claude Desktop app for the current project, from a button in the Project view toolbar. The button opens a dropdown with: Run Claude Desktop...
-
-vendor: ktornax
-downloads: 32
-pricingModel: FREE
-xmlId: com.yuraw.claudedesktop</description>
-      <pubDate>Fri, 18 Dec 2026 21:37:01 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37500-claude-desktop-launcher</guid>
-      <dc:date>2026-12-18T21:37:01Z</dc:date>
-    </item>
-    <item>
-      <title>ReleaseKit - Tue Dec 08 10:45:00 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37163-releasekit</link>
-      <description>Pre-upload checks for Google Play apps. Before you upload a release, ReleaseKit compares the built app bundle with your Play Console answers, your privacy policy and...
-
-vendor: ayush
-downloads: 9
-pricingModel: PAID
-xmlId: club.peacebridge.releasekit</description>
-      <pubDate>Tue, 08 Dec 2026 10:45:00 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37163-releasekit</guid>
-      <dc:date>2026-12-08T10:45:00Z</dc:date>
-    </item>
-    <item>
-      <title>Java Shield - Mon Dec 21 06:59:39 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37433-java-shield</link>
-      <description>Java Shield protects Java applications without leaving your IDE. Pick the JAR produced by Maven, Gradle or IntelliJ IDEA, choose the protections you need, and generate...
-
-vendor: Java Shield
-downloads: 47
-pricingModel: PAID
-xmlId: com.javashield.idea</description>
-      <pubDate>Mon, 21 Dec 2026 06:59:39 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37433-java-shield</guid>
-      <dc:date>2026-12-21T06:59:39Z</dc:date>
-    </item>
-    <item>
-      <title>BackendLab APM - Sat Dec 19 04:40:48 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37487-backendlab-apm</link>
-      <description>BackendLab APM is a local APM for Java web development. Start Tomcat or Spring Boot from IntelliJ IDEA the way you always do, and see every request with its response...
-
-vendor: backend-lab
-downloads: 21
-pricingModel: FREE
-xmlId: com.backendlab.apm</description>
-      <pubDate>Sat, 19 Dec 2026 04:40:48 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37487-backendlab-apm</guid>
-      <dc:date>2026-12-19T04:40:48Z</dc:date>
-    </item>
-    <item>
-      <title>Curator - Sun Dec 20 11:57:53 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37480-curator</link>
-      <description>Prettier formats your code. Curator curates it. One standard layout for React, React Native, Vue, Svelte, Angular, Flutter, SwiftUI, Jetpack Compose, Kotlin, Python...
-
-vendor: Curator
-downloads: 40
-pricingModel: FREE
-xmlId: dev.codecurator.curator</description>
-      <pubDate>Sun, 20 Dec 2026 11:57:53 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37480-curator</guid>
-      <dc:date>2026-12-20T11:57:53Z</dc:date>
-    </item>
-    <item>
-      <title>JVM Lens - Fri Dec 18 14:36:31 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37489-jvm-lens</link>
-      <description>Inspect Java collections at a breakpoint in IntelliJ IDEA. Select a local variable or argument in the JVM Lens tool window to explore its structure in the suspended...
-
-vendor: mephisto
-downloads: 11
-pricingModel: FREE
-xmlId: com.github.mephisto.jvm-lens</description>
-      <pubDate>Fri, 18 Dec 2026 14:36:31 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37489-jvm-lens</guid>
-      <dc:date>2026-12-18T14:36:31Z</dc:date>
-    </item>
-    <item>
-      <title>Modular Monolith - Fri Dec 18 12:16:24 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37485-modular-monolith</link>
-      <description>Modular Monolith helps PHP projects follow modular monolith rules and displays the module of the currently edited file in an editor banner. It highlights class imports...
-
-vendor: Maciej Kłak
-downloads: 11
-pricingModel: FREE
-xmlId: gilek.modular-monolith</description>
-      <pubDate>Fri, 18 Dec 2026 12:16:24 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37485-modular-monolith</guid>
-      <dc:date>2026-12-18T12:16:24Z</dc:date>
+      <dc:date>2026-12-21T13:27:20Z</dc:date>
     </item>
   </channel>
 </rss>
