@@ -6,6 +6,58 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Rattle and AnTT - Tue Dec 22 09:31:04 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37607-rattle-and-antt</link>
+      <description>Support for Rattle, a Rust-like, dependently-typed language, and for AnTT, the language of its contracts and proofs. The plugin highlights code, finds declarations...
+
+vendor: jonnyzzz.com
+downloads: 0
+pricingModel: FREE
+xmlId: com.jonnyzzz.rattle</description>
+      <pubDate>Tue, 22 Dec 2026 09:31:04 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37607-rattle-and-antt</guid>
+      <dc:date>2026-12-22T09:31:04Z</dc:date>
+    </item>
+    <item>
+      <title>Stripe &amp; Billing Config Guard - Sat Dec 05 02:18:04 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard</link>
+      <description>Stripe &amp;amp; Billing Config Guard brings 100% offline, pure-JVM Stripe and billing configuration scanning, 14-rule security and revenue-leak linting, interactive...
+
+vendor: GeminiNeon
+downloads: 2
+pricingModel: FREEMIUM
+xmlId: com.craftcamp.stripeguard</description>
+      <pubDate>Sat, 05 Dec 2026 02:18:04 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37038-stripe--billing-config-guard</guid>
+      <dc:date>2026-12-05T02:18:04Z</dc:date>
+    </item>
+    <item>
+      <title>LoomDraw for Excalidraw - Sun Dec 20 12:01:30 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37537-loomdraw-for-excalidraw</link>
+      <description>LoomDraw for Excalidraw brings a fast, 100% offline Excalidraw 0.18+ whiteboard directly into JetBrains IDEs with zero local HTTP ports, zero external CDN requests...
+
+vendor: Loomworks
+downloads: 1
+pricingModel: PAID
+xmlId: com.loomworks.excalidraw</description>
+      <pubDate>Sun, 20 Dec 2026 12:01:30 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37537-loomdraw-for-excalidraw</guid>
+      <dc:date>2026-12-20T12:01:30Z</dc:date>
+    </item>
+    <item>
+      <title>JJTemplate - Tue Dec 22 12:23:38 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37606-jjtemplate</link>
+      <description>Support for JJTemplate (*.jjt) files: syntax highlighting and completion.
+
+vendor: sibmaks
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.sibmaks.jjtemplate.idea</description>
+      <pubDate>Tue, 22 Dec 2026 12:23:38 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37606-jjtemplate</guid>
+      <dc:date>2026-12-22T12:23:38Z</dc:date>
+    </item>
+    <item>
       <title>KMP Swift Lens - Tue Dec 22 07:31:33 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37605-kmp-swift-lens</link>
       <description>See your Kotlin the way iOS sees it. For Kotlin Multiplatform developers whose shared code is used from Swift: find out what an API looks like on the other side while...
@@ -34,7 +86,7 @@ xmlId: io.github.ingaleniranjan365.prodproxy</description>
     <item>
       <title>ZeroLeak Secret &amp; PII Guard - Mon Dec 07 12:37:42 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37129-zeroleak-secret--pii-guard</link>
-      <description>ZeroLeak Secret &amp;amp; PII Guard is a 100% local, zero-egress EU PII and cloud secrets inspection, 1-click redaction, pre-commit gate, and GDPR Art. 32 audit...
+      <description>ZeroLeak Secret Scanner, DLP &amp;amp; EU PII Guard (GDPR / DSGVO Art. 32) — 100% offline, zero-egress Secret Scanner, API Key &amp;amp; EU PII inspector, 1-click redaction...
 
 vendor: Liebreich Software
 downloads: 3
@@ -47,7 +99,7 @@ xmlId: com.liebreichsoftware.zeroleak</description>
     <item>
       <title>BFSG &amp; WCAG 2.2 AA Live Guard - Mon Dec 07 12:48:40 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37130-bfsg--wcag-2-2-aa-live-guard</link>
-      <description>BFSG &amp;amp; WCAG 2.2 AA Live Guard provides 100% local, zero-egress static accessibility checking, 1-click quick-fixes (including an instant WCAG 2.2 AA nearest-color...
+      <description>BFSG, EAA (European Accessibility Act), BITV 2.0 &amp;amp; WCAG 2.2 AA Live Guard (A11y) — 100% local, zero-egress digital accessibility (Barrierefreiheit) static...
 
 vendor: Liebreich Software
 downloads: 3
@@ -60,7 +112,7 @@ xmlId: com.liebreich.bfsg</description>
     <item>
       <title>XRechnung 3.0 &amp; ZUGFeRD EN 16931 Live Validator - Mon Dec 07 12:49:54 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37131-xrechnung-3-0--zugferd-en-16931-live-validator</link>
-      <description>XRechnung 3.0 &amp;amp; ZUGFeRD EN 16931 Live Validator is a 100% offline, zero-egress E-Invoice validation, exact BigDecimal math reconciliation, Leitweg-ID verification...
+      <description>XRechnung 3.0, ZUGFeRD &amp;amp; E-Rechnung EN 16931 Live Validator (Pro) — 100% offline, zero-egress E-Invoicing inspection, exact BigDecimal math reconciliation...
 
 vendor: Liebreich Software
 downloads: 3
@@ -175,19 +227,6 @@ xmlId: org.cangnova.cangjie</description>
       <dc:date>2026-12-22T16:41:32Z</dc:date>
     </item>
     <item>
-      <title>Java Shield Free - Tue Dec 22 01:18:56 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37596-java-shield-free</link>
-      <description>Java Shield Free is the free edition of Java Shield: all protection features are enabled, with a simple local quota instead of a license key — 5 successful builds per...
-
-vendor: Java Shield Free
-downloads: 0
-pricingModel: FREE
-xmlId: com.javashield.idea.free</description>
-      <pubDate>Tue, 22 Dec 2026 01:18:56 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37596-java-shield-free</guid>
-      <dc:date>2026-12-22T01:18:56Z</dc:date>
-    </item>
-    <item>
       <title>web3coverage crypto - Tue Dec 22 05:02:07 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37601-web3coverage-crypto</link>
       <description>Crypto prices, news, market overview and token unlocks from web3coverage inside your IDE. Bitcoin price and 24h change in the status bar. Pick another coin in the...
@@ -225,45 +264,6 @@ xmlId: de.javamark.agent-sandbox</description>
       <pubDate>Tue, 22 Dec 2026 00:12:58 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37593-agent-sandbox</guid>
       <dc:date>2026-12-22T00:12:58Z</dc:date>
-    </item>
-    <item>
-      <title>Boundary for Database Tools - Fri Dec 18 12:46:25 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37486-boundary-for-database-tools</link>
-      <description>Connect to SQL Server through HashiCorp Boundary without copying a database password or starting a local proxy by hand. Sign in with your organization's OIDC provider...
-
-vendor: Homerun Technologies
-downloads: 1
-pricingModel: FREE
-xmlId: com.homeruntech.boundary</description>
-      <pubDate>Fri, 18 Dec 2026 12:46:25 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37486-boundary-for-database-tools</guid>
-      <dc:date>2026-12-18T12:46:25Z</dc:date>
-    </item>
-    <item>
-      <title>Firestore Rules Workbench - Tue Dec 22 19:39:14 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37353-firestore-rules-workbench</link>
-      <description>Detects authorization-behaviour changes between two Cloud Firestore Security Rules versions: runs your scenarios against the official local emulator and reports...
-
-vendor: Polymath Labs
-downloads: 1
-pricingModel: FREEMIUM
-xmlId: com.firestoreworkbench.idea</description>
-      <pubDate>Tue, 22 Dec 2026 19:39:14 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37353-firestore-rules-workbench</guid>
-      <dc:date>2026-12-22T19:39:14Z</dc:date>
-    </item>
-    <item>
-      <title>Retro Break - Mon Dec 21 22:04:59 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37567-retro-break</link>
-      <description>Take a break from the AI world and play old-school NES games inside your IDE. Open the Retro Break tool window on the right, or Tools | Take a Retro Break…, to see...
-
-vendor: issa loubani
-downloads: 0
-pricingModel: FREE
-xmlId: com.github.issaloubani.retrobreak</description>
-      <pubDate>Mon, 21 Dec 2026 22:04:59 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37567-retro-break</guid>
-      <dc:date>2026-12-21T22:04:59Z</dc:date>
     </item>
   </channel>
 </rss>
