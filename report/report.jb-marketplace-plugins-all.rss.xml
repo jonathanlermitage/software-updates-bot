@@ -6,6 +6,240 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Free Pascal - Thu Dec 24 02:48:25 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37511-free-pascal</link>
+      <description>Language support for Free Pascal, Lazarus and Delphi sources: syntax highlighting, navigation, completion, inspections, formatting, compilation with Free Pascal or...
+
+vendor: Mazlušek s.r.o.
+downloads: 3
+pricingModel: FREE
+xmlId: com.mazlusek.freepascal</description>
+      <pubDate>Thu, 24 Dec 2026 02:48:25 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37511-free-pascal</guid>
+      <dc:date>2026-12-24T02:48:25Z</dc:date>
+    </item>
+    <item>
+      <title>InfiniTint Lifetime - Wed Dec 23 22:33:22 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37619-infinitint-lifetime</link>
+      <description>InfiniTint recolors the theme you already use, in any color, with a single click. Pick a preset tint and the window chrome, the editor canvas, and the controls change...
+
+vendor: Tachi Labs
+downloads: 1
+pricingModel: FREEMIUM
+xmlId: dev.tachilabs.infinitint.lifetime</description>
+      <pubDate>Wed, 23 Dec 2026 22:33:22 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37619-infinitint-lifetime</guid>
+      <dc:date>2026-12-23T22:33:22Z</dc:date>
+    </item>
+    <item>
+      <title>Terminal Backend for Rex - Wed Dec 23 23:30:51 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37629-terminal-backend-for-rex</link>
+      <description>Terminal Backend for Rex replaces IntelliJ IDEA's built-in terminal backend with Rex by Superlogical, keeping your terminal sessions persistent across IDE restarts and...
+
+vendor: Dmitrii Protsenko
+downloads: 0
+pricingModel: FREE
+xmlId: com.github.nordcoderd.ijrex</description>
+      <pubDate>Wed, 23 Dec 2026 23:30:51 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37629-terminal-backend-for-rex</guid>
+      <dc:date>2026-12-23T23:30:51Z</dc:date>
+    </item>
+    <item>
+      <title>Blood - Wed Dec 23 23:42:26 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37683-blood</link>
+      <description>Unofficial editor support for Blood, a self-hosting systems programming language. Features Syntax highlighting for .blood files, including nested string interpolation...
+
+vendor: mhartington
+downloads: 0
+pricingModel: FREE
+xmlId: dev.mhartington.blood</description>
+      <pubDate>Wed, 23 Dec 2026 23:42:26 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37683-blood</guid>
+      <dc:date>2026-12-23T23:42:26Z</dc:date>
+    </item>
+    <item>
+      <title>SheetCraft Pro - Sat Dec 19 20:35:34 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37505-sheetcraft-pro</link>
+      <description>SheetCraft Pro is a fast, safe, fully local editor for Excel workbooks (.xlsx, .xlsm, .xls) inside every JetBrains IDE. Never takes over plain-text tables: delimited...
+
+vendor: Orbitech LLC
+downloads: 2
+pricingModel: PAID
+xmlId: com.orbitech.sheetcraft</description>
+      <pubDate>Sat, 19 Dec 2026 20:35:34 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37505-sheetcraft-pro</guid>
+      <dc:date>2026-12-19T20:35:34Z</dc:date>
+    </item>
+    <item>
+      <title>SchemaSight XSD/WSDL Pro - Sat Dec 19 04:07:07 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37507-schemasight-xsd-wsdl-pro</link>
+      <description>SchemaSight XSD/WSDL Pro adds a Schema Graph tab to XSD and WSDL files in every JetBrains IDE. It follows xs:include, xs:import and wsdl:import across local files...
+
+vendor: Orbitech LLC
+downloads: 1
+pricingModel: PAID
+xmlId: com.orbitech.schemasight</description>
+      <pubDate>Sat, 19 Dec 2026 04:07:07 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37507-schemasight-xsd-wsdl-pro</guid>
+      <dc:date>2026-12-19T04:07:07Z</dc:date>
+    </item>
+    <item>
+      <title>GigaLog Pro - Sat Dec 19 04:06:43 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37506-gigalog-pro</link>
+      <description>GigaLog Pro opens multi-gigabyte log files inside every JetBrains IDE without loading them into the editor, and turns JSON, NDJSON, logfmt and plain-text logs into a...
+
+vendor: Orbitech LLC
+downloads: 1
+pricingModel: PAID
+xmlId: dev.orbitech.gigalogpro</description>
+      <pubDate>Sat, 19 Dec 2026 04:06:43 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37506-gigalog-pro</guid>
+      <dc:date>2026-12-19T04:06:43Z</dc:date>
+    </item>
+    <item>
+      <title>CertVault Pro - Sat Dec 19 20:35:02 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37504-certvault-pro</link>
+      <description>CertVault Pro is a fast, native, 100% offline Keystore (JKS, PKCS12, BKS), multi-certificate PEM, and X.509 Certificate Studio for all JetBrains IDEs. Multi-Cert PEM...
+
+vendor: Orbitech LLC
+downloads: 2
+pricingModel: PAID
+xmlId: com.orbitech.certvault</description>
+      <pubDate>Sat, 19 Dec 2026 20:35:02 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37504-certvault-pro</guid>
+      <dc:date>2026-12-19T20:35:02Z</dc:date>
+    </item>
+    <item>
+      <title>Ada Files - Wed Dec 23 22:39:28 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37682-ada-files</link>
+      <description>Ada Files teaches IntelliJ IDEA, CLion, PyCharm and the other JetBrains IDEs (2025.1 and newer) to read Ada source files (.adb, .ads, .ada) and GNAT project files...
+
+vendor: Oskuvi
+downloads: 0
+pricingModel: PAID
+xmlId: com.npcoding.adafiles</description>
+      <pubDate>Wed, 23 Dec 2026 22:39:28 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37682-ada-files</guid>
+      <dc:date>2026-12-23T22:39:28Z</dc:date>
+    </item>
+    <item>
+      <title>LoomColor - Color Highlighter Pro - Tue Dec 22 13:51:46 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37615-loomcolor--color-highlighter-pro</link>
+      <description>LoomColor - Color Highlighter Pro is a high-performance, universal color preview and conversion engine for every JetBrains IDE. Built 100% offline on public IntelliJ...
+
+vendor: Loomworks
+downloads: 0
+pricingModel: PAID
+xmlId: com.loomworks.colorhighlighter</description>
+      <pubDate>Tue, 22 Dec 2026 13:51:46 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37615-loomcolor--color-highlighter-pro</guid>
+      <dc:date>2026-12-22T13:51:46Z</dc:date>
+    </item>
+    <item>
+      <title>Neon PCAP Studio - Wed Dec 23 01:12:40 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37632-neon-pcap-studio</link>
+      <description>100% Local, Offline PCAP &amp;amp; PCAPNG (.pcap / .pcapng / .cap) Packet Capture Viewer, Protocol Dissector &amp;amp; Sanitizer for IntelliJ IDEA, PyCharm, WebStorm, GoLand...
+
+vendor: Neon DevTools
+downloads: 0
+pricingModel: FREE
+xmlId: xyz.io99.devtools.pcap.studio</description>
+      <pubDate>Wed, 23 Dec 2026 01:12:40 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37632-neon-pcap-studio</guid>
+      <dc:date>2026-12-23T01:12:40Z</dc:date>
+    </item>
+    <item>
+      <title>JavaLib Academy - Wed Dec 23 10:02:42 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37652-javalib-academy</link>
+      <description>Practice Java with 510 exercises in Russian. Choose a task in the JavaLib Academy tool window, edit Main.java, and compare your output with the expected result. Find...
+
+vendor: JavaLib Academy
+downloads: 0
+pricingModel: FREE
+xmlId: academy.javalib.practice</description>
+      <pubDate>Wed, 23 Dec 2026 10:02:42 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37652-javalib-academy</guid>
+      <dc:date>2026-12-23T10:02:42Z</dc:date>
+    </item>
+    <item>
+      <title>ConfigDrift - Env &amp; Config Drift Inspector - Wed Dec 23 08:49:03 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37646-configdrift--env--config-drift-inspector</link>
+      <description>ConfigDrift - Env &amp;amp; Config Drift Inspector Keep .env, .env.example, docker-compose.yml, application.yml and config/*.json in sync. ConfigDrift compares your...
+
+vendor: Meriadol
+downloads: 0
+pricingModel: FREE
+xmlId: com.meriadol.configdrift</description>
+      <pubDate>Wed, 23 Dec 2026 08:49:03 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37646-configdrift--env--config-drift-inspector</guid>
+      <dc:date>2026-12-23T08:49:03Z</dc:date>
+    </item>
+    <item>
+      <title>ComposeGuard - Docker Compose &amp; Dockerfile Security Inspector - Wed Dec 23 10:24:45 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37654-composeguard--docker-compose--dockerfile-security-inspector</link>
+      <description>ComposeGuard - Docker Compose &amp;amp; Dockerfile Security Inspector Catch Docker Compose and Dockerfile mistakes before they reach production. ComposeGuard inspects...
+
+vendor: Meriadol
+downloads: 0
+pricingModel: FREE
+xmlId: com.meriadol.composeguard</description>
+      <pubDate>Wed, 23 Dec 2026 10:24:45 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37654-composeguard--docker-compose--dockerfile-security-inspector</guid>
+      <dc:date>2026-12-23T10:24:45Z</dc:date>
+    </item>
+    <item>
+      <title>ApiSpecGuard - OpenAPI &amp; Swagger Security &amp; Quality Inspector - Wed Dec 23 11:30:29 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37657-apispecguard--openapi--swagger-security--quality-inspector</link>
+      <description>ApiSpecGuard - OpenAPI &amp;amp; Swagger Security &amp;amp; Quality Inspector Find insecure and incomplete OpenAPI / Swagger specifications while you edit them. ApiSpecGuard...
+
+vendor: Meriadol
+downloads: 0
+pricingModel: FREE
+xmlId: com.meriadol.apispecguard</description>
+      <pubDate>Wed, 23 Dec 2026 11:30:29 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37657-apispecguard--openapi--swagger-security--quality-inspector</guid>
+      <dc:date>2026-12-23T11:30:29Z</dc:date>
+    </item>
+    <item>
+      <title>SqlGuard - SQL Security, Migration &amp; Quality Inspector - Wed Dec 23 21:35:52 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37681-sqlguard--sql-security-migration--quality-inspector</link>
+      <description>SqlGuard - SQL Security, Migration &amp;amp; Query Quality Inspector Catch dangerous SQL, risky migrations and injection patterns while you edit .sql files. SqlGuard...
+
+vendor: Meriadol
+downloads: 0
+pricingModel: FREE
+xmlId: com.meriadol.sqlguard</description>
+      <pubDate>Wed, 23 Dec 2026 21:35:52 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37681-sqlguard--sql-security-migration--quality-inspector</guid>
+      <dc:date>2026-12-23T21:35:52Z</dc:date>
+    </item>
+    <item>
+      <title>Workbench for R - Wed Dec 23 21:23:11 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37679-workbench-for-r</link>
+      <description>Run R line by line in your IDE, with plots, variables and data tables beside the code. Works with current R versions. Ctrl+Enter runs the statement at the caret and...
+
+vendor: MaxStudio
+downloads: 0
+pricingModel: FREE
+xmlId: dev.rworkbench</description>
+      <pubDate>Wed, 23 Dec 2026 21:23:11 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37679-workbench-for-r</guid>
+      <dc:date>2026-12-23T21:23:11Z</dc:date>
+    </item>
+    <item>
+      <title>MdTranslator - Wed Dec 23 23:43:47 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37658-mdtranslator</link>
+      <description>JetBrains IDE plugin that adds a Translated Preview tab to Markdown files, translating them with the provider of your choice: LLMs (OpenAI-compatible, Claude, Gemini...
+
+vendor: mgalbis
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.mgalbis.mdtranslator</description>
+      <pubDate>Wed, 23 Dec 2026 23:43:47 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37658-mdtranslator</guid>
+      <dc:date>2026-12-23T23:43:47Z</dc:date>
+    </item>
+    <item>
       <title>SpannerCG MCP Bridge (Unofficial) - Wed Dec 23 15:55:45 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37655-spannercg-mcp-bridge-unofficial-</link>
       <description>Makes SpannerCG available as an MCP server for your open projects, so AI agents in IntelliJ IDEA, Android Studio, and other JetBrains IDEs can search your codebase...
@@ -19,7 +253,7 @@ xmlId: dev.kobachi.jetbrains.spannercg-mcp-bridge</description>
       <dc:date>2026-12-23T15:55:45Z</dc:date>
     </item>
     <item>
-      <title>Daedalyze - Wed Dec 23 16:43:14 UTC 2026</title>
+      <title>Daedalyze - Thu Dec 24 01:11:38 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37673-daedalyze</link>
       <description>See what your coding agents load, what they actually use, and what is broken in their setup. Daedalyze analyses the agent harness of the open project (CLAUDE.md...
 
@@ -27,243 +261,9 @@ vendor: DAEDALyze
 downloads: 0
 pricingModel: FREE
 xmlId: io.github.naruhin.daedalyze</description>
-      <pubDate>Wed, 23 Dec 2026 16:43:14 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 01:11:38 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37673-daedalyze</guid>
-      <dc:date>2026-12-23T16:43:14Z</dc:date>
-    </item>
-    <item>
-      <title>Vexlang Support - Wed Dec 23 07:42:21 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37641-vexlang-support</link>
-      <description>Support for the Vex programming language: highlighting of .vx files, with brackets and comments, errors as you type, hover, go to definition, find references, rename...
-
-vendor: Vexlang
-downloads: 0
-pricingModel: FREE
-xmlId: org.vexlang.jetbrains</description>
-      <pubDate>Wed, 23 Dec 2026 07:42:21 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37641-vexlang-support</guid>
-      <dc:date>2026-12-23T07:42:21Z</dc:date>
-    </item>
-    <item>
-      <title>Clean Log - Wed Dec 23 01:04:47 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37631-clean-log</link>
-      <description>Makes the log in the Run and Debug consoles easier to read, with no setup. Colors by level: ERROR, WARN, INFO and DEBUG stand out from each other. Origin labels: each...
-
-vendor: gsnog
-downloads: 0
-pricingModel: FREE
-xmlId: br.loglimpo</description>
-      <pubDate>Wed, 23 Dec 2026 01:04:47 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37631-clean-log</guid>
-      <dc:date>2026-12-23T01:04:47Z</dc:date>
-    </item>
-    <item>
-      <title>Embedded Browser - Wed Dec 23 00:45:41 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37630-embedded-browser</link>
-      <description>Embeds a Chromium-based browser (JCEF) directly inside the IDE as a tool window. Address bar with URL completion and web search Back, forward, reload and home...
-
-vendor: GaryDS
-downloads: 0
-pricingModel: FREE
-xmlId: com.GaryDS.embeddedbrowser</description>
-      <pubDate>Wed, 23 Dec 2026 00:45:41 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37630-embedded-browser</guid>
-      <dc:date>2026-12-23T00:45:41Z</dc:date>
-    </item>
-    <item>
-      <title>LoadTest Bridge Runner - Wed Dec 23 09:42:00 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37648-loadtest-bridge-runner</link>
-      <description>LoadTest Bridge Runner launches load-test scripts from the IDE and shows a compact results table after each run. It is compatible with Grafana k6, TypeScript and...
-
-vendor: Pixel &amp; Frame Studio
-downloads: 0
-pricingModel: FREE
-xmlId: com.pixelframe.k6tswsl</description>
-      <pubDate>Wed, 23 Dec 2026 09:42:00 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37648-loadtest-bridge-runner</guid>
-      <dc:date>2026-12-23T09:42:00Z</dc:date>
-    </item>
-    <item>
-      <title>XSD &amp; WSDL Schema Navigator - Wed Dec 23 09:43:12 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37649-xsd--wsdl-schema-navigator</link>
-      <description>Navigate multi-file XSD and WSDL schema trees used in banking and EU e-invoicing. The plugin follows xs:include, xs:import, and wsdl:import across a workspace folder...
-
-vendor: Pixel &amp; Frame Studio
-downloads: 0
-pricingModel: FREE
-xmlId: com.pixelframe.xsdmultifile</description>
-      <pubDate>Wed, 23 Dec 2026 09:43:12 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37649-xsd--wsdl-schema-navigator</guid>
-      <dc:date>2026-12-23T09:43:12Z</dc:date>
-    </item>
-    <item>
-      <title>Blood Language - Wed Dec 23 20:15:46 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37676-blood-language</link>
-      <description>Support for Blood, a systems language with typed failures, services and contracts. The plugin highlights code, finds declarations and usages, renames, completes names...
-
-vendor: jonnyzzz.com
-downloads: 0
-pricingModel: FREE
-xmlId: com.jonnyzzz.blood</description>
-      <pubDate>Wed, 23 Dec 2026 20:15:46 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37676-blood-language</guid>
-      <dc:date>2026-12-23T20:15:46Z</dc:date>
-    </item>
-    <item>
-      <title>IdiomCheck - English Collocation Checker - Sun Dec 20 19:34:49 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37550-idiomcheck--english-collocation-checker</link>
-      <description>Does your English copy sound translated? IdiomCheck scores listing copy, outreach letters, README text, UI strings and template text for native-sounding English, right...
-
-vendor: Chenghan Yang
-downloads: 1
-pricingModel: FREE
-xmlId: com.danielverse.idiomcheck</description>
-      <pubDate>Sun, 20 Dec 2026 19:34:49 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37550-idiomcheck--english-collocation-checker</guid>
-      <dc:date>2026-12-20T19:34:49Z</dc:date>
-    </item>
-    <item>
-      <title>Mizar DevTools - Wed Dec 23 10:05:46 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37653-mizar-devtools</link>
-      <description>Create, preview and build Mizar projects in WebStorm and IntelliJ IDEA. The plugin interface is in Simplified Chinese. Choose New Project → Mizar to start from the...
-
-vendor: Mizar
-downloads: 0
-pricingModel: FREE
-xmlId: dev.mizar.tools</description>
-      <pubDate>Wed, 23 Dec 2026 10:05:46 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37653-mizar-devtools</guid>
-      <dc:date>2026-12-23T10:05:46Z</dc:date>
-    </item>
-    <item>
-      <title>Database SQL Projects - Fri Dec 18 02:43:26 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37472-database-sql-projects</link>
-      <description>Database SQL Projects brings SQL Server database projects (.sqlproj) to IntelliJ IDEA, DataGrip, PyCharm and WebStorm: the workflow of the VS Code SQL Database...
-
-vendor: Bahizi
-downloads: 1
-pricingModel: FREE
-xmlId: com.bahizi.oss.jb.database-sql-projects</description>
-      <pubDate>Fri, 18 Dec 2026 02:43:26 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37472-database-sql-projects</guid>
-      <dc:date>2026-12-18T02:43:26Z</dc:date>
-    </item>
-    <item>
-      <title>Flux Icon Preview - Wed Dec 23 09:53:29 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37650-flux-icon-preview</link>
-      <description>Preview Flux icons in Dart code completion while building Flutter interfaces. Type FIcons. to browse icon shapes alongside their names. The Dart field icon stays on...
-
-vendor: Bui Thanh Hai
-downloads: 0
-pricingModel: FREE
-xmlId: dev.fluxicon.studio.preview</description>
-      <pubDate>Wed, 23 Dec 2026 09:53:29 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37650-flux-icon-preview</guid>
-      <dc:date>2026-12-23T09:53:29Z</dc:date>
-    </item>
-    <item>
-      <title>CSV Grid - Wed Dec 23 07:23:28 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37640-csv-grid</link>
-      <description>Edit CSV files in a table that stays in sync with the text editor. Open a comma-separated .csv file to see the grid by default. Switch to the text tab at any time and...
-
-vendor: Inkstone
-downloads: 0
-pricingModel: FREE
-xmlId: local.csvgrid</description>
-      <pubDate>Wed, 23 Dec 2026 07:23:28 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37640-csv-grid</guid>
-      <dc:date>2026-12-23T07:23:28Z</dc:date>
-    </item>
-    <item>
-      <title>Inkstone Markdown - Wed Dec 23 07:24:49 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37639-inkstone-markdown</link>
-      <description>Edit Markdown visually and offline, with your original Markdown file as the source. Write in a formatted document, reveal markup on the current line, or use source and...
-
-vendor: Inkstone
-downloads: 0
-pricingModel: FREE
-xmlId: dev.inkstone.markdown</description>
-      <pubDate>Wed, 23 Dec 2026 07:24:49 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37639-inkstone-markdown</guid>
-      <dc:date>2026-12-23T07:24:49Z</dc:date>
-    </item>
-    <item>
-      <title>Embedded Windows Terminal - Wed Dec 23 04:30:52 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37618-embedded-windows-terminal</link>
-      <description>Embeds a real Windows Terminal window inside an IntelliJ IDEA tool window. 在 IntelliJ IDEA 右侧工具窗口中嵌入真正的 Windows Terminal。.
-
-vendor: Embedded Windows Terminal
-downloads: 0
-pricingModel: FREE
-xmlId: dev.ewt.embedded-windows-terminal</description>
-      <pubDate>Wed, 23 Dec 2026 04:30:52 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37618-embedded-windows-terminal</guid>
-      <dc:date>2026-12-23T04:30:52Z</dc:date>
-    </item>
-    <item>
-      <title>Flink Jobs &amp; Cluster Monitor - Wed Dec 23 21:15:13 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37678-flink-jobs--cluster-monitor</link>
-      <description>Apache Flink jobs, job graph, exceptions, checkpoints and logs inside your IDE: connect to a Flink cluster, watch and control its jobs, jump from a failed job's stack...
-
-vendor: Superior Actors
-downloads: 0
-pricingModel: PAID
-xmlId: com.superioractors.flink</description>
-      <pubDate>Wed, 23 Dec 2026 21:15:13 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37678-flink-jobs--cluster-monitor</guid>
-      <dc:date>2026-12-23T21:15:13Z</dc:date>
-    </item>
-    <item>
-      <title>Hoghm - Wed Dec 23 18:38:42 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37674-hoghm</link>
-      <description>Workflows for your AI coding agents. Hoghm is multi-agent orchestration inside your IDE. It runs a plan with several AI agents, such as Codex, Claude Code, Gemini...
-
-vendor: William Molodchenko
-downloads: 0
-pricingModel: FREE
-xmlId: dev.hoghm.idea</description>
-      <pubDate>Wed, 23 Dec 2026 18:38:42 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37674-hoghm</guid>
-      <dc:date>2026-12-23T18:38:42Z</dc:date>
-    </item>
-    <item>
-      <title>Atelier Flyway Migration Guard - Wed Dec 23 22:01:37 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37584-atelier-flyway-migration-guard</link>
-      <description>Compare local Flyway versioned SQL migration folders before merging or releasing. Detect normalized duplicate versions, baseline file changes and competing additions...
-
-vendor: Atelier Lab
-downloads: 1
-pricingModel: FREE
-xmlId: com.atelierlab.flywaymigrationguard</description>
-      <pubDate>Wed, 23 Dec 2026 22:01:37 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37584-atelier-flyway-migration-guard</guid>
-      <dc:date>2026-12-23T22:01:37Z</dc:date>
-    </item>
-    <item>
-      <title>Road Scenario Files - Wed Dec 23 21:35:51 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37680-road-scenario-files</link>
-      <description>Files that end in .xosc (a driving scenario) and .xodr (the road network it drives on) are plain XML, and the editor does not know them. This plugin tells the editor...
-
-vendor: Oskuvi
-downloads: 0
-pricingModel: PAID
-xmlId: com.npcoding.roadscenariofiles</description>
-      <pubDate>Wed, 23 Dec 2026 21:35:51 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37680-road-scenario-files</guid>
-      <dc:date>2026-12-23T21:35:51Z</dc:date>
-    </item>
-    <item>
-      <title>Branch Stash: Changes Stay With Their Branch - Tue Dec 22 19:51:09 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37622-branch-stash-changes-stay-with-their-branch</link>
-      <description>Switch branch with uncommitted changes, and your work stays with the branch it belongs to. Branch Stash parks your uncommitted changes on the branch you leave and...
-
-vendor: Sonneblom Studio
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: studio.sonneblom.branchstash</description>
-      <pubDate>Tue, 22 Dec 2026 19:51:09 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37622-branch-stash-changes-stay-with-their-branch</guid>
-      <dc:date>2026-12-22T19:51:09Z</dc:date>
+      <dc:date>2026-12-24T01:11:38Z</dc:date>
     </item>
   </channel>
 </rss>
