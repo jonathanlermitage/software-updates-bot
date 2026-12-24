@@ -6,12 +6,38 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>ShardLens for Elasticsearch - Wed Dec 23 13:15:50 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37662-shardlens-for-elasticsearch</link>
+      <description>An Elasticsearch client and management tool: search, browse and edit Elastic data (including log indices) in versions 6.x to 9.x without leaving your IDE, and generate...
+
+vendor: Kuljeet Khatri
+downloads: 0
+pricingModel: FREE
+xmlId: io.shardlens.console</description>
+      <pubDate>Wed, 23 Dec 2026 13:15:50 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37662-shardlens-for-elasticsearch</guid>
+      <dc:date>2026-12-23T13:15:50Z</dc:date>
+    </item>
+    <item>
+      <title>Gitective - Thu Dec 24 06:31:13 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37501-gitective</link>
+      <description>Trace a line back to the Git commit that changed it. Right-click in the editor and choose Gitective to inspect the author, message and history. Show a temporary inline...
+
+vendor: Doğu Yılmaz
+downloads: 4
+pricingModel: FREE
+xmlId: com.doguyilmaz.gitective</description>
+      <pubDate>Thu, 24 Dec 2026 06:31:13 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37501-gitective</guid>
+      <dc:date>2026-12-24T06:31:13Z</dc:date>
+    </item>
+    <item>
       <title>Free Pascal - Thu Dec 24 02:48:25 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37511-free-pascal</link>
       <description>Language support for Free Pascal, Lazarus and Delphi sources: syntax highlighting, navigation, completion, inspections, formatting, compilation with Free Pascal or...
 
 vendor: Mazlušek s.r.o.
-downloads: 3
+downloads: 4
 pricingModel: FREE
 xmlId: com.mazlusek.freepascal</description>
       <pubDate>Thu, 24 Dec 2026 02:48:25 GMT</pubDate>
@@ -24,7 +50,7 @@ xmlId: com.mazlusek.freepascal</description>
       <description>InfiniTint recolors the theme you already use, in any color, with a single click. Pick a preset tint and the window chrome, the editor canvas, and the controls change...
 
 vendor: Tachi Labs
-downloads: 1
+downloads: 2
 pricingModel: FREEMIUM
 xmlId: dev.tachilabs.infinitint.lifetime</description>
       <pubDate>Wed, 23 Dec 2026 22:33:22 GMT</pubDate>
@@ -37,7 +63,7 @@ xmlId: dev.tachilabs.infinitint.lifetime</description>
       <description>Terminal Backend for Rex replaces IntelliJ IDEA's built-in terminal backend with Rex by Superlogical, keeping your terminal sessions persistent across IDE restarts and...
 
 vendor: Dmitrii Protsenko
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: com.github.nordcoderd.ijrex</description>
       <pubDate>Wed, 23 Dec 2026 23:30:51 GMT</pubDate>
@@ -128,7 +154,7 @@ xmlId: com.npcoding.adafiles</description>
       <description>LoomColor - Color Highlighter Pro is a high-performance, universal color preview and conversion engine for every JetBrains IDE. Built 100% offline on public IntelliJ...
 
 vendor: Loomworks
-downloads: 0
+downloads: 1
 pricingModel: PAID
 xmlId: com.loomworks.colorhighlighter</description>
       <pubDate>Tue, 22 Dec 2026 13:51:46 GMT</pubDate>
@@ -136,17 +162,17 @@ xmlId: com.loomworks.colorhighlighter</description>
       <dc:date>2026-12-22T13:51:46Z</dc:date>
     </item>
     <item>
-      <title>Neon PCAP Studio - Wed Dec 23 01:12:40 UTC 2026</title>
+      <title>Neon PCAP Studio - Thu Dec 24 03:54:01 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37632-neon-pcap-studio</link>
       <description>100% Local, Offline PCAP &amp;amp; PCAPNG (.pcap / .pcapng / .cap) Packet Capture Viewer, Protocol Dissector &amp;amp; Sanitizer for IntelliJ IDEA, PyCharm, WebStorm, GoLand...
 
 vendor: Neon DevTools
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: xyz.io99.devtools.pcap.studio</description>
-      <pubDate>Wed, 23 Dec 2026 01:12:40 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 03:54:01 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37632-neon-pcap-studio</guid>
-      <dc:date>2026-12-23T01:12:40Z</dc:date>
+      <dc:date>2026-12-24T03:54:01Z</dc:date>
     </item>
     <item>
       <title>JavaLib Academy - Wed Dec 23 10:02:42 UTC 2026</title>
@@ -232,38 +258,12 @@ xmlId: dev.rworkbench</description>
       <description>JetBrains IDE plugin that adds a Translated Preview tab to Markdown files, translating them with the provider of your choice: LLMs (OpenAI-compatible, Claude, Gemini...
 
 vendor: mgalbis
-downloads: 0
+downloads: 3
 pricingModel: FREE
 xmlId: io.github.mgalbis.mdtranslator</description>
       <pubDate>Wed, 23 Dec 2026 23:43:47 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37658-mdtranslator</guid>
       <dc:date>2026-12-23T23:43:47Z</dc:date>
-    </item>
-    <item>
-      <title>SpannerCG MCP Bridge (Unofficial) - Wed Dec 23 15:55:45 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37655-spannercg-mcp-bridge-unofficial-</link>
-      <description>Makes SpannerCG available as an MCP server for your open projects, so AI agents in IntelliJ IDEA, Android Studio, and other JetBrains IDEs can search your codebase...
-
-vendor: kobachi
-downloads: 0
-pricingModel: FREE
-xmlId: dev.kobachi.jetbrains.spannercg-mcp-bridge</description>
-      <pubDate>Wed, 23 Dec 2026 15:55:45 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37655-spannercg-mcp-bridge-unofficial-</guid>
-      <dc:date>2026-12-23T15:55:45Z</dc:date>
-    </item>
-    <item>
-      <title>Daedalyze - Thu Dec 24 01:11:38 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37673-daedalyze</link>
-      <description>See what your coding agents load, what they actually use, and what is broken in their setup. Daedalyze analyses the agent harness of the open project (CLAUDE.md...
-
-vendor: DAEDALyze
-downloads: 0
-pricingModel: FREE
-xmlId: io.github.naruhin.daedalyze</description>
-      <pubDate>Thu, 24 Dec 2026 01:11:38 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37673-daedalyze</guid>
-      <dc:date>2026-12-24T01:11:38Z</dc:date>
     </item>
   </channel>
 </rss>
