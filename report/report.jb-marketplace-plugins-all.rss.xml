@@ -6,6 +6,188 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>QueryMeter - Cloud-SQL Cost &amp; Warehouse Guard - Tue Dec 22 04:15:19 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37526-querymeter--cloud-sql-cost--warehouse-guard</link>
+      <description>Stop accidental $50–$500 cloud warehouse scans before hitting Cmd+Enter. QueryMeter is a 100% local, zero-egress pre-execution cost, partition-pruning, and...
+
+vendor: Pastorion Studio
+downloads: 2
+pricingModel: PAID
+xmlId: com.querymeter.guard</description>
+      <pubDate>Tue, 22 Dec 2026 04:15:19 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37526-querymeter--cloud-sql-cost--warehouse-guard</guid>
+      <dc:date>2026-12-22T04:15:19Z</dc:date>
+    </item>
+    <item>
+      <title>QueueGuard - Kafka, RabbitMQ &amp; SQS Outage Guard - Sun Dec 20 03:44:08 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37529-queueguard--kafka-rabbitmq--sqs-outage-guard</link>
+      <description>Catch Kafka, RabbitMQ, AWS SQS, and Redis production outages at edit time before they page on-call. QueueGuard is a 100% offline, zero-egress static production-outage...
+
+vendor: Pastorion Studio
+downloads: 1
+pricingModel: PAID
+xmlId: com.queueguard.ide</description>
+      <pubDate>Sun, 20 Dec 2026 03:44:08 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37529-queueguard--kafka-rabbitmq--sqs-outage-guard</guid>
+      <dc:date>2026-12-20T03:44:08Z</dc:date>
+    </item>
+    <item>
+      <title>TemporalGuard - Workflow Determinism &amp; Replay Guard - Sun Dec 20 02:29:06 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37528-temporalguard--workflow-determinism--replay-guard</link>
+      <description>Catch Temporal.io NonDeterministicException and replay-breaking workflow edits before they hit production. TemporalGuard is a 100% offline, zero-egress static...
+
+vendor: Pastorion Studio
+downloads: 1
+pricingModel: PAID
+xmlId: com.temporalguard.ide</description>
+      <pubDate>Sun, 20 Dec 2026 02:29:06 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37528-temporalguard--workflow-determinism--replay-guard</guid>
+      <dc:date>2026-12-20T02:29:06Z</dc:date>
+    </item>
+    <item>
+      <title>MCP Request - Thu Dec 24 23:44:47 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37724-mcp-request</link>
+      <description>Connect to any Model Context Protocol (MCP) server from your IDE, run its tools by hand, and see exactly what goes over the wire. MCP servers give AI models tools...
+
+vendor: furkankayam
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.furkankayam.mcp-request</description>
+      <pubDate>Thu, 24 Dec 2026 23:44:47 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37724-mcp-request</guid>
+      <dc:date>2026-12-24T23:44:47Z</dc:date>
+    </item>
+    <item>
+      <title>DeepSeek Status - Fri Dec 25 00:22:51 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37723-deepseek-status</link>
+      <description>DeepSeek Status keeps DeepSeek API pricing and account balance visible directly in the IDE status bar. Peak vs. Off-Peak pricing windows calculated locally in UTC...
+
+vendor: Hayden Moritz
+downloads: 0
+pricingModel: FREE
+xmlId: com.github.moritzhayden.deepseekstatus</description>
+      <pubDate>Fri, 25 Dec 2026 00:22:51 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37723-deepseek-status</guid>
+      <dc:date>2026-12-25T00:22:51Z</dc:date>
+    </item>
+    <item>
+      <title>Agent Status Line - Thu Dec 24 22:22:25 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37722-agent-status-line</link>
+      <description>See context size and rate limits of your coding agents right under the terminal: Claude Code, Codex and Antigravity CLI in one panel. Context in tokens against your...
+
+vendor: vicont
+downloads: 0
+pricingModel: FREE
+xmlId: com.vicont.agentstatusline</description>
+      <pubDate>Thu, 24 Dec 2026 22:22:25 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37722-agent-status-line</guid>
+      <dc:date>2026-12-24T22:22:25Z</dc:date>
+    </item>
+    <item>
+      <title>Keel Local Metadata - Thu Dec 24 09:51:10 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37702-keel-local-metadata</link>
+      <description>Review Keel project metadata in a trusted local IntelliJ IDEA project. Open Tools &amp;gt; Keel: Inspect Local Metadata to see bounded architecture, review-only...
+
+vendor: uniqueoss
+downloads: 0
+pricingModel: FREE
+xmlId: com.uniqueoss.keel</description>
+      <pubDate>Thu, 24 Dec 2026 09:51:10 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37702-keel-local-metadata</guid>
+      <dc:date>2026-12-24T09:51:10Z</dc:date>
+    </item>
+    <item>
+      <title>Infinite AI Workflow - Thu Dec 24 19:23:05 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37714-infinite-ai-workflow</link>
+      <description>Accounts switch automatically. Your task keeps going. Each time an account reaches its usage limit, Infinite AI Workflow automatically switches to the next available...
+
+vendor: Darklight
+downloads: 0
+pricingModel: FREE
+xmlId: com.darklight.infiniteAIWorkflow</description>
+      <pubDate>Thu, 24 Dec 2026 19:23:05 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37714-infinite-ai-workflow</guid>
+      <dc:date>2026-12-24T19:23:05Z</dc:date>
+    </item>
+    <item>
+      <title>Intended - Tue Dec 15 22:34:05 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37393-intended</link>
+      <description>Run and debug Intended tests from the editor, with a test tree that goes down to each given, when and then step. Gutter icons next to every intent(...) and...
+
+vendor: Michael Chau
+downloads: 1
+pricingModel: FREE
+xmlId: com.intendedjs.intended</description>
+      <pubDate>Tue, 15 Dec 2026 22:34:05 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37393-intended</guid>
+      <dc:date>2026-12-15T22:34:05Z</dc:date>
+    </item>
+    <item>
+      <title>Email - Thu Dec 24 19:45:53 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37689-email</link>
+      <description>RFC 5322, MIME, and MBOX email language support for JetBrains IDEs (RubyMine, IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider, and more). Syntax highlighting for .eml...
+
+vendor: Mario Zaizar
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.mariozaizar.email</description>
+      <pubDate>Thu, 24 Dec 2026 19:45:53 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37689-email</guid>
+      <dc:date>2026-12-24T19:45:53Z</dc:date>
+    </item>
+    <item>
+      <title>Location Block Tester - Thu Dec 24 13:26:07 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37707-location-block-tester</link>
+      <description>Type a URL and see which nginx server and location block handles it, and why. No running nginx, no reload, no network. The winner and the reason: exact match, longest...
+
+vendor: SND
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.sndiger.locationtester</description>
+      <pubDate>Thu, 24 Dec 2026 13:26:07 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37707-location-block-tester</guid>
+      <dc:date>2026-12-24T13:26:07Z</dc:date>
+    </item>
+    <item>
+      <title>MigraLint - Thu Dec 24 07:41:08 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37696-migralint</link>
+      <description>MigraLint is an advisory static SQL and schema migration linter for JetBrains IDEs. It inspects SQL migration scripts and schema definitions locally in your editor to...
+
+vendor: HagAli
+downloads: 0
+pricingModel: FREE
+xmlId: com.hagalistudio.migralint</description>
+      <pubDate>Thu, 24 Dec 2026 07:41:08 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37696-migralint</guid>
+      <dc:date>2026-12-24T07:41:08Z</dc:date>
+    </item>
+    <item>
+      <title>Drizzle Lens: Drizzle ORM Schema Viewer &amp; ER Diagram - Fri Dec 18 16:35:50 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37490-drizzle-lens-drizzle-orm-schema-viewer--er-diagram</link>
+      <description>See your Drizzle ORM schema as an ER diagram, right next to the code. Drizzle Lens reads the pgTable, mysqlTable and sqliteTable declarations in your TypeScript and...
+
+vendor: Hoa Pham
+downloads: 1
+pricingModel: FREE
+xmlId: dev.hoapham.drizzlelens</description>
+      <pubDate>Fri, 18 Dec 2026 16:35:50 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37490-drizzle-lens-drizzle-orm-schema-viewer--er-diagram</guid>
+      <dc:date>2026-12-18T16:35:50Z</dc:date>
+    </item>
+    <item>
+      <title>Changelist Behavior - Thu Dec 24 13:48:05 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37705-changelist-behavior</link>
+      <description>Follow the active editor file in the Commit tree and jump to declarations in local diffs. Both options are available under Changelist Behavior in the Commit tool...
+
+vendor: shuryak
+downloads: 0
+pricingModel: FREE
+xmlId: com.github.shuryak.changelistbehavior</description>
+      <pubDate>Thu, 24 Dec 2026 13:48:05 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37705-changelist-behavior</guid>
+      <dc:date>2026-12-24T13:48:05Z</dc:date>
+    </item>
+    <item>
       <title>Dotnet Tools Manager - Thu Dec 24 09:35:57 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37691-dotnet-tools-manager</link>
       <description>Manage local .NET tools in dotnet-tools.json with NuGet package information.
@@ -82,188 +264,6 @@ xmlId: dev.codexreview.cli</description>
       <pubDate>Tue, 22 Dec 2026 01:32:25 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37597-ai-code</guid>
       <dc:date>2026-12-22T01:32:25Z</dc:date>
-    </item>
-    <item>
-      <title>LexunTools - Thu Dec 24 03:32:56 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37686-lexuntools</link>
-      <description>New version updated!! New feature: 1. Added the function of automatically generating Java entity classes and related files 2. Added automatic mapping database to...
-
-vendor: 皓哲 郑
-downloads: 0
-pricingModel: FREE
-xmlId: com.lexun.lexun-plugin-version2</description>
-      <pubDate>Thu, 24 Dec 2026 03:32:56 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37686-lexuntools</guid>
-      <dc:date>2026-12-24T03:32:56Z</dc:date>
-    </item>
-    <item>
-      <title>EnvLens - .env &amp; Config Inspector - Thu Dec 24 14:38:12 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37710-envlens--env--config-inspector</link>
-      <description>EnvLens keeps .env, .env.example and every other environment file in sync — and catches the missing or broken variable before it becomes a deployment incident. It is a...
-
-vendor: Ohtoson
-downloads: 0
-pricingModel: FREE
-xmlId: com.ohtoson.envlens</description>
-      <pubDate>Thu, 24 Dec 2026 14:38:12 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37710-envlens--env--config-inspector</guid>
-      <dc:date>2026-12-24T14:38:12Z</dc:date>
-    </item>
-    <item>
-      <title>Jobs &amp; Bundles for Databricks - Thu Dec 24 14:37:29 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37709-jobs--bundles-for-databricks</link>
-      <description>Databricks jobs, runs, Asset Bundles, pipelines and Unity Catalog inside your IDE: see why a run failed and jump from the traceback to your code, find the task that...
-
-vendor: Superior Actors
-downloads: 0
-pricingModel: PAID
-xmlId: com.superioractors.databricks</description>
-      <pubDate>Thu, 24 Dec 2026 14:37:29 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37709-jobs--bundles-for-databricks</guid>
-      <dc:date>2026-12-24T14:37:29Z</dc:date>
-    </item>
-    <item>
-      <title>Commit Hook Message: Fill the Commit Box from prepare-commit-msg - Thu Dec 24 07:23:46 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37694-commit-hook-message-fill-the-commit-box-from-prepare-commit-msg</link>
-      <description>Your prepare-commit-msg hook finally works in the IDE commit box. Commit Hook Message runs the repository's prepare-commit-msg hook and puts what it writes (a ticket...
-
-vendor: Sonneblom Studio
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: studio.sonneblom.commithook</description>
-      <pubDate>Thu, 24 Dec 2026 07:23:46 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37694-commit-hook-message-fill-the-commit-box-from-prepare-commit-msg</guid>
-      <dc:date>2026-12-24T07:23:46Z</dc:date>
-    </item>
-    <item>
-      <title>Excluded Folders Everywhere: One Exclude List for Every Project - Thu Dec 24 07:25:13 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37695-excluded-folders-everywhere-one-exclude-list-for-every-project</link>
-      <description>Mark .venv, dist, node_modules and other folders as Excluded in every project, once. Set your list of folder names in Settings; Excluded Folders Everywhere applies it...
-
-vendor: Sonneblom Studio
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: studio.sonneblom.excludeall</description>
-      <pubDate>Thu, 24 Dec 2026 07:25:13 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37695-excluded-folders-everywhere-one-exclude-list-for-every-project</guid>
-      <dc:date>2026-12-24T07:25:13Z</dc:date>
-    </item>
-    <item>
-      <title>Kafka Workbench - Topics, Consumer Lag and Messages - Thu Dec 24 01:03:16 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37685-kafka-workbench--topics-consumer-lag-and-messages</link>
-      <description>Kafka Workbench is a fast, read-first Apache Kafka diagnostic tool window for JetBrains IDEs. See what your topics and consumer groups are actually doing without...
-
-vendor: wappkit Labs
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: com.wappkit.kafka.workbench</description>
-      <pubDate>Thu, 24 Dec 2026 01:03:16 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37685-kafka-workbench--topics-consumer-lag-and-messages</guid>
-      <dc:date>2026-12-24T01:03:16Z</dc:date>
-    </item>
-    <item>
-      <title>Line Endings Guard: No More Whole-File Diffs - Thu Dec 24 07:22:21 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37693-line-endings-guard-no-more-whole-file-diffs</link>
-      <description>Stops the "whole file changed" diff before it reaches your commit. Line Endings Guard checks the files you are about to commit. If a file mixes LF and CRLF line...
-
-vendor: Sonneblom Studio
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: studio.sonneblom.linesendingsguard</description>
-      <pubDate>Thu, 24 Dec 2026 07:22:21 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37693-line-endings-guard-no-more-whole-file-diffs</guid>
-      <dc:date>2026-12-24T07:22:21Z</dc:date>
-    </item>
-    <item>
-      <title>Spark Jobs &amp; Cluster Monitor - Thu Dec 24 14:34:58 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37701-spark-jobs--cluster-monitor</link>
-      <description>Apache Spark jobs, stages, SQL plans, errors and spark-submit inside your IDE: connect to a Spark UI, History Server or YARN, see why an application is slow or why it...
-
-vendor: Superior Actors
-downloads: 0
-pricingModel: PAID
-xmlId: com.superioractors.spark</description>
-      <pubDate>Thu, 24 Dec 2026 14:34:58 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37701-spark-jobs--cluster-monitor</guid>
-      <dc:date>2026-12-24T14:34:58Z</dc:date>
-    </item>
-    <item>
-      <title>Safe Amend: Fix the Last Commit Message - Thu Dec 24 07:20:32 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37692-safe-amend-fix-the-last-commit-message</link>
-      <description>Fix the message of your last commit without touching a file, and see at once if it was already pushed. Safe Amend adds a tool window with your recent commits. Select...
-
-vendor: Sonneblom Studio
-downloads: 0
-pricingModel: FREEMIUM
-xmlId: studio.sonneblom.safeamend</description>
-      <pubDate>Thu, 24 Dec 2026 07:20:32 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37692-safe-amend-fix-the-last-commit-message</guid>
-      <dc:date>2026-12-24T07:20:32Z</dc:date>
-    </item>
-    <item>
-      <title>Stages &amp; Apps for Snowflake - Thu Dec 24 17:12:08 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37712-stages--apps-for-snowflake</link>
-      <description>Snowflake query profile, query history, stages, tasks and snowflake.yml inside your IDE: see which operator makes a query slow, compare two runs of it, jump from the...
-
-vendor: Superior Actors
-downloads: 0
-pricingModel: PAID
-xmlId: com.superioractors.snowflake</description>
-      <pubDate>Thu, 24 Dec 2026 17:12:08 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37712-stages--apps-for-snowflake</guid>
-      <dc:date>2026-12-24T17:12:08Z</dc:date>
-    </item>
-    <item>
-      <title>ShardLens for Elasticsearch - Wed Dec 23 13:15:50 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37662-shardlens-for-elasticsearch</link>
-      <description>An Elasticsearch client and management tool: search, browse and edit Elastic data (including log indices) in versions 6.x to 9.x without leaving your IDE, and generate...
-
-vendor: Kuljeet Khatri
-downloads: 0
-pricingModel: FREE
-xmlId: io.shardlens.console</description>
-      <pubDate>Wed, 23 Dec 2026 13:15:50 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37662-shardlens-for-elasticsearch</guid>
-      <dc:date>2026-12-23T13:15:50Z</dc:date>
-    </item>
-    <item>
-      <title>Gitective - Thu Dec 24 06:31:13 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37501-gitective</link>
-      <description>Trace a line back to the Git commit that changed it. Right-click in the editor and choose Gitective to inspect the author, message and history. Show a temporary inline...
-
-vendor: Doğu Yılmaz
-downloads: 4
-pricingModel: FREE
-xmlId: com.doguyilmaz.gitective</description>
-      <pubDate>Thu, 24 Dec 2026 06:31:13 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37501-gitective</guid>
-      <dc:date>2026-12-24T06:31:13Z</dc:date>
-    </item>
-    <item>
-      <title>Free Pascal - Thu Dec 24 02:48:25 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37511-free-pascal</link>
-      <description>Language support for Free Pascal, Lazarus and Delphi sources: syntax highlighting, navigation, completion, inspections, formatting, compilation with Free Pascal or...
-
-vendor: Mazlušek s.r.o.
-downloads: 4
-pricingModel: FREE
-xmlId: com.mazlusek.freepascal</description>
-      <pubDate>Thu, 24 Dec 2026 02:48:25 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37511-free-pascal</guid>
-      <dc:date>2026-12-24T02:48:25Z</dc:date>
-    </item>
-    <item>
-      <title>InfiniTint Lifetime - Thu Dec 24 20:40:32 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37619-infinitint-lifetime</link>
-      <description>InfiniTint recolors the theme you already use, in any color, with a single click. Pick a preset tint and the window chrome, the editor canvas, and the controls change...
-
-vendor: Tachi Labs
-downloads: 2
-pricingModel: FREEMIUM
-xmlId: dev.tachilabs.infinitint.lifetime</description>
-      <pubDate>Thu, 24 Dec 2026 20:40:32 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37619-infinitint-lifetime</guid>
-      <dc:date>2026-12-24T20:40:32Z</dc:date>
     </item>
   </channel>
 </rss>
