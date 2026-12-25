@@ -6,6 +6,45 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Large File Workbench - Thu Dec 24 08:39:38 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37699-large-file-workbench</link>
+      <description>Large File Workbench is a read-only, local-first, format-aware large-file viewing, search, and analysis workbench integrated into the central JetBrains IDE Editor...
+
+vendor: Vasylenko Denys
+downloads: 0
+pricingModel: FREEMIUM
+xmlId: io.github.largefileworkbench</description>
+      <pubDate>Thu, 24 Dec 2026 08:39:38 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37699-large-file-workbench</guid>
+      <dc:date>2026-12-24T08:39:38Z</dc:date>
+    </item>
+    <item>
+      <title>RevClamp CordonKey IDE - Fri Dec 25 04:25:51 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37661-revclamp-cordonkey-ide</link>
+      <description>Zero-egress local secret guard for JetBrains IDEs. RevClamp CordonKey IDE runs 100% locally inside your IDE JVM with zero outbound network APIs, protecting API keys...
+
+vendor: RevClamp
+downloads: 2
+pricingModel: PAID
+xmlId: com.revclamp.cordonkey.ide</description>
+      <pubDate>Fri, 25 Dec 2026 04:25:51 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37661-revclamp-cordonkey-ide</guid>
+      <dc:date>2026-12-25T04:25:51Z</dc:date>
+    </item>
+    <item>
+      <title>RevClamp CertLens IDE - Wed Dec 23 16:42:30 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37672-revclamp-certlens-ide</link>
+      <description>Zero-egress local X.509 certificate, keystore, and CSR inspector for JetBrains IDEs. Replaces external KeyStore Explorer windows and manual openssl commands with...
+
+vendor: RevClamp
+downloads: 1
+pricingModel: PAID
+xmlId: com.revclamp.certlens.ide</description>
+      <pubDate>Wed, 23 Dec 2026 16:42:30 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37672-revclamp-certlens-ide</guid>
+      <dc:date>2026-12-23T16:42:30Z</dc:date>
+    </item>
+    <item>
       <title>QueryMeter - Cloud-SQL Cost &amp; Warehouse Guard - Tue Dec 22 04:15:19 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37526-querymeter--cloud-sql-cost--warehouse-guard</link>
       <description>Stop accidental $50–$500 cloud warehouse scans before hitting Cmd+Enter. QueryMeter is a 100% local, zero-egress pre-execution cost, partition-pruning, and...
@@ -63,7 +102,7 @@ xmlId: io.github.furkankayam.mcp-request</description>
       <description>DeepSeek Status keeps DeepSeek API pricing and account balance visible directly in the IDE status bar. Peak vs. Off-Peak pricing windows calculated locally in UTC...
 
 vendor: Hayden Moritz
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: com.github.moritzhayden.deepseekstatus</description>
       <pubDate>Fri, 25 Dec 2026 00:22:51 GMT</pubDate>
@@ -97,7 +136,7 @@ xmlId: com.uniqueoss.keel</description>
       <dc:date>2026-12-24T09:51:10Z</dc:date>
     </item>
     <item>
-      <title>Infinite AI Workflow - Thu Dec 24 19:23:05 UTC 2026</title>
+      <title>Infinite AI Workflow - Fri Dec 25 09:02:34 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37714-infinite-ai-workflow</link>
       <description>Accounts switch automatically. Your task keeps going. Each time an account reaches its usage limit, Infinite AI Workflow automatically switches to the next available...
 
@@ -105,9 +144,9 @@ vendor: Darklight
 downloads: 0
 pricingModel: FREE
 xmlId: com.darklight.infiniteAIWorkflow</description>
-      <pubDate>Thu, 24 Dec 2026 19:23:05 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 09:02:34 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37714-infinite-ai-workflow</guid>
-      <dc:date>2026-12-24T19:23:05Z</dc:date>
+      <dc:date>2026-12-25T09:02:34Z</dc:date>
     </item>
     <item>
       <title>Intended - Tue Dec 15 22:34:05 UTC 2026</title>
@@ -193,7 +232,7 @@ xmlId: com.github.shuryak.changelistbehavior</description>
       <description>Manage local .NET tools in dotnet-tools.json with NuGet package information.
 
 vendor: Enner Pérez
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: com.dotnettoolsmanager</description>
       <pubDate>Thu, 24 Dec 2026 09:35:57 GMT</pubDate>
@@ -206,7 +245,7 @@ xmlId: com.dotnettoolsmanager</description>
       <description>Configurable world clock in the status bar. Any number of IANA time zones with your own labels, add/remove/reorder in Settings &amp;gt; Appearance &amp;gt; World Clock...
 
 vendor: Brian Ward
-downloads: 0
+downloads: 2
 pricingModel: FREE
 xmlId: ie.sumoward.worldclock</description>
       <pubDate>Thu, 24 Dec 2026 19:16:07 GMT</pubDate>
@@ -214,56 +253,17 @@ xmlId: ie.sumoward.worldclock</description>
       <dc:date>2026-12-24T19:16:07Z</dc:date>
     </item>
     <item>
-      <title>Redstone - Thu Dec 24 16:38:41 UTC 2026</title>
+      <title>Redstone - Fri Dec 25 06:09:06 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37711-redstone</link>
       <description>Navigate Redstone beans in Paper plugins written in Kotlin or Java. Jump from a bean to the places that receive it Optional icons for parameters, events, commands and...
 
 vendor: mrjimin
-downloads: 0
-pricingModel: FREE
-xmlId: io.github.mrjimin.redstone</description>
-      <pubDate>Thu, 24 Dec 2026 16:38:41 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37711-redstone</guid>
-      <dc:date>2026-12-24T16:38:41Z</dc:date>
-    </item>
-    <item>
-      <title>Maximus Atlas VAPT Scanner - Thu Dec 24 06:29:19 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37690-maximus-atlas-vapt-scanner</link>
-      <description>Scan early, fix as you develop: elevate your security posture Integrating security checks early in your development lifecycle helps you pass security reviews...
-
-vendor: Maximus Atlas
-downloads: 0
-pricingModel: FREE
-xmlId: com.maximusatlas.vapt</description>
-      <pubDate>Thu, 24 Dec 2026 06:29:19 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37690-maximus-atlas-vapt-scanner</guid>
-      <dc:date>2026-12-24T06:29:19Z</dc:date>
-    </item>
-    <item>
-      <title>Roc Community - Thu Dec 24 14:48:22 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37704-roc-community</link>
-      <description>Support for the Roc programming language. Code intelligence comes from the language server in the roc compiler. This is a community plugin. It is not an official...
-
-vendor: Roc Community
-downloads: 0
-pricingModel: FREE
-xmlId: org.roc.community.intellij-roc</description>
-      <pubDate>Thu, 24 Dec 2026 14:48:22 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37704-roc-community</guid>
-      <dc:date>2026-12-24T14:48:22Z</dc:date>
-    </item>
-    <item>
-      <title>AI Code - Tue Dec 22 01:32:25 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37597-ai-code</link>
-      <description>AI Code runs Codex CLI in IntelliJ IDEA's built-in Terminal. Open multiple tabs with separate sessions and choose between two local Codex profiles. Switch between...
-
-vendor: Bagdad03
 downloads: 1
 pricingModel: FREE
-xmlId: dev.codexreview.cli</description>
-      <pubDate>Tue, 22 Dec 2026 01:32:25 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37597-ai-code</guid>
-      <dc:date>2026-12-22T01:32:25Z</dc:date>
+xmlId: io.github.mrjimin.redstone</description>
+      <pubDate>Fri, 25 Dec 2026 06:09:06 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37711-redstone</guid>
+      <dc:date>2026-12-25T06:09:06Z</dc:date>
     </item>
   </channel>
 </rss>
