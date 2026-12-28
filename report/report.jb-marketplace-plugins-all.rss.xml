@@ -6,12 +6,25 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>PipelineSmith - Jenkins Pipeline Tools - Mon Dec 28 07:09:24 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37688-pipelinesmith--jenkins-pipeline-tools</link>
+      <description>PipelineSmith is a fast Jenkinsfile linter and Jenkins Pipeline validator for JetBrains IDEs — check unsaved Jenkinsfiles against your own Jenkins server in ~800 ms...
+
+vendor: FANCOOL Dev Tools
+downloads: 3
+pricingModel: FREEMIUM
+xmlId: dev.pipelinesmith</description>
+      <pubDate>Mon, 28 Dec 2026 07:09:24 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37688-pipelinesmith--jenkins-pipeline-tools</guid>
+      <dc:date>2026-12-28T07:09:24Z</dc:date>
+    </item>
+    <item>
       <title>Direnv Vault Pro - Sun Dec 27 16:09:35 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37748-direnv-vault-pro</link>
       <description>Direnv Vault Pro — Offline .envrc Loader by Geetesh Gupta — Fast, zero-leak .env and .envrc loader for JetBrains IDEs with multi-module hierarchy resolution &amp;amp...
 
 vendor: Side Hustle Solutions
-downloads: 12
+downloads: 35
 pricingModel: PAID
 xmlId: com.gg.plugins.direnv</description>
       <pubDate>Sun, 27 Dec 2026 16:09:35 GMT</pubDate>
@@ -24,7 +37,7 @@ xmlId: com.gg.plugins.direnv</description>
       <description>Commit Guardrails &amp;amp; Secret Shield by Geetesh Gupta — 100% offline pre-commit guardrails with zero false positives on test fixtures: excludePaths globs...
 
 vendor: Side Hustle Solutions
-downloads: 19
+downloads: 43
 pricingModel: FREEMIUM
 xmlId: com.gg.plugins.commitguardrails</description>
       <pubDate>Sun, 27 Dec 2026 16:09:11 GMT</pubDate>
@@ -37,7 +50,7 @@ xmlId: com.gg.plugins.commitguardrails</description>
       <description>Comprehensive messaging infrastructure management, diagnostics, and testing workbench for RabbitMQ, Apache Kafka, and Redis Streams directly inside JetBrains IDEs...
 
 vendor: Vasylenko Denys
-downloads: 15
+downloads: 19
 pricingModel: FREEMIUM
 xmlId: io.github.messagingworkbench</description>
       <pubDate>Fri, 25 Dec 2026 16:07:19 GMT</pubDate>
@@ -50,7 +63,7 @@ xmlId: io.github.messagingworkbench</description>
       <description>Displays an error when non-null fields are not set when calling a Lombok @Builder or @SuperBuilder A field must be set on the builder call when it is a primitive...
 
 vendor: Book-of-time
-downloads: 16
+downloads: 17
 pricingModel: FREE
 xmlId: io.github.book-of-time.lombok-builder-helper-plus</description>
       <pubDate>Fri, 25 Dec 2026 21:38:46 GMT</pubDate>
@@ -63,7 +76,7 @@ xmlId: io.github.book-of-time.lombok-builder-helper-plus</description>
       <description>See how many lines were added and deleted without opening a diff. Git Line Stats displays line counts directly in your IDE’s Git interface, making it easier to review...
 
 vendor: anonimizer_me
-downloads: 10
+downloads: 11
 pricingModel: FREE
 xmlId: io.github.gitlinestats</description>
       <pubDate>Fri, 25 Dec 2026 19:00:14 GMT</pubDate>
@@ -76,7 +89,7 @@ xmlId: io.github.gitlinestats</description>
       <description>Swap config files without leaving your IDE. Keep your development, test and staging configs in one folder and pick the one you need from the toolbar. Config Swap...
 
 vendor: Config Swap
-downloads: 14
+downloads: 21
 pricingModel: FREE
 xmlId: com.emrahokic.configswap</description>
       <pubDate>Fri, 25 Dec 2026 17:51:35 GMT</pubDate>
@@ -89,7 +102,7 @@ xmlId: com.emrahokic.configswap</description>
       <description>DataGrid Pro brings fast, non-intrusive spreadsheet editing and large-file inspection directly into JetBrains IDEs — without hijacking native CSV/TSV file...
 
 vendor: shuclaw
-downloads: 10
+downloads: 14
 pricingModel: PAID
 xmlId: com.datagridpro.editor</description>
       <pubDate>Fri, 25 Dec 2026 01:52:30 GMT</pubDate>
@@ -102,7 +115,7 @@ xmlId: com.datagridpro.editor</description>
       <description>Supports Blood 0.0.25. Blood language support for IntelliJ IDEA: highlighting, navigation, type-aware completion, safe refactorings, running and testing for .blood...
 
 vendor: Skanavi Labs
-downloads: 15
+downloads: 18
 pricingModel: FREE
 xmlId: com.skanavi.bloodlines</description>
       <pubDate>Fri, 25 Dec 2026 13:07:55 GMT</pubDate>
@@ -115,7 +128,7 @@ xmlId: com.skanavi.bloodlines</description>
       <description>Ukrainian menus for IntelliJ-based IDEs: most of the main menu and context menus, action names, common buttons, and the Keymap and language settings pages. About 3,100...
 
 vendor: Trophy Apps
-downloads: 9
+downloads: 15
 pricingModel: FREE
 xmlId: com.trophyapps.languagepack.uk.menus</description>
       <pubDate>Thu, 24 Dec 2026 08:17:03 GMT</pubDate>
@@ -123,17 +136,17 @@ xmlId: com.trophyapps.languagepack.uk.menus</description>
       <dc:date>2026-12-24T08:17:03Z</dc:date>
     </item>
     <item>
-      <title>LayerFence - Fri Dec 25 10:02:46 UTC 2026</title>
+      <title>LayerFence - Mon Dec 28 07:14:07 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37745-layerfence</link>
       <description>See Deptrac violations as soon as the code changes, not after the CI job fails. Marks the class name that breaks a layer rule and says which layer must not depend on...
 
 vendor: Roman Dykyi
-downloads: 9
+downloads: 10
 pricingModel: FREE
 xmlId: io.github.dykyi-roman.layerfence</description>
-      <pubDate>Fri, 25 Dec 2026 10:02:46 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 07:14:07 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37745-layerfence</guid>
-      <dc:date>2026-12-25T10:02:46Z</dc:date>
+      <dc:date>2026-12-28T07:14:07Z</dc:date>
     </item>
     <item>
       <title>ZigBerg - Fri Dec 25 16:37:46 UTC 2026</title>
@@ -141,7 +154,7 @@ xmlId: io.github.dykyi-roman.layerfence</description>
       <description>ZigBerg brings first-class Zig and ZON language support to JetBrains IDEs (2026.2+) — powered by the built-in IntelliJ Platform LSP client and ZLS, with zero extra LSP...
 
 vendor: ZigBerg
-downloads: 10
+downloads: 16
 pricingModel: FREE
 xmlId: com.highcora.zigberg</description>
       <pubDate>Fri, 25 Dec 2026 16:37:46 GMT</pubDate>
@@ -154,7 +167,7 @@ xmlId: com.highcora.zigberg</description>
       <description>News ticker for your uncommitted code. Put off committing, and your status bar goes to breaking news. Headlines report your uncommitted lines, the hours since your...
 
 vendor: ahin042
-downloads: 22
+downloads: 31
 pricingModel: FREE
 xmlId: dev.commitnews</description>
       <pubDate>Sat, 26 Dec 2026 16:12:17 GMT</pubDate>
@@ -167,7 +180,7 @@ xmlId: dev.commitnews</description>
       <description>Search Maven Central without leaving your IDE, then drop the dependency straight into your build file. Atelier Central Search is a lightweight Maven Central search and...
 
 vendor: Atelier Lab
-downloads: 8
+downloads: 11
 pricingModel: FREE
 xmlId: com.atelierlab.centralsearch</description>
       <pubDate>Fri, 25 Dec 2026 04:40:50 GMT</pubDate>
@@ -175,17 +188,17 @@ xmlId: com.atelierlab.centralsearch</description>
       <dc:date>2026-12-25T04:40:50Z</dc:date>
     </item>
     <item>
-      <title>suraes - Sat Dec 26 05:15:51 UTC 2026</title>
+      <title>Suraes - Mon Dec 28 09:05:53 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37762-suraes</link>
-      <description>Language support for suraes, a statically typed, compiled language, in IntelliJ IDEA, Android Studio and the other JetBrains IDEs. Syntax highlighting for .sur files...
+      <description>Language support for Suraes, a statically typed, compiled language, in IntelliJ IDEA, Android Studio and the other JetBrains IDEs. Syntax highlighting for .sur files...
 
 vendor: suraes
-downloads: 28
+downloads: 34
 pricingModel: FREE
 xmlId: io.github.ilhamelmujib.suraes</description>
-      <pubDate>Sat, 26 Dec 2026 05:15:51 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 09:05:53 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37762-suraes</guid>
-      <dc:date>2026-12-26T05:15:51Z</dc:date>
+      <dc:date>2026-12-28T09:05:53Z</dc:date>
     </item>
     <item>
       <title>Stat Peek: Data File Viewer - Fri Dec 25 03:06:49 UTC 2026</title>
@@ -193,7 +206,7 @@ xmlId: io.github.ilhamelmujib.suraes</description>
       <description>Open data files from SPSS, Stata, SAS, R and MATLAB as tables, without those programs. Click a file to see its rows, with the variable labels under the column names...
 
 vendor: MaxStudio
-downloads: 11
+downloads: 15
 pricingModel: FREE
 xmlId: dev.statpeek</description>
       <pubDate>Fri, 25 Dec 2026 03:06:49 GMT</pubDate>
@@ -206,7 +219,7 @@ xmlId: dev.statpeek</description>
       <description>Open Windows event logs (.evtx) as a table, also on macOS and Linux. Click a log to see its events with time, event ID, level, source and data. Search and sort all...
 
 vendor: MaxStudio
-downloads: 9
+downloads: 13
 pricingModel: FREE
 xmlId: dev.eventpeek</description>
       <pubDate>Fri, 25 Dec 2026 03:08:17 GMT</pubDate>
@@ -219,7 +232,7 @@ xmlId: dev.eventpeek</description>
       <description>See Graphviz .dot and .gv files as you type, and find your way in graphs with thousands of nodes. Graphviz is included, so there is nothing to install. Search for a...
 
 vendor: MaxStudio
-downloads: 9
+downloads: 13
 pricingModel: FREE
 xmlId: dev.graphwalk</description>
       <pubDate>Fri, 25 Dec 2026 03:12:16 GMT</pubDate>
@@ -232,7 +245,7 @@ xmlId: dev.graphwalk</description>
       <description>Open Python data files as tables, without Python. Click a pickle file to see the DataFrame, array or model inside. The file is only read. Nothing in it is ever run...
 
 vendor: MaxStudio
-downloads: 9
+downloads: 14
 pricingModel: FREE
 xmlId: dev.picklepeek</description>
       <pubDate>Fri, 25 Dec 2026 03:13:22 GMT</pubDate>
@@ -245,25 +258,12 @@ xmlId: dev.picklepeek</description>
       <description>ZeroLeak Secret &amp;amp; PII Guard Lite is a 100% free, offline, zero-egress EU PII (GDPR / DSGVO), DLP, and cloud secrets inspection, 1-click redaction, and pre-commit...
 
 vendor: Liebreich Software
-downloads: 16
+downloads: 25
 pricingModel: FREE
 xmlId: com.liebreichsoftware.zeroleak.lite</description>
       <pubDate>Sun, 27 Dec 2026 07:10:30 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37739-zeroleak-secret--pii-guard-lite</guid>
       <dc:date>2026-12-27T07:10:30Z</dc:date>
-    </item>
-    <item>
-      <title>BFSG &amp; WCAG 2.2 AA Guard Lite - Sun Dec 27 07:10:38 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37740-bfsg--wcag-2-2-aa-guard-lite</link>
-      <description>BFSG &amp;amp; WCAG 2.2 AA Guard Lite is a 100% free, local, zero-egress static accessibility checker (BFSG, EAA, BITV 2.0 &amp;amp; Barrierefreiheit) with 1-click quick-fixes...
-
-vendor: Liebreich Software
-downloads: 16
-pricingModel: FREE
-xmlId: com.liebreich.bfsg.lite</description>
-      <pubDate>Sun, 27 Dec 2026 07:10:38 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37740-bfsg--wcag-2-2-aa-guard-lite</guid>
-      <dc:date>2026-12-27T07:10:38Z</dc:date>
     </item>
   </channel>
 </rss>
