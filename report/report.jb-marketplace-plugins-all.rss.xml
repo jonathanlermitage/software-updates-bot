@@ -6,264 +6,264 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
-      <title>PipelineSmith - Jenkins Pipeline Tools - Mon Dec 28 07:09:24 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37688-pipelinesmith--jenkins-pipeline-tools</link>
-      <description>PipelineSmith is a fast Jenkinsfile linter and Jenkins Pipeline validator for JetBrains IDEs — check unsaved Jenkinsfiles against your own Jenkins server in ~800 ms...
+      <title>SiGo - Sat Dec 26 20:20:27 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37806-sigo</link>
+      <description>Support for SiGo, the Go compiler for bare-metal microcontrollers. Configures the project's Go SDK (GOROOT) from sigoc root and keeps it current. Terminals keep your...
 
-vendor: FANCOOL Dev Tools
+vendor: SiGo
+downloads: 2
+pricingModel: FREE
+xmlId: dev.si-go.sigo-support-plugin</description>
+      <pubDate>Sat, 26 Dec 2026 20:20:27 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37806-sigo</guid>
+      <dc:date>2026-12-26T20:20:27Z</dc:date>
+    </item>
+    <item>
+      <title>sqlcj - Sun Dec 27 18:53:28 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37854-sqlcj</link>
+      <description>See SQL errors while you type, and jump between a PostgreSQL query and its generated Java method. sqlcj generates type-safe Java code from PostgreSQL queries. This...
+
+vendor: sqlcj
+downloads: 0
+pricingModel: FREE
+xmlId: org.sqlcj</description>
+      <pubDate>Sun, 27 Dec 2026 18:53:28 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37854-sqlcj</guid>
+      <dc:date>2026-12-27T18:53:28Z</dc:date>
+    </item>
+    <item>
+      <title>HelloLua - Sun Dec 27 07:35:51 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37817-hellolua</link>
+      <description>HelloLua for IntelliJ IDEA Lua language support with type inference and debugging, maintained by Hello Group for current IntelliJ IDEA versions. Features: • Syntax...
+
+vendor: MLN Lua emmylua
+downloads: 1
+pricingModel: FREE
+xmlId: com.hellogroup.lua</description>
+      <pubDate>Sun, 27 Dec 2026 07:35:51 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37817-hellolua</guid>
+      <dc:date>2026-12-27T07:35:51Z</dc:date>
+    </item>
+    <item>
+      <title>Custom Folder Order - Mon Dec 28 08:20:36 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37871-custom-folder-order</link>
+      <description>Sort folders in the Project view using custom per-directory ordering rules. Supports global folder patterns, directory-specific overrides, an Arrange Subfolders dialog...
+
+vendor: LTuiz
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.iggzq.customfolderorder</description>
+      <pubDate>Mon, 28 Dec 2026 08:20:36 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37871-custom-folder-order</guid>
+      <dc:date>2026-12-28T08:20:36Z</dc:date>
+    </item>
+    <item>
+      <title>CodeTwill - Sat Dec 26 08:42:53 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37790-codetwill</link>
+      <description>CodeTwill is an open-source coding assistant for Java, Kotlin and Python. Its interface is in Simplified Chinese. Choose a model for chat and a separate model for...
+
+vendor: 01Steve993
+downloads: 2
+pricingModel: FREE
+xmlId: dev.luke.assistant</description>
+      <pubDate>Sat, 26 Dec 2026 08:42:53 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37790-codetwill</guid>
+      <dc:date>2026-12-26T08:42:53Z</dc:date>
+    </item>
+    <item>
+      <title>Pipeline Desk for Jenkins - Mon Dec 28 16:47:31 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37885-pipeline-desk-for-jenkins</link>
+      <description>Browse jobs, start builds and read pipeline logs without leaving your JetBrains IDE. Works with your Jenkins® server. Browse views, folders, jobs and branches, and...
+
+vendor: Manuel Mašlonka
+downloads: 0
+pricingModel: FREE
+xmlId: com.maslonka.jenkins-ci</description>
+      <pubDate>Mon, 28 Dec 2026 16:47:31 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37885-pipeline-desk-for-jenkins</guid>
+      <dc:date>2026-12-28T16:47:31Z</dc:date>
+    </item>
+    <item>
+      <title>Bun Tests in the Gutter - Fri Dec 25 20:37:09 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37775-bun-tests-in-the-gutter</link>
+      <description>Run bun test from the editor gutter and see the results in the test tree. Gutter icons for describe, test and it. Run a single test, a block, a file or a directory...
+
+vendor: whoismatteo
+downloads: 1
+pricingModel: FREE
+xmlId: io.github.bertuz.bun-test-runner</description>
+      <pubDate>Fri, 25 Dec 2026 20:37:09 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37775-bun-tests-in-the-gutter</guid>
+      <dc:date>2026-12-25T20:37:09Z</dc:date>
+    </item>
+    <item>
+      <title>Libs First - Mon Dec 28 10:43:07 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37878-libs-first</link>
+      <description>Starts the Java applications you run from the IDE faster, by putting the libraries before the compiled folders on the class path. Java searches the class path from the...
+
+vendor: Mehmet Akif Kaya
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.akifkaya0.libsfirst</description>
+      <pubDate>Mon, 28 Dec 2026 10:43:07 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37878-libs-first</guid>
+      <dc:date>2026-12-28T10:43:07Z</dc:date>
+    </item>
+    <item>
+      <title>Clean View - Sun Dec 27 19:12:09 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37855-clean-view</link>
+      <description>A distraction-free reading panel for the file you have open. Clean View shows the current file, or any text you paste, in a plain panel: one font, one color, a white...
+
+vendor: furkankayam
+downloads: 0
+pricingModel: FREE
+xmlId: io.github.furkankayam.clean-view</description>
+      <pubDate>Sun, 27 Dec 2026 19:12:09 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37855-clean-view</guid>
+      <dc:date>2026-12-27T19:12:09Z</dc:date>
+    </item>
+    <item>
+      <title>STL Viewer &amp; 3D Model Preview - Mon Dec 28 01:21:56 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35911-stl-viewer--3d-model-preview</link>
+      <description>Open STL, OBJ, PLY, 3MF, GLB and glTF files (.stl, .obj, .ply, .3mf, .glb, .gltf) as 3D models in an editor tab of IntelliJ IDEA, PyCharm, WebStorm, CLion, Rider and...
+
+vendor: Zovo
+downloads: 4
+pricingModel: FREE
+xmlId: zovo.model-viewer</description>
+      <pubDate>Mon, 28 Dec 2026 01:21:56 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35911-stl-viewer--3d-model-preview</guid>
+      <dc:date>2026-12-28T01:21:56Z</dc:date>
+    </item>
+    <item>
+      <title>XLSX Viewer &amp; CSV Viewer - Mon Dec 28 01:21:58 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35923-xlsx-viewer--csv-viewer</link>
+      <description>Open .xlsx, .xls, .ods, .csv and .parquet files in one fast, read-only table: large workbooks show their first rows before the whole sheet is read, with sheet tabs...
+
+vendor: Zovo
 downloads: 3
-pricingModel: FREEMIUM
-xmlId: dev.pipelinesmith</description>
-      <pubDate>Mon, 28 Dec 2026 07:09:24 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37688-pipelinesmith--jenkins-pipeline-tools</guid>
-      <dc:date>2026-12-28T07:09:24Z</dc:date>
-    </item>
-    <item>
-      <title>Direnv Vault Pro - Sun Dec 27 16:09:35 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37748-direnv-vault-pro</link>
-      <description>Direnv Vault Pro — Offline .envrc Loader by Geetesh Gupta — Fast, zero-leak .env and .envrc loader for JetBrains IDEs with multi-module hierarchy resolution &amp;amp...
-
-vendor: Side Hustle Solutions
-downloads: 35
-pricingModel: PAID
-xmlId: com.gg.plugins.direnv</description>
-      <pubDate>Sun, 27 Dec 2026 16:09:35 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37748-direnv-vault-pro</guid>
-      <dc:date>2026-12-27T16:09:35Z</dc:date>
-    </item>
-    <item>
-      <title>Commit Guardrails - Sun Dec 27 16:09:11 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37747-commit-guardrails</link>
-      <description>Commit Guardrails &amp;amp; Secret Shield by Geetesh Gupta — 100% offline pre-commit guardrails with zero false positives on test fixtures: excludePaths globs...
-
-vendor: Side Hustle Solutions
-downloads: 43
-pricingModel: FREEMIUM
-xmlId: com.gg.plugins.commitguardrails</description>
-      <pubDate>Sun, 27 Dec 2026 16:09:11 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37747-commit-guardrails</guid>
-      <dc:date>2026-12-27T16:09:11Z</dc:date>
-    </item>
-    <item>
-      <title>Messaging Workbench - Fri Dec 25 16:07:19 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37756-messaging-workbench</link>
-      <description>Comprehensive messaging infrastructure management, diagnostics, and testing workbench for RabbitMQ, Apache Kafka, and Redis Streams directly inside JetBrains IDEs...
-
-vendor: Vasylenko Denys
-downloads: 19
-pricingModel: FREEMIUM
-xmlId: io.github.messagingworkbench</description>
-      <pubDate>Fri, 25 Dec 2026 16:07:19 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37756-messaging-workbench</guid>
-      <dc:date>2026-12-25T16:07:19Z</dc:date>
-    </item>
-    <item>
-      <title>lombok-builder-helper-plus - Fri Dec 25 21:38:46 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37769-lombok-builder-helper-plus</link>
-      <description>Displays an error when non-null fields are not set when calling a Lombok @Builder or @SuperBuilder A field must be set on the builder call when it is a primitive...
-
-vendor: Book-of-time
-downloads: 17
 pricingModel: FREE
-xmlId: io.github.book-of-time.lombok-builder-helper-plus</description>
-      <pubDate>Fri, 25 Dec 2026 21:38:46 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37769-lombok-builder-helper-plus</guid>
-      <dc:date>2026-12-25T21:38:46Z</dc:date>
+xmlId: zovo.table-viewer</description>
+      <pubDate>Mon, 28 Dec 2026 01:21:58 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35923-xlsx-viewer--csv-viewer</guid>
+      <dc:date>2026-12-28T01:21:58Z</dc:date>
     </item>
     <item>
-      <title>Git Line Stats - Fri Dec 25 19:00:14 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37768-git-line-stats</link>
-      <description>See how many lines were added and deleted without opening a diff. Git Line Stats displays line counts directly in your IDE’s Git interface, making it easier to review...
+      <title>GGUF &amp; Safetensors Viewer - Mon Dec 28 01:22:00 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35922-gguf--safetensors-viewer</link>
+      <description>Open GGUF (.gguf), Safetensors (.safetensors), PyTorch (.pt, .pth, .ckpt, pytorch_model.bin) and NumPy (.npy, .npz) model files in a read-only viewer inside PyCharm...
 
-vendor: anonimizer_me
-downloads: 11
+vendor: Zovo
+downloads: 3
 pricingModel: FREE
-xmlId: io.github.gitlinestats</description>
-      <pubDate>Fri, 25 Dec 2026 19:00:14 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37768-git-line-stats</guid>
-      <dc:date>2026-12-25T19:00:14Z</dc:date>
+xmlId: zovo.tensor-viewer</description>
+      <pubDate>Mon, 28 Dec 2026 01:22:00 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35922-gguf--safetensors-viewer</guid>
+      <dc:date>2026-12-28T01:22:00Z</dc:date>
     </item>
     <item>
-      <title>Config Swap - Fri Dec 25 17:51:35 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37764-config-swap</link>
-      <description>Swap config files without leaving your IDE. Keep your development, test and staging configs in one folder and pick the one you need from the toolbar. Config Swap...
+      <title>Hex Viewer &amp; Binary Viewer - Mon Dec 28 01:22:02 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/35910-hex-viewer--binary-viewer</link>
+      <description>A read-only hex viewer and binary viewer for any file: .bin, .dat, .exe, .dll, .so, .dylib, .o, .class, .wasm, images, firmware dumps and files of 10 GB or more. It...
 
-vendor: Config Swap
-downloads: 21
+vendor: Zovo
+downloads: 3
 pricingModel: FREE
-xmlId: com.emrahokic.configswap</description>
-      <pubDate>Fri, 25 Dec 2026 17:51:35 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37764-config-swap</guid>
-      <dc:date>2026-12-25T17:51:35Z</dc:date>
+xmlId: zovo.hex-viewer</description>
+      <pubDate>Mon, 28 Dec 2026 01:22:02 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/35910-hex-viewer--binary-viewer</guid>
+      <dc:date>2026-12-28T01:22:02Z</dc:date>
     </item>
     <item>
-      <title>DataGrid Pro - Excel, CSV &amp; Parquet Editor - Fri Dec 25 01:52:30 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37730-datagrid-pro--excel-csv--parquet-editor</link>
-      <description>DataGrid Pro brings fast, non-intrusive spreadsheet editing and large-file inspection directly into JetBrains IDEs — without hijacking native CSV/TSV file...
+      <title>Project File Exporter - Mon Dec 28 09:32:21 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37876-project-file-exporter</link>
+      <description>Project File Exporter exports selected files or folders to a target directory while preserving the project-root-folder/relative-path structure. Supports exporting from...
 
-vendor: shuclaw
-downloads: 14
-pricingModel: PAID
-xmlId: com.datagridpro.editor</description>
-      <pubDate>Fri, 25 Dec 2026 01:52:30 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37730-datagrid-pro--excel-csv--parquet-editor</guid>
-      <dc:date>2026-12-25T01:52:30Z</dc:date>
-    </item>
-    <item>
-      <title>bloodlines - Fri Dec 25 13:07:55 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37719-bloodlines</link>
-      <description>Supports Blood 0.0.25. Blood language support for IntelliJ IDEA: highlighting, navigation, type-aware completion, safe refactorings, running and testing for .blood...
-
-vendor: Skanavi Labs
-downloads: 18
+vendor: TianShangBaiYunPiao
+downloads: 0
 pricingModel: FREE
-xmlId: com.skanavi.bloodlines</description>
-      <pubDate>Fri, 25 Dec 2026 13:07:55 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37719-bloodlines</guid>
-      <dc:date>2026-12-25T13:07:55Z</dc:date>
+xmlId: com.tsbyp.fileexporter</description>
+      <pubDate>Mon, 28 Dec 2026 09:32:21 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37876-project-file-exporter</guid>
+      <dc:date>2026-12-28T09:32:21Z</dc:date>
     </item>
     <item>
-      <title>Ukrainian Menus - Thu Dec 24 08:17:03 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37700-ukrainian-menus</link>
-      <description>Ukrainian menus for IntelliJ-based IDEs: most of the main menu and context menus, action names, common buttons, and the Keymap and language settings pages. About 3,100...
+      <title>Android Build Automation - Sun Dec 27 17:23:00 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37852-android-build-automation</link>
+      <description>Build and sign Android APKs directly from Android Studio. Discover build variants, select Debug or Release builds, and optionally sign APK files through the PAX...
 
-vendor: Trophy Apps
-downloads: 15
+vendor: Android Build Automation
+downloads: 0
 pricingModel: FREE
-xmlId: com.trophyapps.languagepack.uk.menus</description>
-      <pubDate>Thu, 24 Dec 2026 08:17:03 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37700-ukrainian-menus</guid>
-      <dc:date>2026-12-24T08:17:03Z</dc:date>
+xmlId: io.github.androidbuildautomation</description>
+      <pubDate>Sun, 27 Dec 2026 17:23:00 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37852-android-build-automation</guid>
+      <dc:date>2026-12-27T17:23:00Z</dc:date>
     </item>
     <item>
-      <title>LayerFence - Mon Dec 28 07:14:07 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37745-layerfence</link>
-      <description>See Deptrac violations as soon as the code changes, not after the CI job fails. Marks the class name that breaks a layer rule and says which layer must not depend on...
+      <title>Structura - Sat Dec 26 00:46:59 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37785-structura</link>
+      <description>Create the folder structure of an architecture in a few seconds, and see exactly what will be created before anything is written. Six architectures included: Clean...
 
-vendor: Roman Dykyi
-downloads: 10
+vendor: palmerodev
+downloads: 1
 pricingModel: FREE
-xmlId: io.github.dykyi-roman.layerfence</description>
-      <pubDate>Mon, 28 Dec 2026 07:14:07 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37745-layerfence</guid>
-      <dc:date>2026-12-28T07:14:07Z</dc:date>
+xmlId: com.github.palmerovicdev.structura</description>
+      <pubDate>Sat, 26 Dec 2026 00:46:59 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37785-structura</guid>
+      <dc:date>2026-12-26T00:46:59Z</dc:date>
     </item>
     <item>
-      <title>ZigBerg - Fri Dec 25 16:37:46 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37761-zigberg</link>
-      <description>ZigBerg brings first-class Zig and ZON language support to JetBrains IDEs (2026.2+) — powered by the built-in IntelliJ Platform LSP client and ZLS, with zero extra LSP...
+      <title>ConfigTrace for Spring Boot - Sun Dec 27 03:20:33 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37833-configtrace-for-spring-boot</link>
+      <description>Compare Spring Boot configuration across environments, trace property origins, and identify differences — without running your application. See where every Spring Boot...
 
-vendor: ZigBerg
-downloads: 16
+vendor: Pavan Rao
+downloads: 1
 pricingModel: FREE
-xmlId: com.highcora.zigberg</description>
-      <pubDate>Fri, 25 Dec 2026 16:37:46 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37761-zigberg</guid>
-      <dc:date>2026-12-25T16:37:46Z</dc:date>
+xmlId: io.github.pavanraotk.configtrace</description>
+      <pubDate>Sun, 27 Dec 2026 03:20:33 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37833-configtrace-for-spring-boot</guid>
+      <dc:date>2026-12-27T03:20:33Z</dc:date>
     </item>
     <item>
-      <title>Commit Newsroom - Sat Dec 26 16:12:17 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37763-commit-newsroom</link>
-      <description>News ticker for your uncommitted code. Put off committing, and your status bar goes to breaking news. Headlines report your uncommitted lines, the hours since your...
+      <title>RmlUi - Sun Dec 27 03:52:52 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37834-rmlui</link>
+      <description>Language support for RmlUi in CLion and other JetBrains IDEs RCSS (.rcss, &amp;lt;style&amp;gt; and style="") Completion, validation and documentation for RmlUi styling...
 
-vendor: ahin042
-downloads: 31
+vendor: Plextora
+downloads: 2
 pricingModel: FREE
-xmlId: dev.commitnews</description>
-      <pubDate>Sat, 26 Dec 2026 16:12:17 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37763-commit-newsroom</guid>
-      <dc:date>2026-12-26T16:12:17Z</dc:date>
+xmlId: io.github.plextora.rmlui</description>
+      <pubDate>Sun, 27 Dec 2026 03:52:52 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37834-rmlui</guid>
+      <dc:date>2026-12-27T03:52:52Z</dc:date>
     </item>
     <item>
-      <title>Atelier Central Search - Fri Dec 25 04:40:50 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37738-atelier-central-search</link>
-      <description>Search Maven Central without leaving your IDE, then drop the dependency straight into your build file. Atelier Central Search is a lightweight Maven Central search and...
+      <title>Code Map - Sat Dec 26 21:12:24 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37809-code-map</link>
+      <description>A 3D map of your project inside Android Studio. Screens stand next to their view models, state, events and components, with arrows for navigation. Folders show main...
 
-vendor: Atelier Lab
-downloads: 11
+vendor: Panayiotis Liotatis
+downloads: 2
 pricingModel: FREE
-xmlId: com.atelierlab.centralsearch</description>
-      <pubDate>Fri, 25 Dec 2026 04:40:50 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37738-atelier-central-search</guid>
-      <dc:date>2026-12-25T04:40:50Z</dc:date>
+xmlId: dev.codemap.studio</description>
+      <pubDate>Sat, 26 Dec 2026 21:12:24 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37809-code-map</guid>
+      <dc:date>2026-12-26T21:12:24Z</dc:date>
     </item>
     <item>
-      <title>Suraes - Mon Dec 28 09:05:53 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37762-suraes</link>
-      <description>Language support for Suraes, a statically typed, compiled language, in IntelliJ IDEA, Android Studio and the other JetBrains IDEs. Syntax highlighting for .sur files...
+      <title>SkillScan - Mon Dec 28 19:27:45 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37900-skillscan</link>
+      <description>Scan an AI-agent skill or MCP server folder before you install it, without leaving your IDE. SkillScan is a deterministic, fully offline scanner for skill folders...
 
-vendor: suraes
-downloads: 34
+vendor: RakTikoo
+downloads: 0
 pricingModel: FREE
-xmlId: io.github.ilhamelmujib.suraes</description>
-      <pubDate>Mon, 28 Dec 2026 09:05:53 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37762-suraes</guid>
-      <dc:date>2026-12-28T09:05:53Z</dc:date>
-    </item>
-    <item>
-      <title>Stat Peek: Data File Viewer - Fri Dec 25 03:06:49 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37733-stat-peek-data-file-viewer</link>
-      <description>Open data files from SPSS, Stata, SAS, R and MATLAB as tables, without those programs. Click a file to see its rows, with the variable labels under the column names...
-
-vendor: MaxStudio
-downloads: 15
-pricingModel: FREE
-xmlId: dev.statpeek</description>
-      <pubDate>Fri, 25 Dec 2026 03:06:49 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37733-stat-peek-data-file-viewer</guid>
-      <dc:date>2026-12-25T03:06:49Z</dc:date>
-    </item>
-    <item>
-      <title>Event Log Peek: EVTX Files - Fri Dec 25 03:08:17 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37734-event-log-peek-evtx-files</link>
-      <description>Open Windows event logs (.evtx) as a table, also on macOS and Linux. Click a log to see its events with time, event ID, level, source and data. Search and sort all...
-
-vendor: MaxStudio
-downloads: 13
-pricingModel: FREE
-xmlId: dev.eventpeek</description>
-      <pubDate>Fri, 25 Dec 2026 03:08:17 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37734-event-log-peek-evtx-files</guid>
-      <dc:date>2026-12-25T03:08:17Z</dc:date>
-    </item>
-    <item>
-      <title>Graphwalk: DOT Graph Preview - Fri Dec 25 03:12:16 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37735-graphwalk-dot-graph-preview</link>
-      <description>See Graphviz .dot and .gv files as you type, and find your way in graphs with thousands of nodes. Graphviz is included, so there is nothing to install. Search for a...
-
-vendor: MaxStudio
-downloads: 13
-pricingModel: FREE
-xmlId: dev.graphwalk</description>
-      <pubDate>Fri, 25 Dec 2026 03:12:16 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37735-graphwalk-dot-graph-preview</guid>
-      <dc:date>2026-12-25T03:12:16Z</dc:date>
-    </item>
-    <item>
-      <title>Pickle Peek: PKL and NPY Files - Fri Dec 25 03:13:22 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37736-pickle-peek-pkl-and-npy-files</link>
-      <description>Open Python data files as tables, without Python. Click a pickle file to see the DataFrame, array or model inside. The file is only read. Nothing in it is ever run...
-
-vendor: MaxStudio
-downloads: 14
-pricingModel: FREE
-xmlId: dev.picklepeek</description>
-      <pubDate>Fri, 25 Dec 2026 03:13:22 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37736-pickle-peek-pkl-and-npy-files</guid>
-      <dc:date>2026-12-25T03:13:22Z</dc:date>
-    </item>
-    <item>
-      <title>ZeroLeak Secret &amp; PII Guard Lite - Sun Dec 27 07:10:30 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37739-zeroleak-secret--pii-guard-lite</link>
-      <description>ZeroLeak Secret &amp;amp; PII Guard Lite is a 100% free, offline, zero-egress EU PII (GDPR / DSGVO), DLP, and cloud secrets inspection, 1-click redaction, and pre-commit...
-
-vendor: Liebreich Software
-downloads: 25
-pricingModel: FREE
-xmlId: com.liebreichsoftware.zeroleak.lite</description>
-      <pubDate>Sun, 27 Dec 2026 07:10:30 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37739-zeroleak-secret--pii-guard-lite</guid>
-      <dc:date>2026-12-27T07:10:30Z</dc:date>
+xmlId: com.raktikoo.skillscan</description>
+      <pubDate>Mon, 28 Dec 2026 19:27:45 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37900-skillscan</guid>
+      <dc:date>2026-12-28T19:27:45Z</dc:date>
     </item>
   </channel>
 </rss>
