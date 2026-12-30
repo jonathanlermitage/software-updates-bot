@@ -1,7 +1,7 @@
 |Software|Version|Website|Check date|
 |---|---|---|---|
+|![logo](../media/logo/nodejs.png) NodeJS Current|27.0.0-alpha.0.6.0|[nodejs.org](https://nodejs.org)|Wed Dec 30 18:50:28 UTC 2026|
 |![logo](../media/logo/7zip.png) 7-Zip|26.07|[www.7-zip.org](https://www.7-zip.org)|Wed Dec 30 11:25:50 UTC 2026|
-|![logo](../media/logo/nodejs.png) NodeJS Current|27.0.0-alpha.0.5.0|[nodejs.org](https://nodejs.org)|Wed Dec 23 18:22:19 UTC 2026|
 |![logo](../media/logo/springboot.png) Spring Boot|4.2.1.RELEASE|[start.spring.io](https://start.spring.io)|Fri Dec 18 10:10:05 UTC 2026|
 |![logo](../media/logo/klite.png) K-Lite Codec Pack Basic|20.2.0 to 20.3.0 ~ 2026-12-17|[www.codecguide.com](https://www.codecguide.com/download_k-lite_codec_pack_basic.htm)|Fri Dec 18 03:02:45 UTC 2026|
 |![logo](../media/logo/ij.png) IntelliJ IDEA|2026.3.2 (263.9005.84) ~ 2026-12-17|[www.jetbrains.com](https://www.jetbrains.com/idea/)|Thu Dec 17 23:14:58 UTC 2026|

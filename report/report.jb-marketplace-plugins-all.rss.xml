@@ -6,6 +6,45 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Package Entry Matrix - Sat Dec 26 20:46:41 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37824-package-entry-matrix</link>
+      <description>Inspect literal package entry points before shipping a local npm tarball. Open Tools → Package Entry Matrix and select a trusted Node.js 22 or later executable. Free...
+
+vendor: AFK Mesh
+downloads: 3
+pricingModel: FREEMIUM
+xmlId: com.afkmesh.packageentrymatrix</description>
+      <pubDate>Sat, 26 Dec 2026 20:46:41 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37824-package-entry-matrix</guid>
+      <dc:date>2026-12-26T20:46:41Z</dc:date>
+    </item>
+    <item>
+      <title>MyBatis Scenario Lab - Sat Dec 26 20:46:53 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37825-mybatis-scenario-lab</link>
+      <description>Preview MyBatis dynamic SQL from local XML mappers without running a database or your application. Try up to five JSON scenarios per statement, inspect ordered...
+
+vendor: AFK Mesh
+downloads: 4
+pricingModel: FREEMIUM
+xmlId: com.afkmesh.mybatisscenariolab</description>
+      <pubDate>Sat, 26 Dec 2026 20:46:53 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37825-mybatis-scenario-lab</guid>
+      <dc:date>2026-12-26T20:46:53Z</dc:date>
+    </item>
+    <item>
+      <title>Metric Series Budget - Sat Dec 26 20:41:43 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37823-metric-series-budget</link>
+      <description>Compare two local Prometheus counter and gauge snapshots from one target. Free shows observed series counts per metric. Pro applies repository budgets, reports added...
+
+vendor: AFK Mesh
+downloads: 3
+pricingModel: FREEMIUM
+xmlId: com.afkmesh.metricseriesbudget</description>
+      <pubDate>Sat, 26 Dec 2026 20:41:43 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37823-metric-series-budget</guid>
+      <dc:date>2026-12-26T20:41:43Z</dc:date>
+    </item>
+    <item>
       <title>Maximo Helper - Fri Dec 25 19:49:25 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37767-maximo-helper</link>
       <description>Code completion for IBM Maximo automation scripts written in Python (Jython), with the classes and methods of your own Maximo server. Suggests methods after mbo...
@@ -97,7 +136,7 @@ xmlId: io.github.swaylet.modernsvnlog</description>
       <dc:date>2026-12-30T02:12:42Z</dc:date>
     </item>
     <item>
-      <title>jez - Wed Dec 30 08:04:34 UTC 2026</title>
+      <title>jez - Wed Dec 30 17:12:41 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37955-jez</link>
       <description>Support for the jez programming language: errors, types, completion, rename and fixes while you type colors, folding and formatting new projects, and buttons to build...
 
@@ -105,12 +144,12 @@ vendor: Miłosz Szymczak
 downloads: 0
 pricingModel: FREE
 xmlId: io.github.jez-lang</description>
-      <pubDate>Wed, 30 Dec 2026 08:04:34 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 17:12:41 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37955-jez</guid>
-      <dc:date>2026-12-30T08:04:34Z</dc:date>
+      <dc:date>2026-12-30T17:12:41Z</dc:date>
     </item>
     <item>
-      <title>dbt Studio - Tue Dec 29 06:32:32 UTC 2026</title>
+      <title>dbt Studio - Wed Dec 30 14:09:46 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37929-dbt-studio</link>
       <description>Unofficial — not affiliated with or endorsed by dbt Labs or JetBrains. dbt Studio brings fast, 100% offline, manifest-driven dbt (dbt-core &amp;amp; dbt-fusion...
 
@@ -118,9 +157,9 @@ vendor: Liebreich Software
 downloads: 1
 pricingModel: FREEMIUM
 xmlId: com.liebreich.dbtstudio</description>
-      <pubDate>Tue, 29 Dec 2026 06:32:32 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 14:09:46 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37929-dbt-studio</guid>
-      <dc:date>2026-12-29T06:32:32Z</dc:date>
+      <dc:date>2026-12-30T14:09:46Z</dc:date>
     </item>
     <item>
       <title>SimSForce - Sun Dec 27 04:20:16 UTC 2026</title>
@@ -225,45 +264,6 @@ xmlId: com.gg.plugins.jenkinsfile</description>
       <pubDate>Sun, 27 Dec 2026 16:10:09 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37752-jenkinsfile-offline-studio</guid>
       <dc:date>2026-12-27T16:10:09Z</dc:date>
-    </item>
-    <item>
-      <title>Orchard - Tue Dec 29 09:54:19 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37744-orchard</link>
-      <description>Orchard manages Git worktrees from inside the IDE so you can run several branches side by side without stashing or switching. Built for parallel, experiment-driven...
-
-vendor: Silverfox Technologies
-downloads: 3
-pricingModel: FREE
-xmlId: com.silverfox.orchard</description>
-      <pubDate>Tue, 29 Dec 2026 09:54:19 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37744-orchard</guid>
-      <dc:date>2026-12-29T09:54:19Z</dc:date>
-    </item>
-    <item>
-      <title>Sydra Language Support - Mon Dec 28 01:21:40 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37862-sydra-language-support</link>
-      <description>Language support for Sydra (.syd) in JetBrains IDEs and Android Studio: syntax highlighting, code completion, hover documentation, live templates, brace matching...
-
-vendor: Md. Sajedur Rahman
-downloads: 2
-pricingModel: FREE
-xmlId: com.researchersajid.sydra.language</description>
-      <pubDate>Mon, 28 Dec 2026 01:21:40 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37862-sydra-language-support</guid>
-      <dc:date>2026-12-28T01:21:40Z</dc:date>
-    </item>
-    <item>
-      <title>Sydra Care - Eye Rest, Water &amp; Focus Reminders - Mon Dec 28 01:23:33 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37863-sydra-care--eye-rest-water--focus-reminders</link>
-      <description>Eye rest, water and focus reminders for developers in JetBrains IDEs and Android Studio: 20-20-20 eye breaks (default 20 min), drink-water reminders (default 45 min...
-
-vendor: Md. Sajedur Rahman
-downloads: 2
-pricingModel: FREE
-xmlId: com.researchersajid.sydra.care</description>
-      <pubDate>Mon, 28 Dec 2026 01:23:33 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37863-sydra-care--eye-rest-water--focus-reminders</guid>
-      <dc:date>2026-12-28T01:23:33Z</dc:date>
     </item>
   </channel>
 </rss>
