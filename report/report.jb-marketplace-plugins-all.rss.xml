@@ -6,6 +6,32 @@
     <description>The latest JetBrains plugins on the JetBrains marketplace</description>
     <dc:creator>Jonathan Lermitage</dc:creator>
     <item>
+      <title>Maximo Helper - Fri Dec 25 19:49:25 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37767-maximo-helper</link>
+      <description>Code completion for IBM Maximo automation scripts written in Python (Jython), with the classes and methods of your own Maximo server. Suggests methods after mbo...
+
+vendor: Ali Kamal
+downloads: 5
+pricingModel: FREE
+xmlId: com.smakamal.maximo-helper</description>
+      <pubDate>Fri, 25 Dec 2026 19:49:25 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37767-maximo-helper</guid>
+      <dc:date>2026-12-25T19:49:25Z</dc:date>
+    </item>
+    <item>
+      <title>BatchRefactor Pro - Tue Dec 29 15:16:20 UTC 2026</title>
+      <link>https://plugins.jetbrains.com/plugin/37947-batchrefactor-pro</link>
+      <description>BatchRefactor Pro — Regex File &amp;amp; PSI Renamer by Geetesh Gupta — Bulk regex file &amp;amp; folder renamer wired directly into JetBrains PSI Safe Rename so imports...
+
+vendor: Side Hustle Solutions
+downloads: 0
+pricingModel: PAID
+xmlId: com.gg.plugins.batchrefactor</description>
+      <pubDate>Tue, 29 Dec 2026 15:16:20 GMT</pubDate>
+      <guid>https://plugins.jetbrains.com/plugin/37947-batchrefactor-pro</guid>
+      <dc:date>2026-12-29T15:16:20Z</dc:date>
+    </item>
+    <item>
       <title>Review Desk - Tue Dec 29 23:54:40 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37949-review-desk</link>
       <description>Review your Azure DevOps pull requests in a tool window, without leaving the IDE. Find pull requests with search, filters and saved searches Read diffs, reply to...
@@ -34,7 +60,7 @@ xmlId: com.optona.atolye</description>
     <item>
       <title>ReDebug - Tue Dec 29 15:57:25 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37951-redebug</link>
-      <description>Record Spring MVC requests and inspect captured variables after your application stops. Record one request or start continuous recording across multiple requests...
+      <description>Record Spring MVC requests and inspect them offline in IntelliJ IDEA. ReDebug captures method calls, exceptions and variable values so you can investigate a failure...
 
 vendor: yao yaoshengjie
 downloads: 0
@@ -45,7 +71,7 @@ xmlId: com.github.redebug</description>
       <dc:date>2026-12-29T15:57:25Z</dc:date>
     </item>
     <item>
-      <title>Atlassian MCP - Tue Dec 29 14:05:09 UTC 2026</title>
+      <title>Atlassian MCP - Wed Dec 30 06:02:21 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37944-atlassian-mcp</link>
       <description>Atlassian Jira and Confluence tools for the built-in IntelliJ Platform MCP server.
 
@@ -53,25 +79,25 @@ vendor: Toby Tan
 downloads: 0
 pricingModel: FREE
 xmlId: io.github.atlassianmcp.tools</description>
-      <pubDate>Tue, 29 Dec 2026 14:05:09 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 06:02:21 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37944-atlassian-mcp</guid>
-      <dc:date>2026-12-29T14:05:09Z</dc:date>
+      <dc:date>2026-12-30T06:02:21Z</dc:date>
     </item>
     <item>
-      <title>Modern SVN Log - Tue Dec 29 14:13:39 UTC 2026</title>
+      <title>Modern SVN Log - Wed Dec 30 02:12:42 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37921-modern-svn-log</link>
       <description>A modern, Git-Log-style Subversion (SVN) history viewer for JetBrains IDEs. Key Features Modern Filter Bar: Instant local-cached filtering by commit message, revision...
 
 vendor: Swaylet
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: io.github.swaylet.modernsvnlog</description>
-      <pubDate>Tue, 29 Dec 2026 14:13:39 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 02:12:42 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37921-modern-svn-log</guid>
-      <dc:date>2026-12-29T14:13:39Z</dc:date>
+      <dc:date>2026-12-30T02:12:42Z</dc:date>
     </item>
     <item>
-      <title>jez - Tue Dec 29 17:09:04 UTC 2026</title>
+      <title>jez - Wed Dec 30 08:04:34 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37955-jez</link>
       <description>Support for the jez programming language: errors, types, completion, rename and fixes while you type colors, folding and formatting new projects, and buttons to build...
 
@@ -79,9 +105,9 @@ vendor: Miłosz Szymczak
 downloads: 0
 pricingModel: FREE
 xmlId: io.github.jez-lang</description>
-      <pubDate>Tue, 29 Dec 2026 17:09:04 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:04:34 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37955-jez</guid>
-      <dc:date>2026-12-29T17:09:04Z</dc:date>
+      <dc:date>2026-12-30T08:04:34Z</dc:date>
     </item>
     <item>
       <title>dbt Studio - Tue Dec 29 06:32:32 UTC 2026</title>
@@ -89,7 +115,7 @@ xmlId: io.github.jez-lang</description>
       <description>Unofficial — not affiliated with or endorsed by dbt Labs or JetBrains. dbt Studio brings fast, 100% offline, manifest-driven dbt (dbt-core &amp;amp; dbt-fusion...
 
 vendor: Liebreich Software
-downloads: 0
+downloads: 1
 pricingModel: FREEMIUM
 xmlId: com.liebreich.dbtstudio</description>
       <pubDate>Tue, 29 Dec 2026 06:32:32 GMT</pubDate>
@@ -102,7 +128,7 @@ xmlId: com.liebreich.dbtstudio</description>
       <description>SimSForce adds Salesforce CLI actions, Apex highlighting, and Go to Declaration to IntelliJ IDEA. Right-click menu: create Apex classes, test classes, triggers...
 
 vendor: SimSForce
-downloads: 2
+downloads: 3
 pricingModel: FREE
 xmlId: com.simsforce.sftools</description>
       <pubDate>Sun, 27 Dec 2026 04:20:16 GMT</pubDate>
@@ -136,17 +162,17 @@ xmlId: me.jxsnack.flatmod.plugin</description>
       <dc:date>2026-12-29T21:45:46Z</dc:date>
     </item>
     <item>
-      <title>keydocs - Tue Dec 29 07:57:10 UTC 2026</title>
+      <title>keydocs - Wed Dec 30 08:58:43 UTC 2026</title>
       <link>https://plugins.jetbrains.com/plugin/37931-keydocs</link>
-      <description>keydocs checks front-end code against the library versions your pages load. It finds removed functions, options your version does not have, misspelled options, and...
+      <description>keydocs finds front-end code that passes type checking and builds fine, but breaks on the page. Supports React, Next.js, Tailwind CSS, jQuery, Swiper, GSAP, Lenis and...
 
 vendor: poseybutter
 downloads: 0
 pricingModel: FREE
 xmlId: io.github.poseybutter.keydocs</description>
-      <pubDate>Tue, 29 Dec 2026 07:57:10 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:58:43 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37931-keydocs</guid>
-      <dc:date>2026-12-29T07:57:10Z</dc:date>
+      <dc:date>2026-12-30T08:58:43Z</dc:date>
     </item>
     <item>
       <title>OCP Viewer for build123d - Tue Dec 29 00:56:06 UTC 2026</title>
@@ -154,7 +180,7 @@ xmlId: io.github.poseybutter.keydocs</description>
       <description>View build123d models in a tool window next to your code. Show a model with one shortcut: press Ctrl+Alt+Shift+O in a Python file to run it and display the result. If...
 
 vendor: Mêkhanê
-downloads: 0
+downloads: 1
 pricingModel: FREE
 xmlId: fr.mekhane.ocpviewer</description>
       <pubDate>Tue, 29 Dec 2026 00:56:06 GMT</pubDate>
@@ -167,7 +193,7 @@ xmlId: fr.mekhane.ocpviewer</description>
       <description>ConfigShift Pro — Properties, YAML, TOML &amp;amp; .env by Geetesh Gupta — Lossless offline converter between .properties, .yaml, .toml, and .env files that preserves 100...
 
 vendor: Side Hustle Solutions
-downloads: 5
+downloads: 6
 pricingModel: FREEMIUM
 xmlId: com.gg.plugins.configshift</description>
       <pubDate>Sun, 27 Dec 2026 16:09:01 GMT</pubDate>
@@ -180,7 +206,7 @@ xmlId: com.gg.plugins.configshift</description>
       <description>SQLFluff Studio Pro — Zero-Temp SQL Linter by Geetesh Gupta — In-memory stdin SQLFluff linting &amp;amp; auto-fixing with zero .tmp file bloat, automatic venv/dbt...
 
 vendor: Side Hustle Solutions
-downloads: 6
+downloads: 7
 pricingModel: FREEMIUM
 xmlId: com.gg.plugins.sqlfluff</description>
       <pubDate>Sun, 27 Dec 2026 16:09:45 GMT</pubDate>
@@ -193,7 +219,7 @@ xmlId: com.gg.plugins.sqlfluff</description>
       <description>Jenkinsfile Offline Studio by Geetesh Gupta — 100% offline Declarative &amp;amp; Scripted Jenkinsfile validator, smart completions, snippet library, and visual stage...
 
 vendor: Side Hustle Solutions
-downloads: 4
+downloads: 5
 pricingModel: PAID
 xmlId: com.gg.plugins.jenkinsfile</description>
       <pubDate>Sun, 27 Dec 2026 16:10:09 GMT</pubDate>
@@ -206,7 +232,7 @@ xmlId: com.gg.plugins.jenkinsfile</description>
       <description>Orchard manages Git worktrees from inside the IDE so you can run several branches side by side without stashing or switching. Built for parallel, experiment-driven...
 
 vendor: Silverfox Technologies
-downloads: 2
+downloads: 3
 pricingModel: FREE
 xmlId: com.silverfox.orchard</description>
       <pubDate>Tue, 29 Dec 2026 09:54:19 GMT</pubDate>
@@ -219,7 +245,7 @@ xmlId: com.silverfox.orchard</description>
       <description>Language support for Sydra (.syd) in JetBrains IDEs and Android Studio: syntax highlighting, code completion, hover documentation, live templates, brace matching...
 
 vendor: Md. Sajedur Rahman
-downloads: 1
+downloads: 2
 pricingModel: FREE
 xmlId: com.researchersajid.sydra.language</description>
       <pubDate>Mon, 28 Dec 2026 01:21:40 GMT</pubDate>
@@ -232,38 +258,12 @@ xmlId: com.researchersajid.sydra.language</description>
       <description>Eye rest, water and focus reminders for developers in JetBrains IDEs and Android Studio: 20-20-20 eye breaks (default 20 min), drink-water reminders (default 45 min...
 
 vendor: Md. Sajedur Rahman
-downloads: 1
+downloads: 2
 pricingModel: FREE
 xmlId: com.researchersajid.sydra.care</description>
       <pubDate>Mon, 28 Dec 2026 01:23:33 GMT</pubDate>
       <guid>https://plugins.jetbrains.com/plugin/37863-sydra-care--eye-rest-water--focus-reminders</guid>
       <dc:date>2026-12-28T01:23:33Z</dc:date>
-    </item>
-    <item>
-      <title>Claude Agent Panel - Tue Dec 29 11:13:42 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37927-claude-agent-panel</link>
-      <description>Claude Code in a side panel of your IDE: several chats at once, git worktrees, saved sessions, skills, a schedule, remote control, your limits and the load of the...
-
-vendor: David Kirakosyan
-downloads: 0
-pricingModel: FREE
-xmlId: david656558.agentpanel</description>
-      <pubDate>Tue, 29 Dec 2026 11:13:42 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37927-claude-agent-panel</guid>
-      <dc:date>2026-12-29T11:13:42Z</dc:date>
-    </item>
-    <item>
-      <title>CI/CD &amp; MCP Security Guard - Mon Dec 28 22:43:04 UTC 2026</title>
-      <link>https://plugins.jetbrains.com/plugin/37914-ci-cd--mcp-security-guard</link>
-      <description>Offline CI/CD supply-chain &amp;amp; MCP AI-agent security scanner for JetBrains IDEs. Runs 100% locally inside your IDE (zero egress, zero telemetry, zero PII, no...
-
-vendor: DataDock Labs
-downloads: 0
-pricingModel: FREE
-xmlId: io.github.datadocklabs.cicdmcpguard</description>
-      <pubDate>Mon, 28 Dec 2026 22:43:04 GMT</pubDate>
-      <guid>https://plugins.jetbrains.com/plugin/37914-ci-cd--mcp-security-guard</guid>
-      <dc:date>2026-12-28T22:43:04Z</dc:date>
     </item>
   </channel>
 </rss>
